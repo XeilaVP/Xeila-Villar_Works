@@ -158,8 +158,8 @@
 
   AOS.init();
 </script>
-<script src="js/script.js"></script>
-<script src="js/lightbox.js"></script>
+<script src="/js/script.js"></script>
+<script src="/js/lightbox.js"></script>
 <!-- TOOLTIPS INTERACTIVOS -->
 <script src="https://unpkg.com/@popperjs/core@2/dist/umd/popper.min.js"></script>
 <script src="https://unpkg.com/tippy.js@6/dist/tippy-bundle.umd.js"></script>

@@ -1,6 +1,17 @@
-<article class="proyecto-detalle">
 
-    <header class="proyecto-detalle-cabecera flex m-columna">
+<?php
+$esInicio = false;
+$idPagina = "freelance-connect";
+$titulo = "Freelance Connect | Xeila Villar";
+
+require __DIR__ . "/../includes/head.php";
+?>
+
+<main id="pagina-proyecto" class="contenedor">
+    <div class="contenido m-columna">
+        <article class="proyecto-detalle">
+
+        <header class="proyecto-detalle-cabecera flex m-columna">
         <div class="flex m-jcsb">
             <span>CASO DE ESTUDIO / 01</span>
             <span>ELOGIA MEDIA · PRODUCTO INTERNO</span>
@@ -14,9 +25,9 @@
             <span>Supabase</span>
             <span>PgAdmin</span>
         </p>
-    </header>
+        </header>
 
-    <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
+        <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
         <h2>Una herramienta interna 
         desarrollada para centralizar la información 
         de de los colaboradores externos que van en aumento, 
@@ -25,13 +36,13 @@
         <p>El proyecto abarca desde el análisis de las necesidades y 
             el diseño de la experiencia de usuario hasta el desarrollo 
             de la plataforma</p>
-    </section>
+        </section>
 
-    <section class="proyecto-detalle-imagen flex m-jcsb m-columna t-fila">
-        <img src="imagenes/producto/freelance-connect-mockup.png" class="m-90" alt="">
-    </section>
+        <section class="proyecto-detalle-imagen flex m-jcsb m-columna t-fila">
+        <img src="/imagenes/producto/freelance-connect-mockup.png" class="m-90" alt="">
+        </section>
 
-    <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
+        <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
         <h2>01 · Brief</h2>
         <div class="flex m-jcsb t-fila m-columna">
             <div class="column1">
@@ -56,28 +67,28 @@
                     accesible para todos los equipos implicados.</p>
             </div>
         </div>
-    </section>
+        </section>
 
-    <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
+        <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
         
         <div class="text m-50 t-100">
             <h2>02 · Solución</h2>
             <h3>Del problema al <em>producto</em></h3>
             <p>La primera decisión fue ampliar el alcance del proyecto: no bastaba con sustituir el 
             Excel por un directorio digital.</p>
-<p>La plataforma debía reunir la información necesaria para encontrar, evaluar y trabajar 
-            con un profesional, conservando además el historial de las colaboraciones.</p>
-<p>Para ello, organicé la información en torno a tres elementos principales: profesionales, 
-            especialidades y trabajos realizados.</p>
-<p>Uno de los retos fue definir una estructura suficientemente flexible para adaptarse a 
-            las necesidades de distintos departamentos.</p>
-<p>Un mismo profesional puede trabajar en varias disciplinas, tener diferentes tarifas o 
+        <p>La plataforma debía reunir la información necesaria para encontrar, evaluar y trabajar 
+                    con un profesional, conservando además el historial de las colaboraciones.</p>
+        <p>Para ello, organicé la información en torno a tres elementos principales: profesionales, 
+                    especialidades y trabajos realizados.</p>
+        <p>Uno de los retos fue definir una estructura suficientemente flexible para adaptarse a 
+                    las necesidades de distintos departamentos.</p>
+        <p>Un mismo profesional puede trabajar en varias disciplinas, tener diferentes tarifas o 
             colaborar con múltiples clientes. La organización de los datos debía contemplar estas 
             situaciones sin duplicar registros ni complicar la navegación.</p>
         </div>
-    </section>
+        </section>
 
-    <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
+        <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
        <div class="text m-50 t-100">
             <h2>03 · El resultado</h2>
             <h3>Información accesible, cetralizada y conectada.</h3>
@@ -85,7 +96,7 @@
                 colaboraciones desde una misma plataforma.
             </p>
             <div class="imagen-interactiva">
-                <img src="imagenes/producto/freelance-connect-mockup-alta-calidad.png"
+                <img src="/imagenes/producto/freelance-connect-mockup-alta-calidad.png"
                      alt="Vista general de Freelance Connect">
     
                 <button class="punto-interactivo"
@@ -155,15 +166,15 @@
                 </li>
             </ul>
         </div>
-    </section>
-        
-    <section class="proyecto-detalle-texto proyecto-detalle-tarjetas flex m-columna m-jcsb m-90">
+        </section>
+                        
+        <section class="proyecto-detalle-texto proyecto-detalle-tarjetas flex m-columna m-jcsb m-90">
         <h2>04 · Desarrollo y pruebas</h2>
         <h3>Construir, probar y ajustar.</h3>
         <div class="flex m-jcsb m-columna t-fila">
             <div>
                 <div class="proyecto-detalle-imagen">
-                    <img src="imagenes/producto/freelanceConnect_bd.png" class="m-100" alt="Vista de desarrollo y datos de Freelance Connect">
+                    <img src="/imagenes/producto/freelanceConnect_bd.png" class="m-100" alt="Vista de desarrollo y datos de Freelance Connect">
                 </div>
                 <div class="text">
                     <h4>Desarrollo y datos</h4>
@@ -186,12 +197,12 @@
         <div>
             <div class="proyecto-detalle-imagen carrusel">
                 <div class="carrusel-pista">
-                    <img src="imagenes/producto/freelance_pannel.png" alt="Introducción del test">
-                    <img src="imagenes/producto/test1.png" alt="Configuración del test">
-                    <img src="imagenes/producto/test2.png" alt="Configuración del test">
-                    <img src="imagenes/producto/test3.png" alt="Creación de preguntas">
-                    <img src="imagenes/producto/test_prueba.png" alt="Realización del test">
-                    <img src="imagenes/producto/test_resultados.png" alt="Resultados del test">
+                    <img src="/imagenes/producto/freelance_pannel.png" alt="Introducción del test">
+                    <img src="/imagenes/producto/test1.png" alt="Configuración del test">
+                    <img src="/imagenes/producto/test2.png" alt="Configuración del test">
+                    <img src="/imagenes/producto/test3.png" alt="Creación de preguntas">
+                    <img src="/imagenes/producto/test_prueba.png" alt="Realización del test">
+                    <img src="/imagenes/producto/test_resultados.png" alt="Resultados del test">
                 </div>
                 <div class="carrusel-controles">
                     <button type="button" class="carrusel-btn" data-dir="-1" aria-label="Anterior">
@@ -224,7 +235,7 @@
         <!-- TARJETA 03 · FEEDBACK -->
         <div>
             <div class="proyecto-detalle-imagen">
-                <img src="imagenes/producto/feedback-product.png"
+                <img src="/imagenes/producto/feedback-product.png"
                      class="m-100"
                      alt="Vista de feedback y gestión de incidencias">
             </div>
@@ -244,28 +255,28 @@
                 sin depender de herramientas externas.</p>
             </div>
         </div>
-    </section>
+        </section>
 
-    <section class="proyecto-detalle-imagen-text proyecto-detalle-oscuro flex m-jcsb m-columna t-fila">
-        <img src="imagenes/producto/freelance-connect-mockup.png" class="m-100 t-50" alt="">
+        <section class="proyecto-detalle-imagen-text proyecto-detalle-oscuro flex m-jcsb m-columna t-fila">
+        <img src="/imagenes/producto/freelance-connect-mockup.png" class="m-100 t-50" alt="">
         <div class="text m-50 t-100">
             <h2>05 · Evolución</h2>
             <h3>Conectar herramientas.</h3>
             <p>Una de las siguientes líneas de desarrollo es la integración con ClickUp, 
             la herramienta utilizada para gestionar las tareas y proyectos.</p>
-<p>El objetivo no es reproducir sus funcionalidades, sino aprovechar la 
-            información ya existente para vincular profesionales, clientes 
-            y tareas con Freelance Connect.</p>
-<p>Se ha definido un sistema para detectar colaboraciones, evitar registros 
-            duplicados y conservar su historial, manteniendo el control sobre qué 
-            información se incorpora.</p>
-<p>De esta forma, ClickUp continúa gestionando el trabajo mientras
+        <p>El objetivo no es reproducir sus funcionalidades, sino aprovechar la 
+                    información ya existente para vincular profesionales, clientes 
+                    y tareas con Freelance Connect.</p>
+        <p>Se ha definido un sistema para detectar colaboraciones, evitar registros 
+                    duplicados y conservar su historial, manteniendo el control sobre qué 
+                    información se incorpora.</p>
+        <p>De esta forma, ClickUp continúa gestionando el trabajo mientras
             Freelance Connect conserva el conocimiento sobre las tareas asignadas
             a qué colaborador interno, en qué fecha y todos los comentarios 
             e interacciones en dicho proyecto o tarea.</p>
         </div>
-    </section>
-    <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
+        </section>
+        <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
         <h2>Freelance Connect ha evolucionado de un directorio de contactos 
             a una herramienta interna que relaciona profesionales, especialidades, 
             tarifas, clientes y trabajos realizados.</h2>
@@ -274,5 +285,26 @@
             organizar información compleja, diseñar una experiencia 
             de usuario y convertirla en una aplicación funcional.
         </p>
-    </section>
-</article>
+        </section>
+        </article>
+    </div>
+</main>
+
+<?php
+require __DIR__ . "/../includes/footer.php";
+?>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    if (typeof window.tippy === "function") {
+        tippy(".punto-interactivo", {
+            placement: "top",
+            trigger: "mouseenter focus click",
+            maxWidth: 280
+        });
+    }
+});
+</script>
+
+</body>
+</html>

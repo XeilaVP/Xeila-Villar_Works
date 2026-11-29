@@ -1435,6 +1435,24 @@ footer {
     outline: 2px solid #21232A;
 }
 
+
+/* PÁGINAS INDIVIDUALES DE PRODUCTO */
+
+#pagina-proyecto {
+    width: 100%;
+    padding: 140px 0 100px;
+    background: #FAFBFB;
+
+    > .contenido {
+        width: 90%;
+        max-width: 1200px;
+        padding: 0;
+    }
+
+    .proyecto-detalle {
+        width: 100%;
+    }
+}
 @media (max-width: 700px) {
     .proyecto-detalle .punto-interactivo {
         width: 25px;
@@ -1442,8 +1460,14 @@ footer {
         font-size: 11px;
         border-width: 1px;
     }
-}
+    #pagina-proyecto {
+        padding: 120px 0 60px;
 
+        > .contenido {
+            width: 92%;
+        }
+    }
+}
 
 /* =========================================================
    RESPONSIVE · TABLET Y MÓVIL (hasta 900px)

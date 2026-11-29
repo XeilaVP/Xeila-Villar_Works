@@ -17,11 +17,11 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
     <title><?= htmlspecialchars($titulo, ENT_QUOTES, 'UTF-8') ?></title>
 
     <!-- ESTILOS -->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/estructura.css">
-    <link rel="stylesheet" href="css/all.min.css">
-    <link rel="stylesheet" href="css/estilos.css">
-    <link rel="stylesheet" href="css/lightbox.css">
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/estructura.css">
+    <link rel="stylesheet" href="/css/all.min.css">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/lightbox.css">
     <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/dist/tippy.css">
 
     <!-- GOOGLE ICONS -->
@@ -39,12 +39,12 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
           rel="stylesheet">
 
     <!-- JAVASCRIPT -->
-    <script src="js/jquery-3.6.1.min.js"></script>
-    <script src="js/jquery.nav.js"></script>
+    <script src="/js/jquery-3.6.1.min.js"></script>
+    <script src="/js/jquery.nav.js"></script>
 
     <!-- ANIMACIONES -->
-    <link rel="stylesheet" href="css/aos.css">
-    <script src="js/aos.js"></script>
+    <link rel="stylesheet" href="/css/aos.css">
+    <script src="/js/aos.js"></script>
 
 </head>
 
@@ -71,8 +71,8 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
 
             <!-- MENÚ SUPERIOR -->
             <div id="menu-top" class="flex m-jcsb m-aic">
-                <a href="producto.php">Producto</a>
-                <a href="web.php">Web UX/UI</a>
+                <a href="/producto.php">Producto</a>
+                <a href="/web.php">Web UX/UI</a>
             </div>
 
             <div class="title-pag flex m-jcc m-aic m-columna m-90 p-100">
@@ -81,7 +81,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
 
                     <!-- HERO EXCLUSIVO DE LA HOME -->
                     <img id="logo-hero"
-                         src="imagenes/logo.png"
+                         src="/imagenes/logo.png"
                          alt="logotipo-xeila-villar"
                          data-aos="fade-right"
                          data-aos-offset="50"
@@ -107,7 +107,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
                 <!-- BOTÓN CENTRAL -->
                 <div class="menu-button color-dark">
 
-                    <a href="<?= $esInicio ? '#inicio' : 'index.php' ?>"
+                    <a href="<?= $esInicio ? '#inicio' : '/index.php' ?>"
                        class="menu-logo"
                        aria-label="Volver al inicio">
                         <strong>XEILA</strong>VILLAR
@@ -135,8 +135,8 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
 
             <!-- MENÚ INFERIOR -->
             <div id="menu-bottom" class="flex m-jcsb m-aic cursor-pointer">
-                <a href="marketing.php">Marketing</a>
-                <a href="grafico.php">Gráfico</a>
+                <a href="/marketing.php">Marketing</a>
+                <a href="/grafico.php">Gráfico</a>
             </div>
 
         </div>
