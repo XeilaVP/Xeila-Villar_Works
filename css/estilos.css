@@ -1164,14 +1164,14 @@ footer {
         border-radius: 22px;
         overflow: hidden;
         box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
+        margin: 80px auto;
+        width: 80%;
 
         img {
             width: 100%;
             object-fit: contain;
             border-radius: 22px;
             padding: 10px;
-            width: 80%;
-            margin: 80px auto;
         }
     }
 
@@ -1290,22 +1290,19 @@ footer {
 
     /* Composición compartida: imagen + texto y sus variantes */
     .proyecto-detalle-imagen-text {
-        display: grid;
-        grid-template-columns: .96fr 1.04fr;
+        display: flex;
         gap: clamp(28px, 5vw, 70px);
         align-items: center;
         padding-top: 38px;
         border-top: 1px solid #21232A;
 
         img {
-            width: 100%;
             max-height: 475px;
             object-fit: contain;
             background: #EAEBEB;
         }
 
         .text {
-            width: 100%;
             min-width: 0;
             padding: 0;
         }
@@ -1401,7 +1398,7 @@ footer {
                 position: sticky;
                 top: 100px;
                 width: 100%;
-                margin: 0;
+                margin: 25px;
                 padding: 12px;
                 border: 1px solid #D9DDDF;
                 border-radius: 22px;
@@ -1414,6 +1411,8 @@ footer {
                 width: 100%;
                 margin-top: 20px;
                 border-top: 1px solid #D9DDDF;
+                display:flex;
+                height: 100%;
             }
 
             .proyecto-punto-texto {
@@ -1421,7 +1420,7 @@ footer {
                 align-items: flex-start;
                 gap: 16px;
                 width: 100%;
-                padding: 12px 8px;
+                padding: 20px 8px;
                 border: 0;
                 border-bottom: 1px solid #D9DDDF;
                 background: transparent;
@@ -1472,6 +1471,7 @@ footer {
                 align-self: stretch;
                 border: 1px solid #D9DDDF;
                 border-radius: 22px;
+                width: 55%;
             }
 
             .carrusel-pista {
