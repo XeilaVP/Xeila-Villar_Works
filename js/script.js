@@ -132,6 +132,123 @@ document.addEventListener("click", (e) => {
 });
 
     // =========================================
+    // COMPONENTES REUTILIZABLES DE PROYECTOS
+    // =========================================
+
+    // Números vinculados a una explicación en cualquier proyecto.
+    document.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
+        const controles = [...grupo.querySelectorAll("[data-punto]")];
+        if (!controles.length) return;
+
+        function activar(numero) {
+            controles.forEach(control => {
+                const activo = control.dataset.punto === numero;
+                control.classList.toggle("activo", activo);
+                control.setAttribute("aria-pressed", String(activo));
+            });
+        }
+
+        controles.forEach(control => {
+            control.addEventListener("click", () => activar(control.dataset.punto));
+        });
+
+        activar(controles[0].dataset.punto);
+    });
+
+    // Sincroniza el texto con el carrusel global existente.
+    document.querySelectorAll("[data-carrusel-texto]").forEach(bloque => {
+        const pista = bloque.querySelector(".carrusel-pista");
+        const textos = [...bloque.querySelectorAll("[data-slide-texto]")];
+        const contador = bloque.querySelector(".proyecto-carrusel-contador");
+        if (!pista || !textos.length) return;
+
+        let pendiente = false;
+
+        function actualizar() {
+            pendiente = false;
+            const total = pista.children.length;
+            if (!total || !pista.clientWidth) return;
+
+            const actual = Math.max(0, Math.min(total - 1,
+                Math.round(pista.scrollLeft / pista.clientWidth)
+            ));
+
+            textos.forEach(texto => {
+                texto.hidden = Number(texto.dataset.slideTexto) !== actual;
+            });
+
+            if (contador) {
+                contador.textContent = `${String(actual + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+            }
+        }
+
+        pista.addEventListener("scroll", () => {
+            if (!pendiente) {
+                pendiente = true;
+                requestAnimationFrame(actualizar);
+            }
+        }, { passive: true });
+
+        window.addEventListener("resize", actualizar);
+        actualizar();
+    });
+
+    // Galería con pestañas reutilizable (por ejemplo, capturas del test).
+    document.querySelectorAll("[data-galeria]").forEach(galeria => {
+        const imagen = galeria.querySelector("[data-galeria-imagen]");
+        const botones = [...galeria.querySelectorAll("[data-imagen]")];
+        if (!imagen) return;
+
+        botones.forEach(boton => {
+            boton.addEventListener("click", () => {
+                imagen.src = boton.dataset.imagen;
+                imagen.alt = boton.dataset.alt || "Imagen de la galería";
+                botones.forEach(opcion => {
+                    if (opcion === boton) opcion.setAttribute("aria-current", "true");
+                    else opcion.removeAttribute("aria-current");
+                });
+            });
+        });
+    });
+
+    // Ampliación reutilizable para imágenes marcadas con data-ampliar.
+    let dialogo;
+
+    function ampliar(imagen) {
+        if (!dialogo) {
+            dialogo = document.createElement("dialog");
+            dialogo.className = "imagen-ampliada";
+            dialogo.innerHTML = `
+                <button type="button" class="imagen-ampliada-cerrar" aria-label="Cerrar imagen">×</button>
+                <img alt="">
+            `;
+            document.body.appendChild(dialogo);
+            dialogo.querySelector(".imagen-ampliada-cerrar").addEventListener("click", () => dialogo.close());
+            dialogo.addEventListener("click", evento => {
+                if (evento.target === dialogo) dialogo.close();
+            });
+        }
+
+        const ampliada = dialogo.querySelector("img");
+        ampliada.src = imagen.src;
+        ampliada.alt = imagen.alt;
+        dialogo.showModal();
+    }
+
+    document.querySelectorAll("img[data-ampliar]").forEach(imagen => {
+        imagen.tabIndex = 0;
+        imagen.setAttribute("role", "button");
+        imagen.setAttribute("aria-label", `Ampliar imagen: ${imagen.alt || "captura"}`);
+        imagen.addEventListener("click", () => ampliar(imagen));
+        imagen.addEventListener("keydown", evento => {
+            if (evento.key === "Enter" || evento.key === " ") {
+                evento.preventDefault();
+                ampliar(imagen);
+            }
+        });
+    });
+
+    // =========================================
     // CURSOR PERSONALIZADO
     // =========================================
 

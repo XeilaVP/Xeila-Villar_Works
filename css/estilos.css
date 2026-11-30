@@ -942,6 +942,42 @@ footer {
     }
 }
 
+.imagen-ampliada {
+    width: min(94vw, 1500px);
+    max-width: 1500px;
+    max-height: 94dvh;
+    padding: 45px 16px 16px;
+    border: 0;
+    border-radius: 16px;
+    background: #FAFBFB;
+
+    &::backdrop { background: rgba(18, 20, 25, .88); }
+
+    img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: calc(94dvh - 65px);
+        margin: 0 auto;
+        object-fit: contain;
+    }
+
+    .imagen-ampliada-cerrar {
+        position: absolute;
+        top: 8px;
+        right: 12px;
+        width: 34px;
+        height: 34px;
+        border: 0;
+        border-radius: 50%;
+        background: #21232A;
+        color: #FAFBFB;
+        font-size: 23px;
+        cursor: pointer;
+    }
+}
+
 .modal-contenido { padding: 60px 5% 55px; }
 
 .proyecto-detalle {
@@ -969,6 +1005,65 @@ footer {
     > section {
         width: 100%;
         margin: 0 0 95px;
+    }
+
+    /* Componentes interactivos compartidos de las fichas */
+    img[data-ampliar] { cursor: zoom-in; }
+
+    .proyecto-detalle-mockup {
+        display: block;
+        padding: 0;
+        border: 0;
+    }
+
+    .proyecto-detalle-imagen-text:has(> .text:only-child) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .imagen-interactiva {
+        position: relative;
+        width: min(100%, 1120px);
+        margin: 0 auto;
+
+        > img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: none;
+            object-fit: contain;
+            border-radius: 0;
+            background: transparent;
+        }
+    }
+
+    .punto-interactivo {
+        position: absolute;
+        z-index: 2;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        padding: 0;
+        border: 2px solid #FAFBFB;
+        border-radius: 50%;
+        background: #BD802C;
+        color: #21232A;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, .25);
+        cursor: pointer;
+        transition: transform .2s ease, background .2s ease;
+
+        &:hover,
+        &:focus-visible {
+            transform: translate(-50%, -50%) scale(1.15);
+            background: #F2B768;
+            outline: 2px solid #21232A;
+        }
     }
 
     /* Cabecera: se utiliza la clase que ya existía */
@@ -1072,10 +1167,11 @@ footer {
 
         img {
             width: 100%;
-            max-height: 570px;
-            object-fit: cover;
+            object-fit: contain;
             border-radius: 22px;
             padding: 10px;
+            width: 80%;
+            margin: 80px auto;
         }
     }
 
@@ -1147,9 +1243,52 @@ footer {
 
             h3 { color: #F2B768; }
         }
+        /* Mapa funcional a ancho completo */
+        &.proyecto-detalle-mapa {
+            > h3 {
+                margin: 22px 0 12px;
+                font-size: clamp(32px, 4vw, 58px);
+                font-weight: 750;
+                letter-spacing: -.06em;
+                line-height: 1.1;
+            }
+
+            > p {
+                max-width: 720px;
+                margin-bottom: 28px;
+            }
+
+            em {
+                color: #BD802C;
+                font-family: 'Noto Serif Display', Georgia, serif;
+                font-weight: 400;
+            }
+
+            figure {
+                width: 80%;
+                margin: 0;
+                padding: 15px;
+                background: #F0F1F1;
+                border: 1px solid #D9DDDF;
+                border-radius: 22px;
+                margin: 30px auto;
+
+                img {
+                    width: 100%;
+                    max-height: none;
+                    border-radius: 12px;
+                }
+
+                figcaption {
+                    margin-top: 12px;
+                    color: #63666D;
+                    font-size: 12px;
+                }
+            }
+        }
     }
 
-    /* 02 / Solución y 05 / Evolución: composiciones imagen + texto */
+    /* Composición compartida: imagen + texto y sus variantes */
     .proyecto-detalle-imagen-text {
         display: grid;
         grid-template-columns: .96fr 1.04fr;
@@ -1253,9 +1392,243 @@ footer {
                 }
             }
         }
+
+        /* Imagen numerada vinculada con su explicación */
+        &.proyecto-detalle-numerado {
+            align-items: start;
+
+            .imagen-interactiva {
+                position: sticky;
+                top: 100px;
+                width: 100%;
+                margin: 0;
+                padding: 12px;
+                border: 1px solid #D9DDDF;
+                border-radius: 22px;
+                background: #EAEBEB;
+
+                > img { border-radius: 12px; }
+            }
+
+            .proyecto-detalle-puntos {
+                width: 100%;
+                margin-top: 20px;
+                border-top: 1px solid #D9DDDF;
+            }
+
+            .proyecto-punto-texto {
+                display: flex;
+                align-items: flex-start;
+                gap: 16px;
+                width: 100%;
+                padding: 12px 8px;
+                border: 0;
+                border-bottom: 1px solid #D9DDDF;
+                background: transparent;
+                color: #21232A;
+                text-align: left;
+                cursor: pointer;
+                transition: background .2s ease;
+
+                &:hover,
+                &.activo { background: #F0F1F1; }
+
+                .proyecto-punto-numero {
+                    flex: 0 0 32px;
+                    color: #BD802C;
+                    font-size: 19px;
+                    font-weight: 800;
+                }
+
+                strong {
+                    display: block;
+                    font-size: 15px;
+                    font-weight: 750;
+                }
+
+                small {
+                    display: block;
+                    margin-top: 4px;
+                    font-size: 13px;
+                    font-weight: 400;
+                    line-height: 1.4;
+                    color: #535A60;
+                }
+            }
+
+            .punto-interactivo.activo {
+                background: #F2B768;
+                transform: translate(-50%, -50%) scale(1.13);
+            }
+        }
+
+        /* Carrusel con textos laterales sincronizados */
+        &.proyecto-detalle-visor {
+            align-items: stretch;
+
+            .carrusel {
+                display: flex;
+                flex-direction: column;
+                align-self: stretch;
+                border: 1px solid #D9DDDF;
+                border-radius: 22px;
+            }
+
+            .carrusel-pista {
+                flex: 1 1 auto;
+                min-height: 390px;
+                align-items: stretch;
+            }
+
+            .proyecto-carrusel-slide {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0;
+                padding: 20px;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    max-height: 510px;
+                    aspect-ratio: auto;
+                    object-fit: contain;
+                    padding: 0;
+                    border-radius: 10px;
+                    background: transparent;
+                }
+            }
+
+            .proyecto-carrusel-contador {
+                font-size: 13px;
+                font-weight: 700;
+                color: #BD802C;
+            }
+
+            .proyecto-carrusel-texto {
+                margin-top: 24px;
+                padding-top: 20px;
+                border-top: 1px solid #D9DDDF;
+
+                &[hidden] { display: none; }
+
+                h3 {
+                    font-size: clamp(24px, 2.4vw, 36px);
+                    margin-bottom: 20px;
+                }
+
+                p { margin-bottom: 14px; }
+            }
+        }
+
+        /* Flujo de uso, con pasos y capturas */
+        &.proyecto-detalle-flujo {
+            display: block;
+            grid-template-columns: 1fr;
+
+            .text {
+                width: 100%;
+                margin-bottom: 30px;
+            }
+
+            .text > p { max-width: 750px; }
+            h3 { max-width: 1000px; }
+
+            .proyecto-detalle-pasos {
+                display: grid;
+                grid-template-columns: repeat(5, minmax(0, 1fr));
+                gap: 18px;
+                margin: 38px 0;
+
+                > div {
+                    border-top: 1px solid #6C7177;
+                    padding-top: 17px;
+                }
+
+                strong {
+                    display: block;
+                    color: #F2B768;
+                    font-size: 15px;
+                    font-weight: 800;
+                    margin-bottom: 22px;
+                }
+
+                h4 {
+                    margin: 0 0 8px;
+                    font-size: 17px;
+                    font-weight: 700;
+                }
+
+                p {
+                    font-size: 13px;
+                    line-height: 1.5;
+                }
+            }
+
+            .proyecto-detalle-evidencias {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 18px;
+
+                figure {
+                    min-width: 0;
+                    margin: 0;
+                    background: #F0F1F1;
+                    border-radius: 18px;
+                    overflow: hidden;
+                }
+
+                img {
+                    width: 100%;
+                    height: 245px;
+                    max-height: none;
+                    padding: 15px;
+                    object-fit: contain;
+                    background: #F0F1F1;
+                    border-radius: 0;
+                }
+
+                figcaption {
+                    padding: 14px;
+                    color: #21232A;
+                    font-size: 13px;
+                    line-height: 1.4;
+
+                    b {
+                        margin-right: 8px;
+                        color: #BD802C;
+                        font-weight: 800;
+                    }
+                }
+            }
+
+            .proyecto-detalle-nota {
+                max-width: 920px;
+                margin-top: 25px;
+            }
+        }
+
+        /* Lista de decisiones dentro de una sección imagen + texto */
+        .proyecto-detalle-decisiones {
+            margin-top: 24px;
+            border-top: 1px solid #D9DDDF;
+
+            > div {
+                padding: 17px 0;
+                border-bottom: 1px solid #D9DDDF;
+            }
+
+            h4 {
+                margin: 0 0 8px;
+                font-size: 17px;
+                font-weight: 750;
+            }
+
+            p { margin: 0; }
+        }
     }
 
-    /* 04 / Desarrollo: una sola sección. ÚNICA clase nueva para este patrón */
+    /* Tarjetas editoriales compartidas */
     .proyecto-detalle-tarjetas {
         > h3 {
             max-width: 850px;
@@ -1319,9 +1692,47 @@ footer {
                 }
             }
         }
+        /* Galería de capturas con pestañas reutilizables */
+        .proyecto-detalle-galeria {
+            display: flex;
+            flex-direction: column;
+
+            > img {
+                width: 100%;
+                height: 245px;
+                object-fit: contain;
+                border-radius: 12px;
+                background: #E9EAEB;
+            }
+
+            .galeria-opciones {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 6px;
+                padding: 8px 7px 12px;
+            }
+
+            .galeria-opcion {
+                padding: 6px 9px;
+                border: 1px solid #B9BFC3;
+                border-radius: 999px;
+                background: transparent;
+                color: #21232A;
+                font-size: 11px;
+                cursor: pointer;
+
+                &[aria-current="true"],
+                &:hover {
+                    background: #21232A;
+                    border-color: #21232A;
+                    color: #FAFBFB;
+                }
+            }
+        }
     }
 
-    /* 05 / Evolución: misma clase imagen-text + un modificador oscuro */
+    /* Variante de sección con fondo oscuro */
     .proyecto-detalle-oscuro {
         margin-left: -5%;
         margin-right: -5%;
@@ -1339,7 +1750,7 @@ footer {
         p { color: #E6E7E9; }
     }
 
-    /* Cierre: se reutiliza la última .proyecto-detalle-texto */
+    /* Cierre editorial de los casos de estudio */
     > .proyecto-detalle-texto:last-child {
         display: grid;
         grid-template-columns: 1.5fr .7fr;
@@ -1368,76 +1779,7 @@ footer {
     }
 }
 
-/* MOCKUP INTERACTIVO · FREELANCE CONNECT */
-
-.proyecto-detalle .proyecto-detalle-mockup {
-    display: block;
-    padding: 0;
-    border: 0;
-}
-
-/* Las secciones 02 y 03, ahora solo con texto,
-   ocupan todo el ancho disponible */
-.proyecto-detalle .proyecto-detalle-imagen-text:has(> .text:only-child) {
-    grid-template-columns: minmax(0, 1fr);
-}
-
-.proyecto-detalle .imagen-interactiva {
-    position: relative;
-    width: min(100%, 1120px);
-    margin: 0 auto;
-}
-
-.proyecto-detalle .imagen-interactiva > img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: none;
-    object-fit: contain;
-    border-radius: 0;
-    background: transparent;
-}
-
-/* NÚMEROS SOBRE LA IMAGEN */
-
-.proyecto-detalle .punto-interactivo {
-    position: absolute;
-    z-index: 2;
-    transform: translate(-50%, -50%);
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 34px;
-    height: 34px;
-    padding: 0;
-
-    border: 2px solid #FAFBFB;
-    border-radius: 50%;
-    background: #BD802C;
-    color: #21232A;
-
-    font-family: 'Inter', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    line-height: 1;
-
-    box-shadow: 0 3px 12px rgba(0, 0, 0, .25);
-    cursor: pointer;
-    transition: transform .2s ease, background .2s ease;
-}
-
-.proyecto-detalle .punto-interactivo:hover,
-.proyecto-detalle .punto-interactivo:focus-visible {
-    transform: translate(-50%, -50%) scale(1.15);
-    background: #F2B768;
-    outline: 2px solid #21232A;
-}
-
-
 /* PÁGINAS INDIVIDUALES DE PRODUCTO */
-
 #pagina-proyecto {
     width: 100%;
     padding: 140px 0 100px;
@@ -1445,28 +1787,11 @@ footer {
 
     > .contenido {
         width: 90%;
-        max-width: 1200px;
+        max-width: 1100px;
         padding: 0;
     }
 
-    .proyecto-detalle {
-        width: 100%;
-    }
-}
-@media (max-width: 700px) {
-    .proyecto-detalle .punto-interactivo {
-        width: 25px;
-        height: 25px;
-        font-size: 11px;
-        border-width: 1px;
-    }
-    #pagina-proyecto {
-        padding: 120px 0 60px;
-
-        > .contenido {
-            width: 92%;
-        }
-    }
+    .proyecto-detalle { width: 100%; }
 }
 
 /* =========================================================
@@ -1506,6 +1831,15 @@ footer {
         }
 
         .proyecto-detalle-tarjetas > div.flex { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+        .proyecto-detalle-imagen-text.proyecto-detalle-numerado .imagen-interactiva {
+            position: relative;
+            top: auto;
+        }
+
+        .proyecto-detalle-flujo .proyecto-detalle-pasos {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
     }
 }
 
@@ -1797,5 +2131,44 @@ footer {
             padding-bottom: 35px;
             border-radius: 17px;
         }
+
+        .punto-interactivo {
+            width: 25px;
+            height: 25px;
+            font-size: 11px;
+            border-width: 1px;
+        }
+
+        .proyecto-detalle-imagen-text.proyecto-detalle-visor {
+            .carrusel-pista { min-height: 300px; }
+            .proyecto-carrusel-slide { padding: 12px; }
+            .proyecto-carrusel-slide img { max-height: 400px; }
+        }
+
+        .proyecto-detalle-imagen-text.proyecto-detalle-flujo {
+            .proyecto-detalle-pasos {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .proyecto-detalle-evidencias {
+                grid-template-columns: 1fr;
+
+                img { height: 190px; }
+            }
+        }
+
+        .proyecto-detalle-tarjetas .proyecto-detalle-galeria > img {
+            height: 230px;
+        }
+
+        .proyecto-detalle-texto.proyecto-detalle-mapa figure {
+            padding: 6px;
+        }
+    }
+
+    #pagina-proyecto {
+        padding: 120px 0 60px;
+
+        > .contenido { width: 92%; }
     }
 }
