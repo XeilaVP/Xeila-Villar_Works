@@ -212,7 +212,7 @@ document.addEventListener("click", (e) => {
     });
 
     // Ampliación reutilizable para imágenes marcadas con data-ampliar.
-    let dialogo;
+    /* let dialogo;
 
     function ampliar(imagen) {
         if (!dialogo) {
@@ -247,7 +247,7 @@ document.addEventListener("click", (e) => {
             }
         });
     });
-
+    */
     // =========================================
     // CURSOR PERSONALIZADO
     // =========================================
