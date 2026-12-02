@@ -7,11 +7,11 @@ require __DIR__ . "/../includes/head.php";
 ?>
 
 <main id="pagina-proyecto" class="contenedor">
-    <div class="contenido m-columna">
-        <article class="proyecto-detalle">
+    <div class="contenido m-columna flex m-100 m-aic m-jcc">
+        <article class="flex m-columna m-aic proyecto-detalle">
 
             <!-- CABECERA: reutiliza la existente en el portfolio -->
-            <header class="proyecto-detalle-cabecera flex m-columna">
+            <header class="proyecto-detalle-cabecera m-100 flex m-columna">
                 <div class="flex m-jcsb">
                     <span>CASO DE ESTUDIO / 01</span>
                     <span>ELOGIA MEDIA · PRODUCTO INTERNO · 2026</span>
@@ -64,17 +64,16 @@ require __DIR__ . "/../includes/head.php";
                 </div>
             </section>
 
-            <!-- 02 · SOLUCIÓN: reutiliza imagen + texto y puntos interactivos -->
+            <!-- 02 · SOLUCIÓN: titular a ancho completo + imagen y lista debajo -->
             <section class="proyecto-detalle-imagen-text proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo>
-                <div class="flex m-jcsb m-columna m-aic">
-                    <div class="text">
-                        <h2>02 · La solución</h2>
-                        <h3>Encontrar, filtrar y <em>decidir mejor.</em></h3>
-                        <p>El directorio organiza la exploración: permite identificar perfiles
-                            útiles antes de consultar en profundidad las fichas profesionales.</p>
-                    </div>
-                    <div class="imagen-interactiva">
-                        <img src="/imagenes/producto/freelance-connect/directorio.png" alt="Directorio de profesionales con buscador, filtros y tarjetas" data-ampliar>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>02 · La solución</h2>
+                    <h3>Encontrar, filtrar<br>y <em>decidir mejor.</em></h3>
+                    <p>Un directorio único como puerta de entrada, pensado para reconocer perfiles relevantes antes de abrir la información completa.</p>
+                </div>
+                <div class="proyecto-detalle-visual">
+                <div class="imagen-interactiva">
+                    <img src="/imagenes/producto/freelance-connect/directorio.png" alt="Directorio de profesionales con buscador, filtros y tarjetas" data-ampliar>
                         <button type="button" class="punto-interactivo" style="left: 67%; top: 3%" data-punto="1" aria-label="1. Búsqueda contextual">1</button>
                         <button type="button" class="punto-interactivo" style="left: 35%; top: 11%" data-punto="2" aria-label="2. Departamentos">2</button>
                         <button type="button" class="punto-interactivo" style="left: 9%; top: 40%" data-punto="3" aria-label="3. Filtros combinables">3</button>
@@ -82,9 +81,9 @@ require __DIR__ . "/../includes/head.php";
                         <button type="button" class="punto-interactivo" style="left: 89%; top: 41%" data-punto="5" aria-label="5. Favoritos">5</button>
                         <button type="button" class="punto-interactivo" style="left: 44%; top: 61%" data-punto="6" aria-label="6. Tarjetas comparables">6</button>
                         <button type="button" class="punto-interactivo" style="left: 96%; top: 3%" data-punto="7" aria-label="7. Administración">7</button>
-                    </div>
                 </div>
-                <div class="text">
+                    <p class="proyecto-detalle-indicacion">Pulsa un número para destacar su explicación · Pulsa la imagen para ampliarla</p>
+                </div>
                     <div class="proyecto-detalle-puntos flex m-columna">
                         <button type="button" class="proyecto-punto-texto" data-punto="1">
                             <span class="proyecto-punto-numero">01</span>
@@ -115,86 +114,99 @@ require __DIR__ . "/../includes/head.php";
                             <span><strong>Administración</strong><small>Gestiona usuarios, departamentos y funciones de seguimiento del producto.</small></span>
                         </button>
                     </div>
-                </div>
             </section>
 
             <!-- MAPA: bloque visual reutilizable a ancho completo -->
             <section class="proyecto-detalle-texto proyecto-detalle-mapa flex m-columna m-jcsb m-90">
-                <h2>02 · Arquitectura funcional</h2>
-                <h3>Mucho más que <em>un directorio.</em></h3>
-                <p>La búsqueda es la puerta de entrada a ocho áreas que conectan perfiles,
-                    economía, colaboraciones, comunicaciones, documentación y conocimiento compartido.</p>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>03 · Arquitectura funcional</h2>
+                    <h3>Mucho más que <em>un directorio.</em></h3>
+                    <p>La búsqueda es la puerta de entrada a ocho áreas que conectan perfiles,
+                        economía, colaboraciones, comunicaciones, documentación y conocimiento compartido.</p>
+                </div>
                 <figure class="proyecto-detalle-imagen">
                     <img src="/imagenes/producto/freelance-connect/mapa-funcional.jpg" alt="Mapa funcional de Freelance Connect y sus ocho áreas" data-ampliar loading="lazy">
                     <figcaption>Ocho áreas funcionales · Pulsa para ampliar</figcaption>
                 </figure>
             </section>
 
-            <!-- 03 · PRODUCTO: carrusel existente + bloque de texto sincronizado -->
-            <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-jcsb m-columna" data-carrusel-texto>
-                <div class="text m-50">
-                    <h2>03 · El producto</h2>
-                    <h3>Toda la colaboración, <em>en una ficha.</em></h3>
-                    <p>La tarjeta ayuda a explorar; la ficha reúne lo necesario para actuar.</p>
+            <!-- 03 · EL PRODUCTO: titular editorial y carrusel con texto sincronizado -->
+            <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>04 · El producto</h2>
+                    <h3>Toda la colaboración,<em>en una ficha.</em></h3>
+                    <p>El directorio permite explorar. La ficha permite actuar: consultar condiciones, preparar presupuestos, recuperar documentos y conservar el historial compartido.</p>
                 </div>
-                <div class="flex m-jcsb">
-                    <div class="carrusel m-60">
-                        <div class="carrusel-pista">
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-persona.png" alt="Datos personales y contacto" loading="lazy" data-ampliar>
-                            </figure>
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-contratos.png" alt="Contratos, estados y documentación" loading="lazy" data-ampliar>
-                            </figure>
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-especialidades.png" alt="Departamentos y especialidades" loading="lazy" data-ampliar>
-                            </figure>
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-tarifas.png" alt="Tarifas por tipo de servicio" loading="lazy" data-ampliar>
-                            </figure>
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-tareas.png" alt="Clientes tareas y materiales" loading="lazy" data-ampliar>
-                            </figure>
-                            <figure class="proyecto-carrusel-slide">
-                                <img src="/imagenes/producto/freelance-connect/ficha-comentarios.png" alt="Valoraciones y comentarios" loading="lazy" data-ampliar>
-                            </figure>
-                        </div>
-                        <div class="carrusel-controles">
-                            <button type="button" class="carrusel-btn" data-dir="-1" aria-label="Anterior">&#8592;</button>
-                            <span class="proyecto-carrusel-contador" aria-live="polite">01 / 06</span>
-                            <button type="button" class="carrusel-btn" data-dir="1" aria-label="Siguiente">&#8594;</button>
-                        </div>
+
+                <div class="carrusel proyecto-detalle-visor-panel">
+                    <div class="carrusel-pista">
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-persona.png" alt="Datos personales y contacto" loading="lazy" data-ampliar>
+                        </figure>
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-contratos.png" alt="Contratos, estados y documentación" loading="lazy" data-ampliar>
+                        </figure>
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-especialidades.png" alt="Departamentos y especialidades" loading="lazy" data-ampliar>
+                        </figure>
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-tarifas.png" alt="Tarifas por tipo de servicio" loading="lazy" data-ampliar>
+                        </figure>
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-tareas.png" alt="Clientes, tareas y materiales" loading="lazy" data-ampliar>
+                        </figure>
+                        <figure class="proyecto-carrusel-slide">
+                            <img src="/imagenes/producto/freelance-connect/ficha-comentarios.png" alt="Valoraciones y comentarios" loading="lazy" data-ampliar>
+                        </figure>
                     </div>
-                    <div class="text m-40">
-                        <div class="proyecto-carrusel-texto" data-slide-texto="0">
-                        <h3>La persona y sus <em>datos clave.</em></h3>
-                        <p>Nombre, ubicación, contacto y enlaces profesionales conviven en una ficha común. Las acciones para contactar o compartir están junto a la información que necesitan.</p>
-                        <p>Una única referencia para distintos departamentos y futuras colaboraciones.</p>
+
+                    <div class="text proyecto-detalle-visor-contenido">
+                        <div class="proyecto-carrusel-superior">
+                            <span class="proyecto-carrusel-contador" aria-live="polite">01 / 06</span>
+                            <span class="proyecto-carrusel-barra" aria-hidden="true"></span>
                         </div>
-                        <div class="proyecto-carrusel-texto" data-slide-texto="1" hidden>
-                        <h3>Condiciones y <em>contratos.</em></h3>
-                        <p>Cada contrato conserva su enlace, fecha, estado de firma y registro de envío, para saber qué documentación existe y dónde consultarla.</p>
-                        <p>No sustituye una herramienta de firma electrónica: organiza la documentación y su estado.</p>
+
+                        <div class="proyecto-carrusel-textos">
+                            <div class="proyecto-carrusel-texto" data-slide-texto="0">
+                                <h3>La persona y sus <em>datos clave.</em></h3>
+                                <p>Identificación, ubicación, contacto, enlaces profesionales y estado del perfil conviven en una ficha compartida. Las acciones de contactar y compartir aparecen junto a los datos que necesitan.</p>
+                                <p>Un mismo registro sirve a distintos departamentos y mantiene el contexto para futuras colaboraciones.</p>
+                            </div>
+                            <div class="proyecto-carrusel-texto" data-slide-texto="1" hidden>
+                                <h3>Condiciones y <em>contratos.</em></h3>
+                                <p>Cada contrato conserva su enlace, fecha, estado de firma y registro de envío, para saber qué documentación existe y dónde consultarla.</p>
+                                <p>No sustituye una herramienta de firma electrónica: organiza la documentación y su estado.</p>
+                            </div>
+                            <div class="proyecto-carrusel-texto" data-slide-texto="2" hidden>
+                                <h3>Competencias y <em>especialidades.</em></h3>
+                                <p>Una misma persona puede trabajar con varios departamentos y ofrecer distintas especialidades. Estas se organizan por separado de las tarifas.</p>
+                                <p>La clasificación no depende de que una competencia tenga un precio asignado.</p>
+                            </div>
+                            <div class="proyecto-carrusel-texto" data-slide-texto="3" hidden>
+                                <h3>Tarifas y <em>presupuestos.</em></h3>
+                                <p>Hora, mes, palabra, unidad y bolsa/pack pueden combinarse en un mismo perfil. Una calculadora permite preparar presupuestos con cantidades e IVA opcional.</p>
+                                <p>La captura muestra las tarifas y el acceso a la calculadora.</p>
+                            </div>
+                            <div class="proyecto-carrusel-texto" data-slide-texto="4" hidden>
+                                <h3>El historial de <em>cada colaboración.</em></h3>
+                                <p>Clientes, tareas y materiales se vinculan al profesional para conservar qué trabajo hizo, para quién y con qué recursos.</p>
+                                <p>Drive y ClickUp siguen alojando los archivos y tareas: la ficha guarda sus referencias.</p>
+                            </div>
+                            <div class="proyecto-carrusel-texto" data-slide-texto="5" hidden>
+                                <h3>Conocimiento que <em>se comparte.</em></h3>
+                                <p>Las puntuaciones ayudan a comparar perfiles, pero no explican el contexto. Por eso se añadieron comentarios con autoría y respuestas.</p>
+                                <p>Esta mejora se incorporó tras las pruebas con distintos equipos.</p>
+                            </div>
                         </div>
-                        <div class="proyecto-carrusel-texto" data-slide-texto="2" hidden>
-                        <h3>Competencias y <em>especialidades.</em></h3>
-                        <p>Una misma persona puede trabajar con varios departamentos y ofrecer distintas especialidades. Estas se organizan por separado de las tarifas.</p>
-                        <p>La clasificación no depende de que una competencia tenga un precio asignado.</p>
-                        </div>
-                        <div class="proyecto-carrusel-texto" data-slide-texto="3" hidden>
-                        <h3>Tarifas y <em>presupuestos.</em></h3>
-                        <p>Hora, mes, palabra, unidad y bolsa/pack pueden combinarse en un mismo perfil. Una calculadora permite preparar presupuestos con cantidades e IVA opcional.</p>
-                        <p>La captura muestra las tarifas y el acceso a la calculadora.</p>
-                        </div>
-                        <div class="proyecto-carrusel-texto" data-slide-texto="4" hidden>
-                        <h3>El historial de <em>cada colaboración.</em></h3>
-                        <p>Clientes, tareas y materiales se vinculan al profesional para conservar qué trabajo hizo, para quién y con qué resources .</p>
-                        <p>Drive y ClickUp siguen alojando los archivos y tareas: la ficha guarda sus referencias.</p>
-                        </div>
-                        <div class="proyecto-carrusel-texto" data-slide-texto="5" hidden>
-                        <h3>Conocimiento que <em>se comparte.</em></h3>
-                        <p>Las puntuaciones ayudan a comparar perfiles, pero no explican el contexto. Por eso se añadieron comentarios con autoría y respuestas.</p>
-                        <p>Esta mejora se incorporó tras las pruebas con distintos equipos.</p>
+
+                        <div class="carrusel-controles">
+                            <div class="proyecto-carrusel-indicadores" aria-hidden="true">
+                                <span></span><span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                            <div class="proyecto-carrusel-flechas">
+                                <button type="button" class="carrusel-btn" data-dir="-1" aria-label="Anterior">&#8592;</button>
+                                <button type="button" class="carrusel-btn" data-dir="1" aria-label="Siguiente">&#8594;</button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -202,8 +214,8 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- 04 · CASO DE USO: bloque oscuro existente, a ancho completo -->
             <section class="proyecto-detalle-imagen-text proyecto-detalle-oscuro proyecto-detalle-flujo flex m-columna m-jcsb">
-                <div class="text">
-                    <h2>04 · Un caso de uso real</h2>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>05 · Un caso de uso real</h2>
                     <h3>De una tarea en ClickUp <em>a una colaboración.</em></h3>
                     <p>Cuando una tarea se marca como externalizada, Freelance Connect permite
                         asignar conscientemente un profesional y conservar la referencia del trabajo.</p>
@@ -235,28 +247,29 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- 05 · DESARROLLO: reutiliza patrón imagen + texto -->
             <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
-                <div class="text">
-                    <h2>05 · Diseño y desarrollo</h2>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>06 · Diseño y desarrollo</h2>
                     <h3>Ordenar los datos también era <em>diseñar el producto.</em></h3>
                     <p>Desarrollé la aplicación con React y TypeScript, utilizando Lovable como apoyo,
                         y mantuve la base de datos PostgreSQL en un proyecto Supabase independiente.</p>
-                    <img class="m-60" src="/imagenes/producto/freelance-connect/datos.png" alt="Modelo de datos de Freelance Connect en pgAdmin" data-ampliar loading="lazy">
                 </div>
-                <div class="text">
-                    <div class="proyecto-detalle-decisiones">
-                        <div><h4>01 · Una ficha, múltiples relaciones</h4><p>Departamentos, tarifas, clientes, tareas, materiales y contratos se relacionan sin duplicar al profesional.</p></div>
-                        <div><h4>02 · Migración con revisión humana</h4><p>La auditoría de CSV permite comparar campos y resolver discrepancias antes de aplicar cambios.</p></div>
-                        <div><h4>03 · Integraciones sin copiar archivos</h4><p>Drive, Gmail y ClickUp siguen siendo los entornos originales; la plataforma registra los vínculos relevantes.</p></div>
-                    </div>
+                <img src="/imagenes/producto/freelance-connect/datos.png" alt="Modelo de datos de Freelance Connect en pgAdmin" data-ampliar loading="lazy">
+                <div class="proyecto-detalle-decisiones">
+                    <div><h4>01 · Una ficha, múltiples relaciones</h4><p>Departamentos, tarifas, clientes, tareas, materiales y contratos se relacionan sin duplicar al profesional.</p></div>
+                    <div><h4>02 · Migración con revisión humana</h4><p>La auditoría de CSV permite comparar campos y resolver discrepancias antes de aplicar cambios.</p></div>
+                    <div><h4>03 · Integraciones sin copiar archivos</h4><p>Drive, Gmail y ClickUp siguen siendo los entornos originales; la plataforma registra los vínculos relevantes.</p></div>
                 </div>
+                
             </section>
 
             <!-- 06 · TESTING: patrón de tarjetas reutilizado -->
             <section class="proyecto-detalle-texto proyecto-detalle-tarjetas flex m-columna m-jcsb m-90">
                 <h2>06 · Testing y evolución</h2>
-                <h3>Construir, probar y <em>mejorar.</em></h3>
-                <p>Las pruebas con departamentos que iban utilizando la herramienta dieron lugar
+                <div class="text proyecto-detalle-encabezado">
+                    <h3>Construir, probar y <em>mejorar.</em></h3>
+                    <p>Las pruebas con departamentos que iban utilizando la herramienta dieron lugar
                     a mejoras en la navegación, las comunicaciones y los comentarios sobre colaboraciones.</p>
+                </div>
                 <div class="flex m-jcsb m-columna t-fila">
                     <div>
                         <div class="proyecto-detalle-imagen proyecto-detalle-galeria" data-galeria>
