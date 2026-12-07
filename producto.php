@@ -62,7 +62,7 @@ require __DIR__ . "/includes/head.php";
                     </div>
 
                     <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen" data-proyecto aria-label="Ver Freelance Board">
-                        <img src="imagenes/producto/freelance-connect-mockup.png" alt="Freelance Board">
+                        <img src="imagenes/producto/freelance-connect/freelance-connect-mockup.png" alt="Freelance Board">
                     </a>
 
                     <div class="producto-proyecto-info">

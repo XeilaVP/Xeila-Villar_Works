@@ -24,50 +24,55 @@ require __DIR__ . "/../includes/head.php";
                     <span>TypeScript</span>
                     <span>Lovable</span>
                     <span>Supabase</span>
+                    <span>PgAdmin</span>
                 </p>
                 <div class="proyecto-detalle-texto">
-                    <h2>De una base de contactos dispersa a una herramienta que conecta profesionales,
-                        condiciones y experiencias de colaboración.</h2>
+                    <h2>De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
                     <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
-                        de talento externo, conservando el conocimiento compartido entre los equipos.</p>
+                        de profesionales externos, conservando el conocimiento compartido entre los equipos.</p>
                 </div>
 
             </header>
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
-                <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png" class="m-80" alt="Freelance Connect en un portátil" data-ampliar>
+                <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png" class="m-70" alt="Freelance Connect en un portátil" data-ampliar>
             </section>
 
             <!-- 01 · BRIEF: patrón de dos columnas existente -->
             <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90">
-                <h2>01 · Brief</h2>
+                <div class="text proyecto-detalle-encabezado">
+                    <h2>02 / Brief · Elpunto de partida</h2>
+                    <h3>El problema no era solo <em>encontrar un contacto.</em></h3>
+                    <p>La información existía, pero no estaba conectada: cada departamento conservaba parte del conocimiento sobre las personas con las que había trabajado. </p>
+                </div>
                 <div class="flex m-jcsa t-fila m-columna">
                     <div class="column1">
                         <h3>Contexto</h3>
                         <h4>Cuando un Excel deja de ser suficiente.</h4>
                         <p>El registro de freelancers reunía datos de contacto, departamentos,
-                            especialidades, tareas y precios en un libro de 24 pestañas.
+                            especialidades, tareas realizadas hace meses e incluso años y distintas tarifas <b>en un excel de 24 pestañas</b>.
                             Con el aumento de las colaboraciones, aparecieron duplicados,
                             formatos heterogéneos y datos difíciles de consultar.</p>
-                        <p>El reto no era copiar el archivo en una interfaz, sino ordenar
-                            la información para que pudiera compartirse y mantenerse.</p>
                     </div>
                     <div class="column2">
                         <h3>El problema</h3>
-                        <h4>¿Con quién trabajamos y qué sabemos de esa colaboración?</h4>
+                        <h4>¿Con quién trabajamos y qué histórico tenemos?</h4>
                         <p>Localizar a un profesional suponía consultar distintas pestañas,
                             recuperar documentación y preguntar a compañeros por trabajos anteriores,
                             tarifas o disponibilidad.</p>
-                        <p>Hacía falta un punto común donde encontrar, comparar,
-                            presupuestar y registrar la experiencia de cada colaboración.</p>
+                        <p>Hacía falta un punto común donde encontrar, consultar,
+                            comparar tarifas y registrar la experiencia de cada colaboración.</p>
                     </div>
                 </div>
+                <h5>El reto no era copiar el archivo en una interfaz, sino ordenar
+                        la información para que pudiera compartirse de forma mucho más eficiente.</h5>
+                
             </section>
 
              <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
             <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto>
                 <div class="text proyecto-detalle-encabezado">
-                    <h2>02 · La solución</h2>
+                    <h2>02 / La solución</h2>
                     <h3>Encontrar, filtrar y <em>decidir mejor.</em></h3>
                     <p>Un directorio único como puerta de entrada, 
                         pensado para reconocer perfiles relevantes 
@@ -164,7 +169,7 @@ require __DIR__ . "/../includes/head.php";
             <!-- 03 · EL PRODUCTO: titular a ancho completo + imagen y lista debajo -->
             <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo>
                 <div class="text proyecto-detalle-encabezado">
-                    <h2>03 · El producto</h2>
+                    <h2>03 / El producto</h2>
                     <h3>Toda la colaboración <em>en unsa sola ficha.</em></h3>
                     <p>El directorio permite explorar. La ficha permite actuar: consultar condiciones, 
                         preparar presupuestos, recuperar documentos y conservar el historial compartido.</p>
@@ -184,48 +189,63 @@ require __DIR__ . "/../includes/head.php";
                         <button type="button" class="proyecto-punto-texto" data-punto="1">
                             <span class="proyecto-punto-numero">01</span>
                             <span><strong>La persona y sus datos clave.</strong>
-                            <small>Identificación, ubicación, contacto, enlaces profesionales y estado del perfil conviven en una ficha compartida. 
-                                Las acciones de contactar y compartir aparecen junto a los datos que necesitan. 
+                            <small>Identificación, ubicación, contacto, enlaces profesionales y estado del perfil conviven en una ficha compartida. </small>
+                            <small>Las acciones de contactar y compartir aparecen junto a los datos que necesitan. 
                                 Un mismo registro sirve a distintos departamentos y mantiene el contexto para futuras colaboraciones.</small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="2">
                             <span class="proyecto-punto-numero">02</span>
                             <span><strong>Condiciones y contratos.</strong>
                             <small>Cada contrato conserva su enlace, fecha, 
-                                estado de firma y registro de envío, 
-                                para saber qué documentación existe y dónde consultarla. 
-                                No sustituye una herramienta de firma electrónica: organiza 
+                                estado (firmado / pendiente de firma) y registro de envío, 
+                                para saber qué documentación existe y dónde consultarla. </small>
+                            <small>No sustituye una herramienta de firma electrónica pero organiza 
                                 la documentación y su estado.</small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="3">
                             <span class="proyecto-punto-numero">03</span>
                             <span><strong>Competencias y especialidades.</strong>
-                            <small>Una misma persona puede trabajar con varios departamentos y 
-                                ofrecer distintas especialidades. Estas se organizan por separado 
-                                de las tarifas. La clasificación no depende de que una competencia 
-                                tenga un precio asignado.</small></span>
+                            <small>Una misma persona puede realizar trabajos para varios departamentos 
+                                (social media y diseño,por ejemplo) y dentro de cada departamento puede 
+                                ofrecer distintas especialidades (edición de video, ilustración, etc). </small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="4">
                             <span class="proyecto-punto-numero">04</span>
-                            <span><strong>Tarifas y presupuestos.</strong>
-                            <small>Hora, mes, palabra, unidad y bolsa/pack pueden combinarse en un mismo perfil. 
-                                Una calculadora permite preparar presupuestos con cantidades e IVA opcional. 
-                                La captura muestra las tarifas y el acceso a la calculadora.</small></span>
+                            <span><strong>Tarifas adaptadas a cada servicio.</strong>
+                            <small>Revisando los registros nos dimos cuenta de que un mismo freelance
+                                tenía distintas tarifas dependiendo del proyecto. 
+                                En ocasiones tarifaba por hora, otras por mes y para servicios muy concretos como 
+                                SEO, también por palabra o unidad (post, por ejemplo). Comprendimos la necesidad de 
+                                incluir los distintos tipos de tarifas, pudiendo combinarlas en un mismo presupuesto. </small>
+                            <small>
+                                Incorporamos una calculadora que permite preparar presupuestos directamente desde la plataforma
+                                seleccionando las tarifas de manera que de un vistazo se pueda ver el costo y valorar la contratación 
+                                según la rentabilidad del cliente o proyecto. </small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="5">
                             <span class="proyecto-punto-numero">05</span>
-                            <span><strong>El historial de cada colaboración.</strong>
-                            <small>Clientes, tareas y materiales se vinculan al profesional 
-                                para conservar qué trabajo hizo, para quién y con qué recursos.
-                                Drive y ClickUp siguen alojando los archivos y tareas: 
-                                la ficha guarda sus referencias.</small></span>
+                            <span><strong>El historial no termina en la contratación.</strong>
+                            <small>Una de las cosas más tediosas de trabajar con profesionales 
+                                externos es recabar la información y materiales que se le comparten de cada 
+                                cliente o proyecto. Decidimos incorporar un registro de los clientes, tareas y materiales 
+                                que se le comparten a cada freelance conservando así qué trabajo hizo, para quién y con qué recursos.
+                                </small>
+                                <small>
+                                Para evitar la sobrecarga por archivos editables de gran tamaño en la plataforma
+                                se tomó la decisión de manter los archivos enDrive y ClickUp 
+                                mientras que la ficha guarda sus enlaces para ahorrar tiempo enviando de nuevo 
+                                el material en futuras tareas relacionadas.</small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="6">
                             <span class="proyecto-punto-numero">06</span>
-                            <span><strong>Conocimiento que se comparte.</strong>
-                            <small>Las puntuaciones ayudan a comparar perfiles, 
-                                pero no explican el contexto. Por eso se añadieron comentarios con autoría y respuestas.
-                                Esta mejora se incorporó tras las pruebas con distintos equipos.</small></span>
+                            <span><strong>La experiencia es un punto clave.</strong>
+                            <small>Después de la búsqueda y contratación de un profesional externo,
+                                los equipos compartían la experiencia de trabajo de manera informal, 
+                                en una llamada o en la oficina, sin ningún tipo de registro. 
+                                Esto dificultaba recordar quíen trabajó con quién y cómo fue la experiencia. 
+                            </small>
+                            <small>Incorporar puntuaciones y comentarios con autoría ayuda a reducir tiempos de búsqueda
+                                y contacto con profesionales que han trabajado eficientemente en proyectos similares.</small></span>
                         </button>
                     </div>
             </section>
@@ -233,12 +253,12 @@ require __DIR__ . "/../includes/head.php";
             <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
             <section class="proyecto-detalle-mapa">
                 <div class="text proyecto-detalle-encabezado">
-                    <h2>03 · Arquitectura funcional</h2>
+                    <h2>03 / Arquitectura funcional</h2>
                     <h3>Mucho más que <em>un directorio.</em></h3>
-                    <p>La búsqueda es la puerta de entrada a ocho áreas que conectan perfiles,
-                        economía, colaboraciones, comunicaciones, documentación y conocimiento compartido.</p>
+                    <p>La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
+                        colaboraciones, comunicación, documentación y conocimiento compartido.</p>
                 </div>
-                <figure class="proyecto-detalle-imagen">
+                <figure>
                     <img src="/imagenes/producto/freelance-connect/mapa-funcional.jpg" alt="Mapa funcional de Freelance Connect y sus ocho áreas" data-ampliar loading="lazy">
                 </figure>
             </section>
@@ -247,17 +267,18 @@ require __DIR__ . "/../includes/head.php";
             <div class="proyecto-detalle-oscuro flex m-columna m-jcc m-aic m-100">   
                 <section class="proyecto-detalle-flujo m-100">
                     <div class="text proyecto-detalle-encabezado">
-                        <h2>05 · Un caso de uso real</h2>
+                        <h2>05 / Un caso de uso real</h2>
                         <h3>De una tarea en ClickUp <em>a una colaboración.</em></h3>
-                        <p>Cuando una tarea se marca como externalizada, Freelance Connect permite
-                            asignar conscientemente un profesional y conservar la referencia del trabajo.</p>
+                        <p>Adaptar a todo un equipo a usar una herramienta nueva lleva tiempo. Por eso decidí
+                            crear un flujo que permitiese a los empleados, que utilizan Clickup como herramienta de gestión
+                            de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
                     </div>
                     <div class="proyecto-detalle-pasos">
-                        <div><strong>01</strong><h4>Marcar tarea</h4><p>Se añade la etiqueta «Externalizada» en ClickUp.</p></div>
-                        <div><strong>02</strong><h4>Acceder</h4><p>El webhook publica un comentario con el enlace.</p></div>
-                        <div><strong>03</strong><h4>Seleccionar</h4><p>El usuario elige al profesional adecuado.</p></div>
-                        <div><strong>04</strong><h4>Vincular</h4><p>La tarea queda registrada en su ficha.</p></div>
-                        <div><strong>05</strong><h4>Documentar</h4><p>Se vinculan materiales, comunicaciones e historial.</p></div>
+                        <div><strong>01</strong><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
+                        <div><strong>02</strong><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
+                        <div><strong>03</strong><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
+                        <div><strong>04</strong><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
+                        <div><strong>05</strong><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
@@ -280,14 +301,14 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90">
                 <!-- Encabezado editorial común -->
                 <div class="proyecto-detalle-encabezado">
-                    <h2>06 · Testing y evolución</h2>
+                    <h2>06 / Testing y evolución</h2>
                     <h3>No solo construir. <em>Probar y mejorar.</em></h3>
                     <p>Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
                 </div>
 
                 <!-- BLOQUE 1: TEST DE USABILIDAD -->
                 <div class="proyecto-validacion-principal">
-                    <div class="proyecto-detalle-imagen proyecto-detalle-galeria column1" data-galeria>
+                    <div class="proyecto-detalle-galeria column1" data-galeria>
                         <img src="/imagenes/producto/freelance-connect/test-ejecucion.png"
                              alt="Realización del test de usabilidad"
                              data-galeria-imagen data-ampliar loading="lazy">
@@ -315,16 +336,18 @@ require __DIR__ . "/../includes/head.php";
                         <div>
                             <h3>INSTRUMENTO DE VALIDACIÓN</h3>
                             <h4>Un test de usabilidad dentro de la aplicación.</h4>
-                            <p>Desarrollé un módulo reutilizable para configurar tareas, recoger respuestas y observaciones y registrar el tiempo de ejecución sin interrumpir la navegación. Se utilizó con equipos internos y continúa disponible en el código, aunque ahora esté oculto.</p>
+                            <p>En la fase previa a la validación, era necesario conocer la experiencia y necesidades de mejora desde
+                                el punto de vista de los usuarios, por eso completé el desarrollo con un módulo reutilizable para configurar tareas, recoger respuestas y observaciones y registrar el tiempo de ejecución sin interrumpir la navegación.</p>
+                            <p>Estas pruebas de validación no se quedaron en una presentación de resultados, sino que dieron lugar a mejoras sobre qué funcionalidades necesitaban optimizarse según los responsables de la búsqueda, contratación y registro de los freelances.</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- 06 · DESARROLLO: reutiliza patrón imagen + texto -->
+            <!-- 07 · DESARROLLO: reutiliza patrón imagen + texto -->
             <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
                 <div class="text proyecto-detalle-encabezado">
-                    <h2>06 · Diseño y desarrollo</h2>
+                    <h2>07 / Diseño y desarrollo</h2>
                     <h3>Ordenar los datos también era <em>diseñar el producto.</em></h3>
                     <p>Desarrollé la aplicación con React y TypeScript, utilizando Lovable como apoyo,
                         y mantuve la base de datos PostgreSQL en un proyecto Supabase independiente.</p>
@@ -339,7 +362,7 @@ require __DIR__ . "/../includes/head.php";
                 </div>
             </section>
 
-            <!-- 07 · CIERRE: patrón editorial existente -->
+            <!-- CIERRE: patrón editorial existente -->
             <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
                 <h2>De un listado de contactos a una <em>memoria operativa.</em></h2>
                 <p>Este proyecto me permitió trabajar desde el análisis de necesidades y el diseño UX/UI

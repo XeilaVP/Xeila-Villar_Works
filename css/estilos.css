@@ -990,21 +990,17 @@ footer {
     line-height: .82;
     letter-spacing: -.085em;
     overflow-wrap: anywhere;
-
-        em {
-            display: block;
-            color: #BD802C;
-            font-family: 'Noto Serif Display', Georgia, serif;
-            font-weight: 400;
-            font-style: italic;
-            letter-spacing: -.075em;
-        }
+        em{color: #BD802C;}
     }
-
+    em {
+        display: block;
+        font-family: 'Noto Serif Display', Georgia, serif;
+        font-style: italic;
+    }
     .proyecto-detalle-cabecera {
         min-height: 0;
         height: auto;
-        padding: 180px 0 50px !important;
+        padding-bottom: 50px;
         width:80%;
 
         div:first-child {
@@ -1020,11 +1016,6 @@ footer {
             }
 
         p {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 7px;
-            white-space: normal;
 
             span {
                 display: inline-flex;
@@ -1034,9 +1025,10 @@ footer {
                 border: 1px solid #B9BFC3;
                 border-radius: 999px;
                 font-size: 10px;
-                font-weight: 600;
+                font-weight: 700;
                 line-height: 1.2;
                 text-transform: uppercase;
+                color: #21232A;
             }
         }
             /* Texto introductorio del encabezado: titular editorial + descripción lateral */
@@ -1064,7 +1056,6 @@ footer {
             }
         }
     }
-
     /* Cabecera editorial reutilizable de los módulos imagen-texto */
     .proyecto-detalle-encabezado {
         grid-column: 1 / -1;
@@ -1087,21 +1078,20 @@ footer {
         h3 {
 
             em {
-                color: #BD802C;
                 font-family: 'Noto Serif Display', Georgia, serif;
                 font-weight: 400;
                 font-style: italic;
             }
         }
     }
-
     p {
         margin: 14px 0 0;
         font-size: 16px;
-        font-weight: 300;
+        font-weight: 400;
         line-height: 1.65;
         letter-spacing: -.015em;
         white-space: normal;
+        color: #63666D;
     }
 
     h2 {
@@ -1116,10 +1106,10 @@ footer {
     }
 
     h3 {
-        font-size: clamp(52px, 6.3vw, 86px);
+        font-size: clamp(2.4rem, 5.3vw, 5.8rem);
         font-weight: 800;
-        line-height: 0.96;
-        letter-spacing: -0.085em;
+        line-height: .9;
+        letter-spacing: -.078em;
         margin: 0px;
         min-width:60%;
     }
@@ -1269,6 +1259,9 @@ footer {
         p {
             color: #bfbfbf;
         }
+        em{
+            color: #37677D;
+        }
     }
     figure {
         width: 70%;
@@ -1323,10 +1316,16 @@ footer {
             }
         }
     }
+    .proyecto-detalle-imagen img{
+        background: #F0F1F1;
+        border: 5px solid #ffffff;
+        border-radius: 22px;
+        padding: 50px;
+    }
 }
 
     /* Imagen principal que sigue a la introducción */
-    .proyecto-detalle-texto:first-of-type + .proyecto-detalle-imagen {
+    .proyecto-detalle-texto:first-of-type {
         margin-bottom: 110px;
         background: #ffffff;
         border-radius: 22px;
@@ -1351,6 +1350,15 @@ footer {
     .proyecto-detalle-texto, .proyecto-detalle-texto-2columnas {
         font-size: 16px;
         line-height: 1.4;
+        h5{
+            display: flex;
+            font-style: italic;
+            line-height: 1.2em;
+            padding: 30px;
+            font-weight: 300;
+            color: #63666D;
+            font-size: clamp(20px, 2.65vw, 27px);
+        }
 
         video{
             padding: 50px;
@@ -1358,17 +1366,19 @@ footer {
             border-radius: 30px;
             margin: 30px 0;
         }
-
+        .column1{
+            border: 1px solid #DFE0E1;
+            background: #F0F1F1;
+            
+        }
         .column1, .column2 {
             width: 47%;
             padding: clamp(24px, 3.8vw, 50px);
             border-radius: 24px;
-            border: 1px solid #DFE0E1;
-            background: #F0F1F1;
 
             h3 {
-                margin-bottom: 45px;
                 color: #BD802C;
+                margin-bottom: 45px;
                 font-size: 12px;
                 font-weight: 700;
                 letter-spacing: .12em;
@@ -1387,9 +1397,7 @@ footer {
 
         .column2 {
             background: #37677D;
-            border-color: #233740;
-            color: #FAFBFB;
-
+            p, h4{color: #FAFBFB;}
             h3 { color: #F2B768; }
         }
     }
@@ -1404,8 +1412,6 @@ footer {
 
         /* Titular y entradilla siempre encima de ambas columnas */
         .proyecto-detalle-visual {
-            position: sticky;
-            top: 100px;
             min-width: 0;
             padding: 22px;
             border: 1px solid #D9DDDF;
@@ -1472,6 +1478,7 @@ footer {
                 font-size: 13px;
                 font-weight: 400;
                 line-height: 1.5;
+                font-family:'Inter', sans-serif;
             }
         }
         .punto-interactivo.activo {
