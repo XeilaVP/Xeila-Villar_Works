@@ -263,56 +263,106 @@ require __DIR__ . "/../includes/head.php";
             </section>
 
             <!-- 06 · TESTING: patrón de tarjetas reutilizado -->
-            <section class="proyecto-detalle-texto proyecto-detalle-tarjetas flex m-columna m-jcsb m-90">
-                <h2>06 · Testing y evolución</h2>
-                <div class="text proyecto-detalle-encabezado">
-                    <h3>Construir, probar y <em>mejorar.</em></h3>
-                    <p>Las pruebas con departamentos que iban utilizando la herramienta dieron lugar
-                    a mejoras en la navegación, las comunicaciones y los comentarios sobre colaboraciones.</p>
+            
+<!-- 06 · TESTING Y EVOLUCIÓN -->
+<section class="proyecto-detalle-imagen-text proyecto-detalle-tarjetas proyecto-detalle-validacion flex m-columna m-90">
+
+    <!-- Encabezado editorial común -->
+    <div class="proyecto-detalle-encabezado">
+        <h2>06 · Testing y evolución</h2>
+        <h3>No solo construir. <em>Probar y mejorar.</em></h3>
+        <p>Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
+    </div>
+
+    <!-- BLOQUE 1: TEST DE USABILIDAD -->
+    <div class="proyecto-validacion-principal">
+
+        <div class="proyecto-detalle-imagen proyecto-detalle-galeria" data-galeria>
+            <img src="/imagenes/producto/freelance-connect/test-ejecucion.png"
+                 alt="Realización del test de usabilidad"
+                 data-galeria-imagen data-ampliar loading="lazy">
+
+            <div class="galeria-opciones flex m-wrap">
+                <button type="button" class="galeria-opcion"
+                        data-imagen="/imagenes/producto/freelance-connect/test-inicio.png"
+                        data-alt="Inicio del test">Inicio</button>
+
+                <button type="button" class="galeria-opcion"
+                        data-imagen="/imagenes/producto/freelance-connect/test-config.png"
+                        data-alt="Configuración del test">Configurar</button>
+
+                <button type="button" class="galeria-opcion"
+                        data-imagen="/imagenes/producto/freelance-connect/test-preguntas.png"
+                        data-alt="Preguntas del test">Preguntas</button>
+
+                <button type="button" class="galeria-opcion"
+                        data-imagen="/imagenes/producto/freelance-connect/test-ejecucion.png"
+                        data-alt="Realización del test"
+                        aria-current="true">Realizar test</button>
+
+                <button type="button" class="galeria-opcion"
+                        data-imagen="/imagenes/producto/freelance-connect/test-resultados.png"
+                        data-alt="Resultados del test">Resultados</button>
+            </div>
+        </div>
+
+        <div class="proyecto-validacion-panel">
+            <div>
+                <small>INSTRUMENTO DE VALIDACIÓN</small>
+                <h3>Un test de usabilidad dentro de la aplicación.</h3>
+                <p>Desarrollé un módulo reutilizable para configurar tareas, recoger respuestas y observaciones y registrar el tiempo de ejecución sin interrumpir la navegación. Se utilizó con equipos internos y continúa disponible en el código, aunque ahora esté oculto.</p>
+            </div>
+
+            <p class="proyecto-validacion-nota">
+                La validación no se quedó en una presentación de resultados: dio lugar a mejoras en cómo comunicar y compartir conocimiento.
+            </p>
+        </div>
+    </div>
+
+    <!-- BLOQUE 2: MEJORAS DERIVADAS DEL USO -->
+    <div class="proyecto-validacion-mejoras">
+
+        <div class="proyecto-validacion-subcabecera flex m-aic m-wrap">
+            <h4>De las observaciones a cambios concretos.</h4>
+            <p>Ejemplos de nuevas necesidades identificadas durante el uso.</p>
+        </div>
+
+        <div class="proyecto-validacion-tarjetas">
+
+            <!-- Captura 1: Comunicaciones -->
+            <div class="proyecto-validacion-tarjeta">
+                <div class="proyecto-detalle-imagen">
+                    <img src="/imagenes/producto/freelance-connect/comunicaciones.png"
+                         alt="Bandeja de comunicaciones"
+                         data-ampliar loading="lazy">
                 </div>
-                <div class="flex m-jcsb m-columna t-fila">
-                    <div>
-                        <div class="proyecto-detalle-imagen proyecto-detalle-galeria" data-galeria>
-                            <img src="/imagenes/producto/freelance-connect/test-inicio.png" alt="Módulo de test · Inicio" data-galeria-imagen data-ampliar loading="lazy">
-                            <div class="galeria-opciones flex m-wrap">
-                            <button type="button" class="galeria-opcion" data-imagen="/imagenes/producto/freelance-connect/test-inicio.png" data-alt="Módulo de test · Inicio" aria-current="true">Inicio</button>
-                            <button type="button" class="galeria-opcion" data-imagen="/imagenes/producto/freelance-connect/test-config.png" data-alt="Módulo de test · Configuración">Configuración</button>
-                            <button type="button" class="galeria-opcion" data-imagen="/imagenes/producto/freelance-connect/test-preguntas.png" data-alt="Módulo de test · Preguntas">Preguntas</button>
-                            <button type="button" class="galeria-opcion" data-imagen="/imagenes/producto/freelance-connect/test-ejecucion.png" data-alt="Módulo de test · Prueba">Prueba</button>
-                            <button type="button" class="galeria-opcion" data-imagen="/imagenes/producto/freelance-connect/test-resultados.png" data-alt="Módulo de test · Resultados">Resultados</button>
-                            </div>
-                        </div>
-                        <div class="text">
-                            <h4>Test de usabilidad integrado</h4>
-                            <p>Creé un módulo independiente y reutilizable para configurar tareas,
-                                recoger respuestas, observaciones y tiempos sin interrumpir la navegación.
-                                Se utilizó durante las pruebas y permanece disponible en el código.</p>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="proyecto-detalle-imagen">
-                            <img src="/imagenes/producto/freelance-connect/comunicaciones.png" alt="Bandeja de correos enviados desde Freelance Connect" data-ampliar loading="lazy">
-                        </div>
-                        <div class="text">
-                            <h4>Comunicaciones y conocimiento compartido</h4>
-                            <p>Se incorporó una bandeja con el registro de correos enviados desde la aplicación
-                                y acceso al hilo original en Gmail. También evolucionaron los comentarios
-                                con autoría y respuestas para compartir mejor el contexto.</p>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="proyecto-detalle-imagen">
-                            <img src="/imagenes/producto/freelance-connect/feedback.png" alt="Solicitudes de feedback y estados pendiente y resuelto" data-ampliar loading="lazy">
-                        </div>
-                        <div class="text">
-                            <h4>Feedback y gestión de incidencias</h4>
-                            <p>Los equipos pueden registrar sugerencias e incidencias. Los administradores
-                                reciben notificaciones, consultan los tickets y actualizan su estado
-                                entre pendiente y resuelto.</p>
-                        </div>
-                    </div>
+
+                <div class="text">
+                    <small class="accent-orange">TRAZABILIDAD</small>
+                    <h4>Recuperar las comunicaciones realizadas.</h4>
+                    <p>La bandeja registra correos enviados desde la plataforma y permite abrir el hilo original en Gmail. Cada usuario ve sus envíos; los administradores tienen visibilidad global.</p>
                 </div>
-            </section>
+            </div>
+
+            <!-- Captura 2: Feedback -->
+            <div class="proyecto-validacion-tarjeta">
+                <div class="proyecto-detalle-imagen">
+                    <img src="/imagenes/producto/freelance-connect/feedback.png"
+                         alt="Feedback con seguimiento y resolución"
+                         data-ampliar loading="lazy">
+                </div>
+
+                <div class="text">
+                    <small class="accent-orange">MEJORA CONTINUA</small>
+                    <h4>Feedback con seguimiento y resolución.</h4>
+                    <p>Los equipos comunican incidencias y sugerencias desde la aplicación. Los administradores reciben avisos y marcan los tickets como pendientes o resueltos.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 
             <!-- 07 · CIERRE: patrón editorial existente -->
             <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
