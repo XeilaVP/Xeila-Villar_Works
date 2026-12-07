@@ -899,8 +899,6 @@ footer {
 
 /* ======================================
    MODAL DE PROYECTOS · ESTILO EDITORIAL
-   Estilos compartidos: cualquier proyecto que use
-   las clases .proyecto-detalle existentes.
 ====================================== */
 .modal-proyecto {
     width: 95%;
@@ -980,9 +978,68 @@ footer {
 
 .modal-contenido { padding: 60px 5% 55px; }
 
+/* Estilo cabecera para todos los pryectos */
+
 .proyecto-detalle {
-    color: #21232A;
-    font-family: 'Inter', sans-serif;
+
+    h1 {
+    width: 100%;
+    margin: 0 0 35px;
+    font-size: clamp(62px, 9.6vw, 135px);
+    font-weight: 800;
+    line-height: .82;
+    letter-spacing: -.085em;
+    overflow-wrap: anywhere;
+
+        em {
+            display: block;
+            color: #BD802C;
+            font-family: 'Noto Serif Display', Georgia, serif;
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: -.075em;
+        }
+    }
+
+    .proyecto-detalle-cabecera {
+        min-height: 0;
+        height: auto;
+        padding: 18px 0 50px !important;
+        width:80%;
+
+        div:first-child {
+            width: 100%;
+            padding: 16px 0;
+            margin-bottom: clamp(55px, 8vw, 95px);
+            border-top: 1px solid #21232A;
+            gap: 20px;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-weight: 650;
+            letter-spacing: .06em;
+            }
+
+        p {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 7px;
+            white-space: normal;
+
+            span {
+                display: inline-flex;
+                align-items: center;
+                min-height: 29px;
+                padding: 5px 11px;
+                border: 1px solid #B9BFC3;
+                border-radius: 999px;
+                font-size: 10px;
+                font-weight: 600;
+                line-height: 1.2;
+                text-transform: uppercase;
+            }
+        }
+    }
 
     /* Cabecera editorial reutilizable de los módulos imagen-texto */
     .proyecto-detalle-encabezado {
@@ -1002,6 +1059,30 @@ footer {
             max-width: 380px;
             margin: 0 0 4px;
             color: #63666D;
+        }
+            /* Texto introductorio del encabezado: titular editorial + descripción lateral */
+        >.proyecto-detalle-texto{
+            display: grid;
+            grid-template-columns: 1.5fr .7fr;
+            gap: 35px;
+            align-items: end;
+            padding: 0 0 10px;
+
+            >h2:{
+                padding: 0;
+                border: 0;
+                color: #21232A;
+                font-size: clamp(25px, 3.1vw, 36px);
+                font-weight: 450;
+                line-height: 1.14;
+                letter-spacing: -.055em;
+                text-transform: none;
+            }
+
+            >p {
+                padding-left: 20px;
+                border-left: 1px solid #BD802C;
+            }
         }
     }
 
@@ -1047,8 +1128,8 @@ footer {
         border-radius: 20px;
     }
 
-    > section {
-        width: 100%;
+    section {
+        width: 80%;
         margin: 0 0 95px;
     }
 
@@ -1115,95 +1196,6 @@ footer {
             outline: 2px solid #21232A;
         }
     }
-
-    /* Cabecera: se utiliza la clase que ya existía */
-    .proyecto-detalle-cabecera {
-        min-height: 0;
-        height: auto;
-        padding: 18px 0 50px !important;
-        margin: 0 !important;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
-        gap: 0;
-
-        div:first-child {
-            width: 100%;
-            padding: 16px 0;
-            margin-bottom: clamp(55px, 8vw, 95px);
-            border-top: 1px solid #21232A;
-            gap: 20px;
-            text-transform: uppercase;
-            font-size: 11px;
-            font-weight: 650;
-            letter-spacing: .06em;
-        }
-
-        h1 {
-            width: 100%;
-            margin: 0 0 35px;
-            font-size: clamp(62px, 9.6vw, 135px);
-            font-weight: 800;
-            line-height: .82;
-            letter-spacing: -.085em;
-            overflow-wrap: anywhere;
-
-            em {
-                display: block;
-                color: #BD802C;
-                font-family: 'Noto Serif Display', Georgia, serif;
-                font-weight: 400;
-                font-style: italic;
-                letter-spacing: -.075em;
-            }
-        }
-
-        p {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 7px;
-            white-space: normal;
-
-            span {
-                display: inline-flex;
-                align-items: center;
-                min-height: 29px;
-                padding: 5px 11px;
-                border: 1px solid #B9BFC3;
-                border-radius: 999px;
-                font-size: 10px;
-                font-weight: 600;
-                line-height: 1.2;
-                text-transform: uppercase;
-            }
-        }
-    }
-
-    /* Texto introductorio: titular editorial + descripción lateral */
-    .proyecto-detalle-texto:first-of-type {
-        display: grid;
-        grid-template-columns: 1.6fr .7fr;
-        gap: 35px;
-        align-items: end;
-        padding: 0 0 10px;
-        margin-bottom: 42px;
-
-        h2:first-child {
-            padding: 0;
-            border: 0;
-            color: #21232A;
-            font-size: clamp(25px, 3.1vw, 36px);
-            font-weight: 450;
-            line-height: 1.14;
-            letter-spacing: -.055em;
-            text-transform: none;
-        }
-
-        p {
-            padding-left: 20px;
-            border-left: 1px solid #BD802C;
-        }
     }
 
     /* Imagen principal que sigue a la introducción */
@@ -2052,17 +2044,7 @@ footer {
 
 /* PÁGINAS INDIVIDUALES DE PRODUCTO */
 #pagina-proyecto {
-    width: 100%;
-    padding: 140px 0 100px;
-    background: #FAFBFB;
-
-    article {
-        width: 90%;
-        max-width: 1200px;
-        padding: 0;
-    }
-
-    .proyecto-detalle { width: 100%; }
+    padding: 120px 0 100px;
 }
 
 /* =========================================================
@@ -2340,7 +2322,7 @@ footer {
     }
 
     .proyecto-detalle {
-        > section { margin-bottom: 65px; }
+        section { margin-bottom: 65px; }
 
         .proyecto-detalle-cabecera {
             padding-top: 12px !important;

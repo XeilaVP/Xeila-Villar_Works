@@ -90,7 +90,7 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-                <!-- PROYECTO EXOBRAIN-->
+                <!-- PROYECTO EXOBRAIN
                 <article class="producto-proyecto t-40">
 
                     <div class="producto-proyecto-cabecera flex m-jcsb m-aic">
@@ -123,7 +123,8 @@ require __DIR__ . "/includes/head.php";
 
                     </div>
                 </article>
-
+                -->
+                
                 <!-- PROYECTO REPORT -->
                 <article class="producto-proyecto t-40">
 

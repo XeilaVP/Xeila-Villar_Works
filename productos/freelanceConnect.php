@@ -7,11 +7,11 @@ require __DIR__ . "/../includes/head.php";
 ?>
 
 <main id="pagina-proyecto" class="contenedor">
-    <div class="contenido m-columna flex m-100 m-aic m-jcc">
+    <div class="m-columna flex m-100 m-aic m-jcc">
         <article class="flex m-columna m-aic proyecto-detalle">
 
             <!-- CABECERA: reutiliza la existente en el portfolio -->
-            <header class="proyecto-detalle-cabecera m-100 flex m-columna">
+            <header class="proyecto-detalle-cabecera m-100 m-columna">
                 <div class="flex m-jcsb">
                     <span>CASO DE ESTUDIO / 01</span>
                     <span>ELOGIA MEDIA · PRODUCTO INTERNO · 2026</span>
@@ -25,15 +25,16 @@ require __DIR__ . "/../includes/head.php";
                     <span>Lovable</span>
                     <span>Supabase</span>
                 </p>
+                <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
+                    <h2>De una base de contactos dispersa a una herramienta que conecta profesionales,
+                        condiciones y experiencias de colaboración.</h2>
+                    <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
+                        de talento externo, conservando el conocimiento compartido entre los equipos.</p>
+                </section>
+
             </header>
 
-            <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
-                <h2>De una base de contactos dispersa a una herramienta que conecta profesionales,
-                    condiciones y experiencias de colaboración.</h2>
-                <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
-                    de talento externo, conservando el conocimiento compartido entre los equipos.</p>
-            </section>
-
+            
             <section class="proyecto-detalle-imagen flex m-jcsb m-columna t-fila">
                 <img src="/imagenes/producto/freelance-connect/hero.png" class="m-90" alt="Freelance Connect en un portátil" data-ampliar>
             </section>
@@ -264,8 +265,8 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- 06 · TESTING: patrón de tarjetas reutilizado -->
             
-<!-- 06 · TESTING Y EVOLUCIÓN -->
-<section class="proyecto-detalle-imagen-text proyecto-detalle-tarjetas proyecto-detalle-validacion flex m-columna m-90">
+    <!-- 06 · TESTING Y EVOLUCIÓN -->
+    <section class="proyecto-detalle-imagen-text proyecto-detalle-tarjetas proyecto-detalle-validacion flex m-columna m-90">
 
     <!-- Encabezado editorial común -->
     <div class="proyecto-detalle-encabezado">
@@ -361,7 +362,7 @@ require __DIR__ . "/../includes/head.php";
 
         </div>
     </div>
-</section>
+    </section>
 
 
             <!-- 07 · CIERRE: patrón editorial existente -->
