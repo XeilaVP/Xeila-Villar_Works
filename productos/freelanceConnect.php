@@ -32,7 +32,7 @@ require __DIR__ . "/../includes/head.php";
             </header>
 
             <!-- INFORMACIÓN DEL PROYECTO -->
-            <div class="proyecto-detalle-info m-90 p-80">
+            <div class="proyecto-detalle-info m-90">
                 <div>
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>

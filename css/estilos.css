@@ -1001,7 +1001,7 @@ footer {
         min-height: 0;
         height: auto;
         padding-bottom: 50px;
-        width:80%;
+        width:85%;
 
         div:first-child {
             width: 100%;
@@ -1325,7 +1325,7 @@ footer {
         padding: 50px;
     }
     section {
-    width: 80%;
+    width: 85%;
     padding: 90px 0;
 
         &.contenedor{
@@ -1337,7 +1337,7 @@ footer {
         }
     }
     .contenido{
-         width: 80%;
+         width: 85%;
     }
     /* Información del proyecto */
     .proyecto-detalle-info {
@@ -1348,6 +1348,7 @@ footer {
         padding: 28px 0;
         border-top: 1px solid #B9BFC3;
         border-bottom: 1px solid #B9BFC3;
+        width:85%;
 
         h4 {
             display: flex;
@@ -1454,8 +1455,9 @@ footer {
     /* Encabezado editorial + directorio con explicación numerada */
     .proyecto-detalle-numerado {
         display: grid;
-        grid-template-columns: .7fr 1.04fr;
-        gap: clamp(28px, 5vw, 70px);
+        grid-template-columns: minmax(0, .9fr) minmax(0, 2.1fr);
+        column-gap: clamp(25px, 3vw, 45px);
+        row-gap: clamp(40px, 5vw, 70px);
         align-items: start;
 
         /* Titular y entradilla siempre encima de ambas columnas */
@@ -1487,7 +1489,6 @@ footer {
             align-self: start;
             margin: 0;
             border-top: 1px solid #D9DDDF;
-            display: grid;
             columns: 240px 2;
             column-gap: 20px;
         }
@@ -2173,13 +2174,8 @@ footer {
 
     /* IMAGEN CON PUNTOS INTERACTIVOS */
     .proyecto-detalle-numerado {
-        grid-template-columns: minmax(0, .85fr) minmax(0, 1.85fr);
-        column-gap: 30px;
-        align-items: start;
 
-        .proyecto-detalle-visual {
-            padding: 12px;
-        }
+        .proyecto-detalle-visual {padding: 12px;}
 
         .punto-interactivo {
             width: 28px;
