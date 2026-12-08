@@ -32,7 +32,7 @@ require __DIR__ . "/../includes/head.php";
             </header>
 
             <!-- INFORMACIÓN DEL PROYECTO -->
-            <div class="proyecto-detalle-info m-80">
+            <div class="proyecto-detalle-info m-90 p-80">
                 <div>
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>
@@ -54,7 +54,9 @@ require __DIR__ . "/../includes/head.php";
             </div>
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
-                <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png" class="m-70" alt="Freelance Connect en un portátil" data-ampliar>
+                <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png"
+                class="m-90 t-70"
+                alt="Freelance Connect en un portátil" data-ampliar>
             </section>
 
             <!-- 01 · BRIEF: patrón de dos columnas existente -->
@@ -317,7 +319,7 @@ require __DIR__ . "/../includes/head.php";
             </section>
         
             <!-- 06 · TESTING Y EVOLUCIÓN -->
-            <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90">
+            <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion>
                 <!-- Encabezado editorial común -->
                 <div class="proyecto-detalle-encabezado">
                     <h2>06 / Testing y evolución</h2>

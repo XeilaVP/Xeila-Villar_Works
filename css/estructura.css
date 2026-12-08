@@ -219,7 +219,7 @@ html , body {
 }
 
 
-@media (min-width:901px){
+@media (min-width:1001px){
 	.contenido{
 		display: flex;
 		width:95%;
