@@ -206,7 +206,7 @@ require __DIR__ . "/../includes/head.php";
                             <button type="button" class="punto-interactivo" style="left: 44%; bottom: 15%" data-punto="6" aria-label="6. Feedback / notas">6</button>
                     </div>
                 </div>
-                    <div class="proyecto-detalle-puntos flex m-columna">
+                    <div class="proyecto-detalle-puntos">
                         <button type="button" class="proyecto-punto-texto" data-punto="1">
                             <span class="proyecto-punto-numero">01</span>
                             <span><strong>La persona y sus datos clave.</strong>

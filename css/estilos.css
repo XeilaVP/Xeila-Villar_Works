@@ -1487,8 +1487,12 @@ footer {
             align-self: start;
             margin: 0;
             border-top: 1px solid #D9DDDF;
+            display: grid;
+            columns: 240px 2;
+            column-gap: 20px;
         }
         .proyecto-punto-texto {
+            break-inside: avoid;
             display: flex;
             align-items: flex-start;
             gap: 14px;
@@ -2584,11 +2588,5 @@ footer {
                 img { height: 190px; }
             }
         }
-    }
-
-    #pagina-proyecto {
-        padding: 120px 0 60px;
-
-        > .contenido { width: 92%; }
     }
 }
