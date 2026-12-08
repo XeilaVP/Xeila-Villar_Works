@@ -207,69 +207,84 @@ require __DIR__ . "/../includes/head.php";
                     </div>
                 </div>
                     <div class="proyecto-detalle-puntos">
-                        <button type="button" class="proyecto-punto-texto" data-punto="1">
-                            <span class="proyecto-punto-numero">01</span>
-                            <span><strong>La persona y sus datos clave.</strong>
-                            <small>Identificación, ubicación, contacto, enlaces profesionales y estado del perfil conviven en una ficha compartida. </small>
-                            <small>Las acciones de contactar y compartir aparecen junto a los datos que necesitan. 
-                                Un mismo registro sirve a distintos departamentos y mantiene el contexto para futuras colaboraciones.</small></span>
-                        </button>
-                        <button type="button" class="proyecto-punto-texto" data-punto="2">
-                            <span class="proyecto-punto-numero">02</span>
-                            <span><strong>Condiciones y contratos.</strong>
-                            <small>Cada contrato conserva su enlace, fecha, 
-                                estado (firmado / pendiente de firma) y registro de envío, 
-                                para saber qué documentación existe y dónde consultarla. </small>
-                            <small>No sustituye una herramienta de firma electrónica pero organiza 
-                                la documentación y su estado.</small></span>
-                        </button>
-                        <button type="button" class="proyecto-punto-texto" data-punto="3">
-                            <span class="proyecto-punto-numero">03</span>
-                            <span><strong>Competencias y especialidades.</strong>
-                            <small>Una misma persona puede realizar trabajos para varios departamentos 
-                                (social media y diseño,por ejemplo) y dentro de cada departamento puede 
-                                ofrecer distintas especialidades (edición de video, ilustración, etc). </small>
-                            <small>Esto segundo es de especial relevancia para reducir tiempo en la búsqueda 
-                                y filtrado de una lista de más de 200 contactos que sigue creciendo.</small></span>
-                        </button>
-                        <button type="button" class="proyecto-punto-texto" data-punto="4">
-                            <span class="proyecto-punto-numero">04</span>
-                            <span><strong>Tarifas adaptadas a cada servicio.</strong>
-                            <small>Revisando los registros nos dimos cuenta de que un mismo freelance
-                                tenía distintas tarifas dependiendo del proyecto. 
-                                En ocasiones tarifaba por hora, otras por mes y para servicios muy concretos como 
-                                SEO, también por palabra o unidad (post, por ejemplo). Comprendimos la necesidad de 
-                                incluir los distintos tipos de tarifas, pudiendo combinarlas en un mismo presupuesto. </small>
-                            <small>
-                                Incorporamos una calculadora que permite preparar presupuestos directamente desde la plataforma
-                                seleccionando las tarifas de manera que de un vistazo se pueda ver el costo y valorar la contratación 
-                                según la rentabilidad del cliente o proyecto. </small></span>
-                        </button>
-                        <button type="button" class="proyecto-punto-texto" data-punto="5">
-                            <span class="proyecto-punto-numero">05</span>
-                            <span><strong>El historial no termina en la contratación.</strong>
-                            <small>Una de las cosas más tediosas de trabajar con profesionales 
-                                externos es recabar la información y materiales que se le comparten de cada 
-                                cliente o proyecto. Decidimos incorporar un registro de los clientes, tareas y materiales 
-                                que se le comparten a cada freelance conservando así qué trabajo hizo, para quién y con qué recursos.
-                                </small>
-                                <small>
-                                Para evitar la sobrecarga por archivos editables de gran tamaño en la plataforma
-                                se tomó la decisión de manter los archivos enDrive y ClickUp 
-                                mientras que la ficha guarda sus enlaces para ahorrar tiempo enviando de nuevo 
-                                el material en futuras tareas relacionadas.</small></span>
-                        </button>
-                        <button type="button" class="proyecto-punto-texto" data-punto="6">
-                            <span class="proyecto-punto-numero">06</span>
-                            <span><strong>La experiencia es un punto clave.</strong>
-                            <small>Después de la búsqueda y contratación de un profesional externo,
-                                los equipos compartían la experiencia de trabajo de manera informal, 
-                                en una llamada o en la oficina, sin ningún tipo de registro. 
-                                Esto dificultaba recordar quíen trabajó con quién y cómo fue la experiencia. 
-                            </small>
-                            <small>Incorporar puntuaciones y comentarios con autoría ayuda a reducir tiempos de búsqueda
-                                y contacto con profesionales que han trabajado eficientemente en proyectos similares.</small></span>
-                        </button>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="1">
+                                <span class="proyecto-punto-numero">01</span>
+                                La persona y sus datos clave.
+                                <p>Identificación, ubicación, contacto, enlaces profesionales y estado del perfil conviven en una ficha compartida. </p>
+                                <p>Las acciones de contactar y compartir aparecen junto a los datos que necesitan. 
+                                    Un mismo registro sirve a distintos departamentos y mantiene el contexto para futuras colaboraciones.</p>
+                            </button>
+                        </h4>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="2">
+                                <span class="proyecto-punto-numero">02</span>
+                                Condiciones y contratos.
+                                <p>Cada contrato conserva su enlace, fecha, 
+                                    estado (firmado / pendiente de firma) y registro de envío, 
+                                    para saber qué documentación existe y dónde consultarla. </p>
+                                <p>No sustituye una herramienta de firma electrónica pero organiza 
+                                    la documentación y su estado.</p>
+                            </button>
+                        </h4>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="3">
+                                <span class="proyecto-punto-numero">03</span>
+                                Competencias y especialidades.
+                                <p>Una misma persona puede realizar trabajos para varios departamentos 
+                                    (social media y diseño,por ejemplo) y dentro de cada departamento puede 
+                                    ofrecer distintas especialidades (edición de video, ilustración, etc). </p>
+                                <p>Esto segundo es de especial relevancia para reducir tiempo en la búsqueda 
+                                    y filtrado de una lista de más de 200 contactos que sigue creciendo.</p>
+                            </button>
+                        </h4>
+                        <h4>
+                            </button>
+                        </h4>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="4">
+                                <span class="proyecto-punto-numero">04</span>
+                                Tarifas adaptadas a cada servicio.
+                                <p>Revisando los registros nos dimos cuenta de que un mismo freelance
+                                    tenía distintas tarifas dependiendo del proyecto. 
+                                    En ocasiones tarifaba por hora, otras por mes y para servicios muy concretos como 
+                                    SEO, también por palabra o unidad (post, por ejemplo). Comprendimos la necesidad de 
+                                    incluir los distintos tipos de tarifas, pudiendo combinarlas en un mismo presupuesto. </p>
+                                <p>
+                                    Incorporamos una calculadora que permite preparar presupuestos directamente desde la plataforma
+                                    seleccionando las tarifas de manera que de un vistazo se pueda ver el costo y valorar la contratación 
+                                    según la rentabilidad del cliente o proyecto. </small>
+                            </button>
+                        </h4>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="5">
+                                <span class="proyecto-punto-numero">05</span>
+                                El historial no termina en la contratación.
+                                <p>Una de las cosas más tediosas de trabajar con profesionales 
+                                    externos es recabar la información y materiales que se le comparten de cada 
+                                    cliente o proyecto. Decidimos incorporar un registro de los clientes, tareas y materiales 
+                                    que se le comparten a cada freelance conservando así qué trabajo hizo, para quién y con qué recursos.
+                                    </p>
+                                    <p>
+                                    Para evitar la sobrecarga por archivos editables de gran tamaño en la plataforma
+                                    se tomó la decisión de manter los archivos enDrive y ClickUp 
+                                    mientras que la ficha guarda sus enlaces para ahorrar tiempo enviando de nuevo 
+                                    el material en futuras tareas relacionadas.</p>
+                            </button>
+                        </h4>
+                        <h4>
+                            <button type="button" class="proyecto-punto-texto" data-punto="6">
+                                <span class="proyecto-punto-numero">06</span>
+                                La experiencia es un punto clave.
+                                <p>Después de la búsqueda y contratación de un profesional externo,
+                                    los equipos compartían la experiencia de trabajo de manera informal, 
+                                    en una llamada o en la oficina, sin ningún tipo de registro. 
+                                    Esto dificultaba recordar quíen trabajó con quién y cómo fue la experiencia. 
+                                </p>
+                                <p>Incorporar puntuaciones y comentarios con autoría ayuda a reducir tiempos de búsqueda
+                                    y contacto con profesionales que han trabajado eficientemente en proyectos similares.</small></span>
+                            </button>
+                        </h4>
                     </div>
             </section>
 
