@@ -335,7 +335,7 @@ require __DIR__ . "/../includes/head.php";
                         <img src="/imagenes/producto/freelance-connect/test-ejecucion.png"
                              alt="Realización del test de usabilidad"
                              data-galeria-imagen data-ampliar loading="lazy">
-                        <div class="galeria-opciones flex m-wrap m-jcc">
+                        <div class="galeria-opciones flex m-jcc">
                             <button type="button" class="galeria-opcion"
                                     data-imagen="/imagenes/producto/freelance-connect/test-inicio.png"
                                     data-alt="Inicio del test">Inicio</button>

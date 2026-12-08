@@ -2247,19 +2247,27 @@ footer {
     .proyecto-detalle-validacion {
 
         .proyecto-validacion-principal {
-            grid-template-columns: minmax(0, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
             gap: 20px;
         }
 
         .column1, .column2 {
-            width: 100%;
+            min-width: 0;
+            padding: 18px;
         }
 
         .column1 {
+            container-type: inline-size;
 
             .galeria-opciones {
-                gap: 10px;
+                gap: clamp(3px, 1.2cqi, 8px);
                 padding-top: 15px;
+
+                .galeria-opcion {
+                padding: 7px clamp(4px, 1.5cqi, 10px);
+                font-size: clamp(10px, 2.8cqi, 13px);
+                white-space: nowrap;
+                }
             }
         }
     }
