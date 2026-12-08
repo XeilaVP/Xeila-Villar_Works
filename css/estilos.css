@@ -1032,25 +1032,25 @@ footer {
             }
         }
             /* Texto introductorio del encabezado: titular editorial + descripción lateral */
-        > .proyecto-detalle-texto{
+        .proyecto-detalle-texto{
             display: grid;
             grid-template-columns: 1.5fr .7fr;
             gap: 35px;
             align-items: end;
             padding: 60px 0;
 
-            > h2{
+            h2{
                 padding: 0;
                 border: 0;
                 color: #21232A;
-                font-size: clamp(25px, 3.1vw, 36px);
+                font-size: clamp(30px, 3.1vw, 45px);
                 font-weight: 450;
                 line-height: 1.14;
                 letter-spacing: -.055em;
                 text-transform: none;
             }
 
-            > p {
+            p {
                 padding-left: 20px;
                 border-left: 1px solid #BD802C;
             }
@@ -1125,11 +1125,6 @@ footer {
         max-width: 100%;
         height: auto;
         border-radius: 20px;
-    }
-
-    section {
-        width: 80%;
-        padding: 50px 0;
     }
 
     div.galeria-opciones {
@@ -1286,11 +1281,14 @@ footer {
 
         .column1 {
             width:auto;
-            padding: 30px;
 
             .galeria-opciones {
-                gap: 6px;
+                gap: 20px;
                 padding-top: 20px;
+            }
+            img{
+                width:80%;
+                border-radius: 22px;
             }
         }
         .column2 {
@@ -1300,13 +1298,14 @@ footer {
         .proyecto-detalle-galeria {
 
             .galeria-opcion {
-                padding: 6px 9px;
+                padding: 8px 12px;
                 border: 1px solid #B9BFC3;
                 border-radius: 999px;
                 background: transparent;
-                color: #21232A;
-                font-size: 11px;
+                font-size: 12px;
                 cursor: pointer;
+                font-family: 'Inter';
+                color: #7c7c7c;
 
                 &[aria-current="true"],
                 &:hover {
@@ -1323,6 +1322,50 @@ footer {
         border-radius: 22px;
         padding: 50px;
     }
+    section {
+    width: 80%;
+    padding: 90px 0;
+
+        &.contenedor{
+        width: 100%;
+        padding: 0;
+        }
+        &.bg-grey{
+            background: #ebebeb;
+        }
+    }
+    .contenido{
+         width: 80%;
+    }
+    /* Información del proyecto */
+    .proyecto-detalle-info {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr 1fr 1.3fr;
+        gap: 30px;
+        margin-bottom: 60px;
+        padding: 28px 0;
+        border-top: 1px solid #B9BFC3;
+        border-bottom: 1px solid #B9BFC3;
+
+        h4 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 11px;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            i {
+                font-size: 16px;
+                color: #BD802C;
+            }
+        }
+        p {
+            margin-top: 10px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+    }
+    
 }
 
     /* Imagen principal que sigue a la introducción */
@@ -1368,8 +1411,10 @@ footer {
             margin: 30px 0;
         }
         .column1{
-            border: 1px solid #DFE0E1;
             background: #F0F1F1;
+            border: 5px solid #ffffff;
+            border-radius: 22px;
+            padding: 50px;
             
         }
         .column1, .column2 {
@@ -1415,9 +1460,8 @@ footer {
         .proyecto-detalle-visual {
             min-width: 0;
             padding: 22px;
-            border: 1px solid #D9DDDF;
+            border: 2px solid #D9DDDF;
             border-radius: 22px;
-            background: #EAEBEB;
 
             .imagen-interactiva {
                 position: relative;
@@ -1428,9 +1472,6 @@ footer {
                 border: 0;
                 border-radius: 12px;
                 background: transparent;
-                overflow-y: scroll;
-                overflow-x: hidden;
-                height: 500px;
             }
             .proyecto-detalle-indicacion {
                 margin: 12px 0 0;
@@ -1582,10 +1623,10 @@ footer {
                 gap: 0;
                 width: 100%;
                 min-height: 520px;
-                border: 1px solid #D9DDDF;
-                border-radius: 24px;
                 overflow: hidden;
                 background: #FAFBFB;
+                border: 5px solid #ffffff;
+                border-radius: 22px;
             }
 
             .carrusel-pista {
@@ -1857,12 +1898,11 @@ footer {
 
 /* PÁGINAS INDIVIDUALES DE PRODUCTO */
 #pagina-proyecto {
-    padding: 120px 0 100px;
+    padding: 120px 0 0 0 ;
 }
 
 /* =========================================================
    RESPONSIVE · TABLET Y MÓVIL (hasta 900px)
-   Desktop es el estilo base, no hace falta min-width.
 ========================================================= */
 @media (max-width: 900px) {
     #menu-top,
@@ -1897,6 +1937,9 @@ footer {
 
             .proyecto-detalle-encabezado {
                 grid-template-columns: 1.3fr .8fr;
+            }
+            .proyecto-detalle-info {
+                grid-template-columns: 1fr 1fr;
             }
         }
 
@@ -2135,7 +2178,6 @@ footer {
     }
 
     .proyecto-detalle {
-        section { margin-bottom: 65px; }
 
         .proyecto-detalle-cabecera {
             padding-top: 12px !important;
@@ -2186,6 +2228,11 @@ footer {
                 h3 { margin-bottom: 20px; }
             }
         }
+        .proyecto-detalle-info {
+            grid-template-columns: 1fr;
+            gap: 22px;
+            margin-bottom: 35px;
+        }
 
         .proyecto-detalle-imagen-text {
             padding-top: 22px;
@@ -2231,9 +2278,7 @@ footer {
             font-size: 11px;
             border-width: 1px;
         }
-
         .proyecto-detalle-imagen-text.proyecto-detalle-visor {
-
             .proyecto-detalle-visor-panel { grid-template-columns: 1fr; }
             .carrusel-pista { min-height: 270px; }
             .proyecto-carrusel-slide { padding: 22px; }
@@ -2242,19 +2287,16 @@ footer {
             .proyecto-carrusel-textos { padding: 35px 0; }
             .proyecto-carrusel-texto h3 { font-size: clamp(33px, 8.5vw, 46px); }
         }
-
         .proyecto-detalle-imagen-text.proyecto-detalle-flujo {
             .proyecto-detalle-pasos {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
-
             .proyecto-detalle-evidencias {
                 grid-template-columns: 1fr;
 
                 img { height: 190px; }
             }
         }
-
         .proyecto-detalle-tarjetas .proyecto-detalle-galeria > img {
             height: 230px;
         }

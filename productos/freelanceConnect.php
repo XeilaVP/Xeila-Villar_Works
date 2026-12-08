@@ -18,21 +18,40 @@ require __DIR__ . "/../includes/head.php";
                 </div>
                 <h1>FREELANCE <em>CONNECT</em></h1>
                 <p>
-                    <span>Diseño UX/UI</span>
                     <span>Producto digital</span>
-                    <span>React</span>
-                    <span>TypeScript</span>
-                    <span>Lovable</span>
-                    <span>Supabase</span>
-                    <span>PgAdmin</span>
+                    <span>Diseño UX/UI</span>
+                    <span>Prototipado</span>
+                    <span>Desarrollo asistido por IA</span>
+                    <span>Testing</span>
                 </p>
                 <div class="proyecto-detalle-texto">
                     <h2>De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
                     <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
                         de profesionales externos, conservando el conocimiento compartido entre los equipos.</p>
                 </div>
-
             </header>
+
+            <!-- INFORMACIÓN DEL PROYECTO -->
+            <div class="proyecto-detalle-info m-80">
+                <div>
+                    <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
+                    <p>Diseño UX/UI y desarrollo de producto digital.</p>
+                </div>
+                <div>
+                    <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
+                    <p>Análisis de necesidades, prototipado, implementación,
+                        integraciones y testing.</p>
+                </div>
+                <div>
+                    <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
+                    <p>React · TypeScript · PostgreSQL</p>
+                </div>
+                <div>
+                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
+                    <p>Lovable · Supabase · pgAdmin<br>
+                        ClickUp · Gmail · Google Drive</p>
+                </div>
+            </div>
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
                 <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png" class="m-70" alt="Freelance Connect en un portátil" data-ampliar>
@@ -178,11 +197,11 @@ require __DIR__ . "/../includes/head.php";
                     <div class="imagen-interactiva">
                         <img src="/imagenes/producto/freelance-connect/freelance-ficha.png" alt="Directorio de profesionales con buscador, filtros y tarjetas" data-ampliar>
                             <button type="button" class="punto-interactivo" style="left: 70%; top: 15%" data-punto="1" aria-label="1. Datos personales">1</button>
-                            <button type="button" class="punto-interactivo" style="left: 35%; top: 50%" data-punto="2" aria-label="2. Contratos">2</button>
-                            <button type="button" class="punto-interactivo" style="left: 70%; top: 75%" data-punto="3" aria-label="3. Departamentos y especialidades">3</button>
-                            <button type="button" class="punto-interactivo" style="left: 45%; top: 100%" data-punto="4" aria-label="4. Tarifas">4</button>
-                            <button type="button" class="punto-interactivo" style="left: 25%; top: 143%" data-punto="5" aria-label="5. Clientes / tareas / materiales">5</button>
-                            <button type="button" class="punto-interactivo" style="left: 44%; top: 178%" data-punto="6" aria-label="6. Feedback / notas">6</button>
+                            <button type="button" class="punto-interactivo" style="left: 35%; top: 25%" data-punto="2" aria-label="2. Contratos">2</button>
+                            <button type="button" class="punto-interactivo" style="left: 70%; top: 35%" data-punto="3" aria-label="3. Departamentos y especialidades">3</button>
+                            <button type="button" class="punto-interactivo" style="left: 15%; top: 50%" data-punto="4" aria-label="4. Tarifas">4</button>
+                            <button type="button" class="punto-interactivo" style="left: 40%; bottom: 30%" data-punto="5" aria-label="5. Clientes / tareas / materiales">5</button>
+                            <button type="button" class="punto-interactivo" style="left: 44%; bottom: 15%" data-punto="6" aria-label="6. Feedback / notas">6</button>
                     </div>
                 </div>
                     <div class="proyecto-detalle-puntos flex m-columna">
@@ -264,8 +283,8 @@ require __DIR__ . "/../includes/head.php";
             </section>
             
             <!-- 05 · CASO DE USO: bloque oscuro existente, a ancho completo -->
-            <div class="proyecto-detalle-oscuro flex m-columna m-jcc m-aic m-100">   
-                <section class="proyecto-detalle-flujo m-100">
+            <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic ">   
+                <div class="proyecto-detalle-flujo contenido">
                     <div class="text proyecto-detalle-encabezado">
                         <h2>05 / Un caso de uso real</h2>
                         <h3>De una tarea en ClickUp <em>a una colaboración.</em></h3>
@@ -294,8 +313,8 @@ require __DIR__ . "/../includes/head.php";
                             <figcaption><b>03</b> Asignación confirmada por una persona.</figcaption>
                         </figure>
                     </div>
-                </section>
-            </div>
+                </div>
+            </section>
         
             <!-- 06 · TESTING Y EVOLUCIÓN -->
             <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90">
@@ -308,7 +327,7 @@ require __DIR__ . "/../includes/head.php";
 
                 <!-- BLOQUE 1: TEST DE USABILIDAD -->
                 <div class="proyecto-validacion-principal">
-                    <div class="proyecto-detalle-galeria column1" data-galeria>
+                    <div class="proyecto-detalle-galeria column1 flex m-columna m-jcc m-aic" data-galeria>
                         <img src="/imagenes/producto/freelance-connect/test-ejecucion.png"
                              alt="Realización del test de usabilidad"
                              data-galeria-imagen data-ampliar loading="lazy">
@@ -343,31 +362,19 @@ require __DIR__ . "/../includes/head.php";
                     </div>
                 </div>
             </section>
-
-            <!-- 07 · DESARROLLO: reutiliza patrón imagen + texto -->
-            <section class="proyecto-detalle-imagen-text flex m-jcsb m-columna t-fila">
-                <div class="text proyecto-detalle-encabezado">
-                    <h2>07 / Diseño y desarrollo</h2>
-                    <h3>Ordenar los datos también era <em>diseñar el producto.</em></h3>
-                    <p>Desarrollé la aplicación con React y TypeScript, utilizando Lovable como apoyo,
-                        y mantuve la base de datos PostgreSQL en un proyecto Supabase independiente.</p>
+            <!-- 07 · CONCLUSIONES -->
+            <section class="proyecto-detalle-text contenedor bg-grey">
+                <div class="text proyecto-detalle-encabezado contenido">
+                    <h2>07 / Conclusiones</h2>
+                    <h3>De un listado de contactos a una
+                        <em>memoria operativa.</em>
+                    </h3>
+                    <p>Este proyecto me permitió trabajar desde el análisis
+                        de necesidades y el diseño UX/UI hasta el desarrollo,
+                        la estructura de datos y la mejora continua de una
+                        aplicación real. La herramienta está actualmente
+                        en funcionamiento y mejora contínua.</p>
                 </div>
-                <div class="proyecto-detalle-imagen">
-                    <img src="/imagenes/producto/freelance-connect/datos.png" alt="Modelo de datos de Freelance Connect en pgAdmin" data-ampliar loading="lazy">
-                </div>
-                <div class="proyecto-detalle-decisiones">
-                    <div><h4>01 · Una ficha, múltiples relaciones</h4><p>Departamentos, tarifas, clientes, tareas, materiales y contratos se relacionan sin duplicar al profesional.</p></div>
-                    <div><h4>02 · Migración con revisión humana</h4><p>La auditoría de CSV permite comparar campos y resolver discrepancias antes de aplicar cambios.</p></div>
-                    <div><h4>03 · Integraciones sin copiar archivos</h4><p>Drive, Gmail y ClickUp siguen siendo los entornos originales; la plataforma registra los vínculos relevantes.</p></div>
-                </div>
-            </section>
-
-            <!-- CIERRE: patrón editorial existente -->
-            <section class="proyecto-detalle-texto flex m-columna m-jcsb m-90">
-                <h2>De un listado de contactos a una <em>memoria operativa.</em></h2>
-                <p>Este proyecto me permitió trabajar desde el análisis de necesidades y el diseño UX/UI
-                    hasta el desarrollo, la estructura de datos y la mejora continua de una aplicación real.
-                    La herramienta está en funcionamiento; todavía no hay métricas de impacto contrastadas.</p>
             </section>
         </article>
     </div>
