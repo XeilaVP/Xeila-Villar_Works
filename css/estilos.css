@@ -1342,12 +1342,12 @@ footer {
     /* Información del proyecto */
     .proyecto-detalle-info {
         display: grid;
-        grid-template-columns: 1fr 1.2fr 1fr 1.3fr;
+        grid-template-columns: 1.1fr 1.3fr 1.1fr 1.1fr;;
         gap: 30px;
         margin-bottom: 60px;
-        padding: 28px 0;
-        border-top: 1px solid #B9BFC3;
-        border-bottom: 1px solid #B9BFC3;
+        padding: 25px 0;
+        border-top: 1px solid #37677D;
+        border-bottom: 1px solid #37677D;
         width:85%;
 
         h4 {
@@ -1358,8 +1358,8 @@ footer {
             letter-spacing: .06em;
             text-transform: uppercase;
             i {
-                font-size: 16px;
-                color: #BD802C;
+                font-size: 30px;
+                color: #37677D;
             }
         }
         p {
@@ -1403,8 +1403,10 @@ footer {
             line-height: 1.2em;
             padding: 30px;
             font-weight: 300;
-            color: #63666D;
+            color: #37677D;
             font-size: clamp(20px, 2.65vw, 27px);
+            border-left: 2px solid #37677D;
+            margin-top: 25px;
         }
 
         video{
@@ -1489,16 +1491,13 @@ footer {
             align-self: start;
             margin: 0;
             border-top: 1px solid #D9DDDF;
-            columns: 240px 2;
-            column-gap: 20px;
         }
         .proyecto-punto-texto {
-            break-inside: avoid;
             display: flex;
             align-items: flex-start;
             gap: 14px;
             width: 100%;
-            padding: 15px 6px;
+            padding: 32px 16px;
             border: 0;
             border-bottom: 1px solid #D9DDDF;
             background: transparent;
@@ -1506,30 +1505,65 @@ footer {
             text-align: left;
             cursor: pointer;
             transition: background .2s ease;
+                
             &:hover,
-            &.activo { background: #F0F1F1; }
+            &.activo {
+                background: #F0F1F1;
+            }
+        
             .proyecto-punto-numero {
                 flex: 0 0 32px;
                 color: #BD802C;
                 font-size: 20px;
                 font-weight: 800;
             }
+        
+            > span:last-of-type {
+                flex: 1;
+            }
+        
             strong {
                 display: block;
                 font-size: 15px;
                 font-weight: 750;
                 letter-spacing: -.02em;
+                line-height: 24px;
             }
+        
             small {
-                display: block;
-                margin-top: 5px;
+                display: none;
+                margin-top: 8px;
                 color: #535A60;
                 font-size: 13px;
                 font-weight: 400;
                 line-height: 1.5;
-                font-family:'Inter', sans-serif;
+                font-family: 'Inter', sans-serif;
+            }
+        
+            &.activo small {
+                display: block;
+            }
+        
+            /* Flecha desplegable */
+            &::after {
+                content: "";
+                flex-shrink: 0;
+                width: 9px;
+                height: 9px;
+                margin: 5px 6px 0 10px;
+                border-right: 2px solid currentColor;
+                border-bottom: 2px solid currentColor;
+                transform: rotate(45deg);
+                transition: transform .3s ease;
+            }
+        
+            &.activo::after {
+                transform: rotate(225deg);
+                margin-top: 10px;
+                color: #BD802C;
             }
         }
+
         .punto-interactivo.activo {
             background: #F2B768;
             transform: translate(-50%, -50%) scale(1.13);
@@ -2001,7 +2035,7 @@ footer {
     /* CABECERA */
     .proyecto-detalle-cabecera {
         width: 90%;
-        padding-bottom: 25px;
+        padding-bottom: 35px !important;
 
         > div:first-child {
             margin-bottom: 45px;
@@ -2035,8 +2069,8 @@ footer {
     .proyecto-detalle-info {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 22px 35px;
-        padding: 22px 0;
         margin-bottom: 15px;
+        width: 90%;
 
         p {
             font-size: 14px;
@@ -2185,7 +2219,7 @@ footer {
         }
 
         .proyecto-punto-texto {
-            padding: 12px 0;
+            padding: 20px 10px;
             gap: 8px;
 
             .proyecto-punto-numero {

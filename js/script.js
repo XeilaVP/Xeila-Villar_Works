@@ -137,21 +137,37 @@ document.addEventListener("click", (e) => {
 
     // Números vinculados a una explicación en cualquier proyecto.
     document.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
+    
         const controles = [...grupo.querySelectorAll("[data-punto]")];
+    
         if (!controles.length) return;
-
+    
         function activar(numero) {
             controles.forEach(control => {
+            
                 const activo = control.dataset.punto === numero;
+            
                 control.classList.toggle("activo", activo);
-                control.setAttribute("aria-pressed", String(activo));
+            
+                if (control.classList.contains("proyecto-punto-texto")) {
+                    control.setAttribute("aria-expanded", String(activo));
+                } else {
+                    control.setAttribute("aria-pressed", String(activo));
+                }
             });
         }
-
+    
         controles.forEach(control => {
-            control.addEventListener("click", () => activar(control.dataset.punto));
+            control.addEventListener("click", () => {
+            
+                const numero = control.dataset.punto;
+                const abierto = control.classList.contains("activo");
+            
+                activar(abierto ? null : numero);
+            });
         });
-
+    
+        // Primer apartado abierto por defecto
         activar(controles[0].dataset.punto);
     });
 

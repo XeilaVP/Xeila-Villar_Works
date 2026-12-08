@@ -85,7 +85,7 @@ require __DIR__ . "/../includes/head.php";
                             comparar tarifas y registrar la experiencia de cada colaboración.</p>
                     </div>
                 </div>
-                <h5>El reto no era copiar el archivo en una interfaz, sino ordenar
+                <h5>* El reto no era copiar el archivo en una interfaz, sino ordenar
                         la información para que pudiera compartirse de forma mucho más eficiente.</h5>
                 
             </section>
