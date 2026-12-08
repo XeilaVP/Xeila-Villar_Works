@@ -1902,6 +1902,129 @@ footer {
 }
 
 /* =========================================================
+   RESPONSIVE · TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    /* FOOTER */
+    footer {
+        .subfooter-dual {
+            background-size: clamp(100%, calc(15% + 720px), 200%) auto;
+        }
+    }
+
+    /* WEB Y PRODUCTO */
+    #web-portfolio, #producto-portfolio {
+        padding-top: 100px;
+
+        > .contenido {
+            width: 92%;
+        }
+
+        .web-proyectos, .producto-proyectos {
+            gap: 45px 4%;
+        }
+    }
+
+    .web-presentacion, .producto-presentacion {
+
+        h1 {
+            font-size: clamp(48px, 7vw, 75px);
+        }
+
+        > p {
+            width: 38%;
+        }
+    }
+
+    .web-proyecto-cabecera, .producto-proyecto-cabecera {
+        h2 {
+            font-size: 15px;
+        }
+    }
+
+    .web-proyecto-etiquetas, .producto-proyecto-etiquetas {
+        p {
+            font-size: 10px;
+        }
+    }
+
+    /* DETALLE DE PROYECTOS */
+    .proyecto-detalle {
+
+        /* Información del proyecto */
+        .proyecto-detalle-info {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        /* Imagen y texto */
+        .proyecto-detalle-imagen-text {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 25px;
+
+            img {
+                max-height: 350px;
+            }
+
+            .proyecto-detalle-encabezado {
+                grid-template-columns: 1.3fr .8fr;
+            }
+
+            /* Carrusel */
+            &.proyecto-detalle-visor {
+
+                .proyecto-detalle-visor-panel {
+                    grid-template-columns: minmax(0, 1fr);
+                }
+
+                .carrusel-pista {
+                    min-height: 400px;
+                }
+
+                .proyecto-carrusel-slide {
+                    img {
+                        max-height: 350px;
+                    }
+                }
+            }
+        }
+
+        /* Tarjetas */
+        .proyecto-detalle-tarjetas {
+
+            > div.flex {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        /* Imagen con puntos interactivos */
+        .proyecto-detalle-numerado {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        /* Flujo de uso */
+        .proyecto-detalle-flujo {
+
+            .proyecto-detalle-pasos {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        /* Testing y validación */
+        .proyecto-detalle-validacion {
+
+            .proyecto-validacion-principal {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .column1, .column2 {
+                width: 100%;
+            }
+        }
+    }
+}
+
    RESPONSIVE · TABLET Y MÓVIL (hasta 900px)
 ========================================================= */
 @media (max-width: 900px) {
