@@ -228,7 +228,9 @@ require __DIR__ . "/../includes/head.php";
                             <span><strong>Competencias y especialidades.</strong>
                             <small>Una misma persona puede realizar trabajos para varios departamentos 
                                 (social media y diseño,por ejemplo) y dentro de cada departamento puede 
-                                ofrecer distintas especialidades (edición de video, ilustración, etc). </small></span>
+                                ofrecer distintas especialidades (edición de video, ilustración, etc). </small>
+                            <small>Esto segundo es de especial relevancia para reducir tiempo en la búsqueda 
+                                y filtrado de una lista de más de 200 contactos que sigue creciendo.</small></span>
                         </button>
                         <button type="button" class="proyecto-punto-texto" data-punto="4">
                             <span class="proyecto-punto-numero">04</span>

@@ -2167,13 +2167,9 @@ footer {
 
     /* IMAGEN CON PUNTOS INTERACTIVOS */
     .proyecto-detalle-numerado {
-        grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-        gap: 25px;
+        grid-template-columns: minmax(0, .85fr) minmax(0, 1.85fr);
+        column-gap: 30px;
         align-items: start;
-
-        .proyecto-detalle-encabezado {
-            margin-bottom: 0;
-        }
 
         .proyecto-detalle-visual {
             padding: 12px;
@@ -2211,9 +2207,6 @@ footer {
     .proyecto-detalle-mapa {
         figure {
             padding: 12px;
-            img {
-                width: 100%;
-            }
         }
     }
 
