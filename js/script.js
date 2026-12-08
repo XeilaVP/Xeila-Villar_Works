@@ -166,9 +166,7 @@ document.addEventListener("click", (e) => {
                 activar(abierto ? null : numero);
             });
         });
-    
-        // Primer apartado abierto por defecto
-        activar(controles[0].dataset.punto);
+
     });
 
     // Sincroniza el texto con el carrusel global existente.
