@@ -150,6 +150,18 @@ document.addEventListener("click", (e) => {
     
         if (!controles.length) return;
     
+        const puntos = [...grupo.querySelectorAll(".punto-interactivo")];
+        if (puntos.length && "IntersectionObserver" in window) {
+            const observador = new IntersectionObserver(entradas => {
+                if (!entradas.some(entrada => entrada.isIntersecting)) return;
+                puntos.forEach((punto, i) => {
+                    animar(punto, { opacity: [0, 1], scale: [.85, 1] }, 400, i * 100);
+                });
+                observador.disconnect();
+            });
+            observador.observe(puntos[0]);
+        }
+
         function activar(numero) {
             controles.forEach(control => {
             
@@ -161,6 +173,9 @@ document.addEventListener("click", (e) => {
                     control.setAttribute("aria-expanded", String(activo));
                 } else {
                     control.setAttribute("aria-pressed", String(activo));
+                    if (activo) animar(control, {
+                        boxShadow: ["0 0 0 0 rgb(242 183 104 / 80%)", "0 0 0 18px rgb(242 183 104 / 0%)"]
+                    }, 700);
                 }
             });
         }
