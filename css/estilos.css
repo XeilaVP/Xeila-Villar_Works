@@ -615,6 +615,7 @@ header {
     }
 }
 .web-proyecto-imagen, .producto-proyecto-imagen {
+    order: -1;
     display: block;
     width: 100%;
     overflow: hidden;
