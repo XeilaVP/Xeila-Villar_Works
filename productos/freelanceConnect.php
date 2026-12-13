@@ -56,14 +56,14 @@ require __DIR__ . "/../includes/head.php";
                 </div>
             </div>
             
-            <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila" data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png"
                 class="m-90 t-70"
                 alt="Freelance Connect en un portátil" data-ampliar>
             </section>
 
             <!-- 01 · BRIEF: patrón de dos columnas existente -->
-            <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90" data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / Brief · Elpunto de partida</h2>
                     <h3>El problema no era solo <em>encontrar un contacto.</em></h3>
@@ -94,7 +94,7 @@ require __DIR__ . "/../includes/head.php";
             </section>
 
              <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
-            <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / La solución</h2>
                     <h3>Encontrar, filtrar y <em>decidir mejor.</em></h3>
@@ -191,7 +191,7 @@ require __DIR__ . "/../includes/head.php";
             </section>
 
             <!-- 03 · EL PRODUCTO: titular a ancho completo + imagen y lista debajo -->
-            <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-producto" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / El producto</h2>
                     <h3>Toda la colaboración <em>en unsa sola ficha.</em></h3>
@@ -301,7 +301,7 @@ require __DIR__ . "/../includes/head.php";
             </section>
 
             <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
-            <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / Arquitectura funcional</h2>
                     <h3>Mucho más que <em>un directorio.</em></h3>
@@ -348,7 +348,7 @@ require __DIR__ . "/../includes/head.php";
             </section>
         
             <!-- 06 · TESTING Y EVOLUCIÓN -->
-            <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <!-- Encabezado editorial común -->
                 <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>06 / Testing y evolución</h2>
@@ -394,7 +394,7 @@ require __DIR__ . "/../includes/head.php";
                 </div>
             </section>
             <!-- 07 · CONCLUSIONES -->
-            <section class="proyecto-detalle-text contenedor bg-grey" data-aos="fade-up" data-aos-duration="1200">
+            <section class="proyecto-detalle-text contenedor bg-grey" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>07 / Conclusiones</h2>
                     <h3>De un listado de contactos a una
