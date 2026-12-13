@@ -87,59 +87,116 @@ document.addEventListener("DOMContentLoaded", () => {
         actualizarBotones();
     });
 
-    // Entrada de las fichas de la galería, vinculada al scroll.
-    const proyectos = document.querySelectorAll("#web-producto-portfolio article[data-entrada]");
+    // Parallax de la galería: desplazamiento vertical de fichas e imágenes.
+    const galeria = document.querySelector("#web-producto-portfolio");
 
-    if (proyectos.length && window.gsap && window.ScrollTrigger) {
+    if (galeria && window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
         const galeriaMedia = gsap.matchMedia();
 
         galeriaMedia.add({
-            desktop: "(min-width: 1001px)",
+            escritorio: "(min-width: 1001px)",
             tablet: "(min-width: 701px) and (max-width: 1000px)",
             movil: "(max-width: 700px)",
             reducido: "(prefers-reduced-motion: reduce)"
         }, contexto => {
-            const { desktop, tablet, movil, reducido } = contexto.conditions;
+            const { escritorio, tablet, reducido } = contexto.conditions;
             if (reducido) return;
 
-            let indiceWeb = 0;
+            const puntero = window.matchMedia("(pointer: fine)").matches;
+            const lenis = window.Lenis ? new Lenis({
+                lerp: puntero ? .057 : .075,
+                smoothWheel: true,
+                syncTouch: true,
+                wheelMultiplier: puntero ? .9 : .7,
+                touchMultiplier: puntero ? 1.1 : .65,
+                infinite: false,
+                autoResize: true,
+                overscroll: false,
+                prevent: nodo => !!nodo.closest?.("#modal-proyecto")
+            }) : null;
 
-            proyectos.forEach(proyecto => {
-                let lado = proyecto.dataset.entrada === "izquierda" ? -1
-                    : proyecto.dataset.entrada === "derecha" ? 1 : 0;
+            const actualizarLenis = tiempo => lenis.raf(tiempo * 1000);
+            if (lenis) {
+                lenis.on("scroll", ScrollTrigger.update);
+                gsap.ticker.add(actualizarLenis);
+            }
 
-                // En tablet la galería pasa a dos columnas.
-                if (proyecto.classList.contains("web-proyecto")) {
-                    if (tablet) lado = indiceWeb % 2 === 0 ? -1 : 1;
-                    indiceWeb++;
-                }
+            const movimiento = escritorio ? 500 : tablet ? 240 : 85;
+            const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
+            const profundidad = .25;
+            const contenedores = [];
+            const imagenes = [];
 
-                const distanciaX = movil ? 0 : lado * (desktop ? 120 : 70);
-                const distanciaY = movil ? 75 : 125;
+            // Las fichas comparten el recorrido de su sección, como en la referencia.
+            galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
+                seccion.querySelectorAll("article[data-entrada]").forEach((proyecto, i) => {
+                    const velocidad = velocidades[i % velocidades.length];
 
-                // Calcula la posición de la ficha sin su desplazamiento animado.
-                const posicionNatural = () => proyecto.getBoundingClientRect().top
-                    + window.scrollY - (parseFloat(gsap.getProperty(proyecto, "y")) || 0);
+                    gsap.fromTo(proyecto, {
+                        y: -movimiento * velocidad / 2
+                    }, {
+                        y: movimiento * velocidad / 2,
+                        ease: "none",
+                        scrollTrigger: {
+                            trigger: seccion,
+                            start: "top bottom",
+                            end: "bottom top",
+                            scrub: 1.8
+                        }
+                    });
 
-                gsap.fromTo(proyecto, {
-                    x: distanciaX,
-                    y: distanciaY,
-                    opacity: 0.2
-                }, {
-                    x: 0,
-                    y: 0,
-                    opacity: 1,
-                    ease: "power2.out",
-                    scrollTrigger: {
-                        trigger: proyecto,
-                        start: () => Math.max(0, posicionNatural() - window.innerHeight * 0.98),
-                        end: () => Math.max(1, posicionNatural() - window.innerHeight * 0.38),
-                        scrub: 0.65,
-                        invalidateOnRefresh: true
+                    const contenedor = proyecto.querySelector(".web-proyecto-imagen, .producto-proyecto-imagen");
+                    const imagen = contenedor?.querySelector("img");
+                    if (!imagen) return;
+
+                    function prepararImagen() {
+                        if (!imagen.naturalWidth || !imagen.naturalHeight) return;
+                        const altura = contenedor.clientWidth * imagen.naturalHeight / imagen.naturalWidth;
+                        const recorrido = Math.min(altura * .30, Math.abs(movimiento * velocidad * profundidad));
+                        if (!altura || !recorrido) return;
+                        contenedor.style.setProperty("--proporcion-parallax", imagen.naturalWidth / (imagen.naturalHeight * (1 - recorrido / altura)));
                     }
+
+                    prepararImagen();
+                    contenedor.classList.add("parallax-imagen");
+                    contenedores.push(contenedor);
+                    const observador = new ResizeObserver(prepararImagen);
+                    observador.observe(contenedor);
+                    imagen.addEventListener("load", prepararImagen);
+                    imagenes.push(() => {
+                        observador.disconnect();
+                        imagen.removeEventListener("load", prepararImagen);
+                    });
+
+                    const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
+                    gsap.fromTo(imagen, {
+                        y: () => velocidad > 0 ? -recorrido() : 0
+                    }, {
+                        y: () => velocidad > 0 ? 0 : -recorrido(),
+                        ease: "none",
+                        scrollTrigger: {
+                            trigger: proyecto,
+                            start: "top bottom",
+                            end: "bottom top",
+                            scrub: 1.8,
+                            invalidateOnRefresh: true
+                        }
+                    });
                 });
             });
+
+            return () => {
+                imagenes.forEach(limpiar => limpiar());
+                contenedores.forEach(contenedor => {
+                    contenedor.classList.remove("parallax-imagen");
+                    contenedor.style.removeProperty("--proporcion-parallax");
+                });
+                if (lenis) {
+                    gsap.ticker.remove(actualizarLenis);
+                    lenis.destroy();
+                }
+            };
         });
 
         if (document.readyState !== "complete") {
