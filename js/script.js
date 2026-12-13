@@ -87,31 +87,55 @@ document.addEventListener("DOMContentLoaded", () => {
         actualizarBotones();
     });
 
-    // Parallax de las imágenes de la galería. AOS sigue animando el article.
-    const imagenesProyecto = document.querySelectorAll(
-        "#web-producto-portfolio .web-proyecto-imagen img, #web-producto-portfolio .producto-proyecto-imagen img"
-    );
+    // Entrada de las fichas de la galería, vinculada al scroll.
+    const proyectos = document.querySelectorAll("#web-producto-portfolio article[data-entrada]");
 
-    if (imagenesProyecto.length && window.gsap && window.ScrollTrigger) {
+    if (proyectos.length && window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
-        const parallaxMedia = gsap.matchMedia();
+        const galeriaMedia = gsap.matchMedia();
 
-        parallaxMedia.add("(min-width: 701px) and (prefers-reduced-motion: no-preference)", () => {
-            imagenesProyecto.forEach(imagen => {
-                const contenedor = imagen.parentElement;
+        galeriaMedia.add({
+            desktop: "(min-width: 1001px)",
+            tablet: "(min-width: 701px) and (max-width: 1000px)",
+            movil: "(max-width: 700px)",
+            reducido: "(prefers-reduced-motion: reduce)"
+        }, contexto => {
+            const { desktop, tablet, movil, reducido } = contexto.conditions;
+            if (reducido) return;
 
-                gsap.fromTo(imagen, {
-                    scale: 1.12,
-                    yPercent: -4
+            let indiceWeb = 0;
+
+            proyectos.forEach(proyecto => {
+                let lado = proyecto.dataset.entrada === "izquierda" ? -1
+                    : proyecto.dataset.entrada === "derecha" ? 1 : 0;
+
+                // En tablet la galería pasa a dos columnas.
+                if (proyecto.classList.contains("web-proyecto")) {
+                    if (tablet) lado = indiceWeb % 2 === 0 ? -1 : 1;
+                    indiceWeb++;
+                }
+
+                const distanciaX = movil ? 0 : lado * (desktop ? 120 : 70);
+                const distanciaY = movil ? 75 : 125;
+
+                // Calcula la posición de la ficha sin su desplazamiento animado.
+                const posicionNatural = () => proyecto.getBoundingClientRect().top
+                    + window.scrollY - (parseFloat(gsap.getProperty(proyecto, "y")) || 0);
+
+                gsap.fromTo(proyecto, {
+                    x: distanciaX,
+                    y: distanciaY,
+                    opacity: 0.2
                 }, {
-                    scale: 1.12,
-                    yPercent: 4,
-                    ease: "none",
+                    x: 0,
+                    y: 0,
+                    opacity: 1,
+                    ease: "power2.out",
                     scrollTrigger: {
-                        trigger: contenedor,
-                        start: "top bottom",
-                        end: "bottom top",
-                        scrub: 0.8,
+                        trigger: proyecto,
+                        start: () => Math.max(0, posicionNatural() - window.innerHeight * 0.98),
+                        end: () => Math.max(1, posicionNatural() - window.innerHeight * 0.38),
+                        scrub: 0.65,
                         invalidateOnRefresh: true
                     }
                 });

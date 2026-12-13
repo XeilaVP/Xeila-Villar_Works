@@ -54,7 +54,7 @@ require __DIR__ . "/includes/head.php";
             <section id="proyectos-producto" class="producto-proyectos">
 
                 <!-- PROYECTO FREELANCE CONNECT -->
-                <article class="producto-proyecto" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                <article class="producto-proyecto" data-entrada="centro">
 
                     <div class="producto-proyecto-cabecera flex m-jcsb m-aic">
                         <h2>FREELANCE CONNECT</h2>
@@ -190,7 +190,7 @@ require __DIR__ . "/includes/head.php";
                 <div class="web-proyectos">
 
                     <!-- PROYECTO KRAZ -->
-                    <article class="web-proyecto" data-aos="fade-up-right" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="izquierda">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>KRAZ</h2>
@@ -225,7 +225,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO AVON -->
-                    <article class="web-proyecto" data-aos="fade-up-left" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="derecha">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>AVON</h2>
@@ -260,7 +260,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO blip -->
-                    <article class="web-proyecto" data-aos="fade-up-right" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="izquierda">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>BLIP</h2>
@@ -297,7 +297,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO esue -->
-                    <article class="web-proyecto" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="centro">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>ESUE</h2>
@@ -332,7 +332,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO gorlomi -->
-                    <article class="web-proyecto" data-aos="fade-up-left" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="derecha">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>GORLOMI</h2>
@@ -367,7 +367,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO fotografía -->
-                    <article class="web-proyecto" data-aos="fade-up-right" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="izquierda">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>FOTOGRAFIA</h2>
@@ -402,7 +402,7 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO restaurante -->
-                    <article class="web-proyecto" data-aos="fade-up-left" data-aos-duration="1800" data-aos-easing="ease-out-cubic" data-aos-offset="50" data-aos-once="false">
+                    <article class="web-proyecto" data-entrada="derecha">
     
                         <div class="web-proyecto-cabecera flex m-jcsb m-aic">
                             <h2>RESTAURANTE</h2>
