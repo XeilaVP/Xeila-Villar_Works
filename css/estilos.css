@@ -533,6 +533,18 @@ header {
 
 /* ---------- GRID PROYECTOS ---------- */
 #web-producto-portfolio {
+    > .contenido {
+        --linea-editorial: rgb(179 181 183 / 15%);
+        background-image:
+            linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+            linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+            linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+            linear-gradient(var(--linea-editorial), var(--linea-editorial));
+        background-size: 1px 100%;
+        background-position: 12.5% 0, 37.5% 0, 62.5% 0, 87.5% 0;
+        background-repeat: no-repeat;
+    }
+
     .producto-proyectos {
         width: 45%;
         padding: 90px 0 0;
@@ -599,6 +611,20 @@ header {
     min-width: 0;
     display: flex;
     flex-direction: column;
+    background: #FAFBFB;
+}
+
+#web-producto-portfolio {
+    @media (prefers-reduced-motion: no-preference) {
+        article[data-aos="fade-up"]:not(.aos-animate) {transform: translateY(36px);}
+    }
+    @media (prefers-reduced-motion: reduce) {
+        article[data-aos] {
+            opacity: 1 !important;
+            transform: none !important;
+            transition: none !important;
+        }
+    }
 }
 .web-proyecto-cabecera, .producto-proyecto-cabecera {
     gap: 15px;
@@ -621,6 +647,7 @@ header {
     overflow: hidden;
     background-color: #f2f2f2;
     margin-bottom: 15px;
+    box-shadow: 0 9px 24px rgb(33 35 42 / 10%);
     img {
         display: block;
         width: 100%;
@@ -2254,6 +2281,8 @@ footer {
 
         > .contenido {
             width: 92%;
+            background-image: linear-gradient(var(--linea-editorial), var(--linea-editorial));
+            background-position: center top;
         }
 
         .producto-proyectos {
@@ -2736,6 +2765,8 @@ footer {
     .web-bajar, .producto-bajar { font-size: 10px; }
     /* ---------- PROYECTOS ---------- */
     #web-producto-portfolio {
+        > .contenido {background-image: none;}
+
         .producto-proyectos {
             width: 100%;
             padding-top: 35px;
