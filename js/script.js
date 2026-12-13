@@ -143,129 +143,141 @@ document.addEventListener("click", (e) => {
         });
     }
 
-    // Números vinculados a una explicación en cualquier proyecto.
-    document.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
-    
-        const controles = [...grupo.querySelectorAll("[data-punto]")];
-    
-        if (!controles.length) return;
-    
-        const puntos = [...grupo.querySelectorAll(".punto-interactivo")];
-        if (puntos.length && "IntersectionObserver" in window) {
-            const observador = new IntersectionObserver(entradas => {
-                if (!entradas.some(entrada => entrada.isIntersecting)) return;
-                puntos.forEach((punto, i) => {
-                    animar(punto, { opacity: [0, 1], scale: [.85, 1] }, 400, i * 100);
-                });
-                observador.disconnect();
-            });
-            observador.observe(puntos[0]);
-        }
+    // Inicialización compartida: páginas completas y contenido cargado en el modal.
+    function inicializarComponentesProyecto(raiz = document) {
+        const limpiezas = [];
 
-        function activar(numero) {
+        // Números vinculados a una explicación en cualquier proyecto.
+        raiz.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
+        
+            const controles = [...grupo.querySelectorAll("[data-punto]")];
+        
+            if (!controles.length) return;
+        
+            const puntos = [...grupo.querySelectorAll(".punto-interactivo")];
+            if (puntos.length && "IntersectionObserver" in window) {
+                const observador = new IntersectionObserver(entradas => {
+                    if (!entradas.some(entrada => entrada.isIntersecting)) return;
+                    puntos.forEach((punto, i) => {
+                        animar(punto, { opacity: [0, 1], scale: [.85, 1] }, 400, i * 100);
+                    });
+                    observador.disconnect();
+                });
+                observador.observe(puntos[0]);
+                limpiezas.push(() => observador.disconnect());
+            }
+
+            function activar(numero) {
+                controles.forEach(control => {
+                
+                    const activo = control.dataset.punto === numero;
+                
+                    control.classList.toggle("activo", activo);
+                
+                    if (control.classList.contains("proyecto-punto-texto")) {
+                        control.setAttribute("aria-expanded", String(activo));
+                    } else {
+                        control.setAttribute("aria-pressed", String(activo));
+                        if (activo) animar(control, {
+                            boxShadow: ["0 0 0 0 rgb(242 183 104 / 80%)", "0 0 0 18px rgb(242 183 104 / 0%)"]
+                        }, 700);
+                    }
+                });
+            }
+        
             controles.forEach(control => {
-            
-                const activo = control.dataset.punto === numero;
-            
-                control.classList.toggle("activo", activo);
-            
-                if (control.classList.contains("proyecto-punto-texto")) {
-                    control.setAttribute("aria-expanded", String(activo));
-                } else {
-                    control.setAttribute("aria-pressed", String(activo));
-                    if (activo) animar(control, {
-                        boxShadow: ["0 0 0 0 rgb(242 183 104 / 80%)", "0 0 0 18px rgb(242 183 104 / 0%)"]
-                    }, 700);
-                }
+                control.addEventListener("click", () => {
+                
+                    const numero = control.dataset.punto;
+                    const abierto = control.classList.contains("activo");
+                
+                    activar(abierto ? null : numero);
+                });
             });
-        }
-    
-        controles.forEach(control => {
-            control.addEventListener("click", () => {
-            
-                const numero = control.dataset.punto;
-                const abierto = control.classList.contains("activo");
-            
-                activar(abierto ? null : numero);
-            });
+
         });
 
-    });
+        // Sincroniza el texto con el carrusel global existente.
+        raiz.querySelectorAll("[data-carrusel-texto]").forEach(bloque => {
+            const pista = bloque.querySelector(".carrusel-pista");
+            const textos = [...bloque.querySelectorAll("[data-slide-texto]")];
+            const contador = bloque.querySelector(".proyecto-carrusel-contador");
+            if (!pista || !textos.length) return;
 
-    // Sincroniza el texto con el carrusel global existente.
-    document.querySelectorAll("[data-carrusel-texto]").forEach(bloque => {
-        const pista = bloque.querySelector(".carrusel-pista");
-        const textos = [...bloque.querySelectorAll("[data-slide-texto]")];
-        const contador = bloque.querySelector(".proyecto-carrusel-contador");
-        if (!pista || !textos.length) return;
+            let pendiente = false;
+            let anterior = null;
 
-        let pendiente = false;
-        let anterior = null;
+            function actualizar() {
+                pendiente = false;
+                const total = pista.children.length;
+                if (!total || !pista.clientWidth) return;
 
-        function actualizar() {
-            pendiente = false;
-            const total = pista.children.length;
-            if (!total || !pista.clientWidth) return;
+                const actual = Math.max(0, Math.min(total - 1,
+                    Math.round(pista.scrollLeft / pista.clientWidth)
+                ));
 
-            const actual = Math.max(0, Math.min(total - 1,
-                Math.round(pista.scrollLeft / pista.clientWidth)
-            ));
-
-            if (actual === anterior) return;
-            textos.forEach(texto => {
-                texto.hidden = Number(texto.dataset.slideTexto) !== actual;
-                if (!texto.hidden && anterior !== null) animar(texto, { opacity: [0, 1] }, 400);
-            });
-            if (anterior !== null) {
-                animar(pista.children[actual].querySelector("img"), { opacity: [.55, 1] }, 400);
-            }
-            anterior = actual;
-
-            if (contador) {
-                contador.textContent = `${String(actual + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
-            }
-        }
-
-        pista.addEventListener("scroll", () => {
-            if (!pendiente) {
-                pendiente = true;
-                requestAnimationFrame(actualizar);
-            }
-        }, { passive: true });
-
-        window.addEventListener("resize", actualizar);
-        actualizar();
-    });
-
-    // Galería con pestañas reutilizable (por ejemplo, capturas del test).
-    document.querySelectorAll("[data-galeria]").forEach(galeria => {
-        const imagen = galeria.querySelector("[data-galeria-imagen]");
-        const botones = [...galeria.querySelectorAll("[data-imagen]")];
-        if (!imagen) return;
-
-        let seleccion = 0;
-        botones.forEach(boton => {
-            boton.addEventListener("click", async () => {
-                const actual = ++seleccion;
-                if (boton.getAttribute("aria-current") === "true") return;
-                const captura = new Image();
-                captura.src = boton.dataset.imagen;
-                try {
-                    await captura.decode();
-                } catch {
-                    return;
+                if (actual === anterior) return;
+                textos.forEach(texto => {
+                    texto.hidden = Number(texto.dataset.slideTexto) !== actual;
+                    if (!texto.hidden && anterior !== null) animar(texto, { opacity: [0, 1] }, 400);
+                });
+                if (anterior !== null) {
+                    animar(pista.children[actual].querySelector("img"), { opacity: [.55, 1] }, 400);
                 }
-                if (actual !== seleccion) return;
-                imagen.src = captura.src;
-                imagen.alt = boton.dataset.alt || "Imagen de la galería";
-                animar(imagen, { opacity: [.25, 1], scale: [.98, 1] }, 450);
-                botones.forEach(opcion => {
-                    if (opcion === boton) opcion.setAttribute("aria-current", "true");
-                    else opcion.removeAttribute("aria-current");
+                anterior = actual;
+
+                if (contador) {
+                    contador.textContent = `${String(actual + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+                }
+            }
+
+            pista.addEventListener("scroll", () => {
+                if (!pendiente) {
+                    pendiente = true;
+                    requestAnimationFrame(actualizar);
+                }
+            }, { passive: true });
+
+            window.addEventListener("resize", actualizar);
+            limpiezas.push(() => window.removeEventListener("resize", actualizar));
+            actualizar();
+        });
+
+        // Galería con pestañas reutilizable (por ejemplo, capturas del test).
+        raiz.querySelectorAll("[data-galeria]").forEach(galeria => {
+            const imagen = galeria.querySelector("[data-galeria-imagen]");
+            const botones = [...galeria.querySelectorAll("[data-imagen]")];
+            if (!imagen) return;
+
+            let seleccion = 0;
+            botones.forEach(boton => {
+                boton.addEventListener("click", async () => {
+                    const actual = ++seleccion;
+                    if (boton.getAttribute("aria-current") === "true") return;
+                    const captura = new Image();
+                    captura.src = boton.dataset.imagen;
+                    try {
+                        await captura.decode();
+                    } catch {
+                        return;
+                    }
+                    if (actual !== seleccion) return;
+                    imagen.src = captura.src;
+                    imagen.alt = boton.dataset.alt || "Imagen de la galería";
+                    animar(imagen, { opacity: [.25, 1], scale: [.98, 1] }, 450);
+                    botones.forEach(opcion => {
+                        if (opcion === boton) opcion.setAttribute("aria-current", "true");
+                        else opcion.removeAttribute("aria-current");
+                    });
                 });
             });
         });
-    });
+
+        return () => limpiezas.forEach(limpiar => limpiar());
+    }
+
+    inicializarComponentesProyecto();
+    window.inicializarComponentesProyecto = inicializarComponentesProyecto;
 
     // Ampliación reutilizable para imágenes marcadas con data-ampliar.
     /* let dialogo;

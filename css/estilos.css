@@ -973,17 +973,49 @@ footer {
    MODAL DE PROYECTOS · ESTILO EDITORIAL
 ====================================== */
 .modal-proyecto {
-    width: 95%;
-    max-width: 1300px;
-    max-height: 90dvh;
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    width: 90%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
     padding: 0;
     border: 0;
     background: #FAFBFB;
     color: #21232A;
     overflow-y: auto;
     overscroll-behavior: contain;
+    scroll-behavior: auto;
 
-    &::backdrop { background: rgba(24, 27, 34, .84); }
+    &::backdrop {background: rgb(0 0 0 / 65%);}
+
+    @media (prefers-reduced-motion: no-preference) {
+        &[open] {animation: modal-entrar .55s ease both;}
+        &[open]::backdrop {animation: modal-fondo .55s ease both;}
+        &[open].cerrando {animation: modal-salir .4s ease both;}
+        &[open].cerrando::backdrop {animation: modal-fondo-salir .4s ease both;}
+    }
+}
+
+@keyframes modal-entrar {
+    from {transform: translateX(100%);}
+    to {transform: translateX(0);}
+}
+
+@keyframes modal-salir {
+    from {transform: translateX(0);}
+    to {transform: translateX(100%);}
+}
+
+@keyframes modal-fondo {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes modal-fondo-salir {
+    from {opacity: 1;}
+    to {opacity: 0;}
 }
 
 /* Se conserva el botón de cierre del <dialog> original */
@@ -1048,7 +1080,11 @@ footer {
     }
 }
 
-.modal-contenido { padding: 60px 5% 55px; }
+.modal-contenido {
+    padding: 60px 0 0;
+    .proyecto-detalle {width: 100%;}
+    .proyecto-detalle-info > hr {transform: none;}
+}
 
 /* Estilo cabecera para todos los pryectos */
 
@@ -2719,17 +2755,9 @@ footer {
         padding: 7px 40px;
     }
     .cursor-background { display: none; }
-    .modal-proyecto {
-        width: 95%;
-        max-height: 95dvh;
-    }
-    .modal-contenido { padding: 48px 5% 25px; }
-
     /* MODAL · MÓVIL */
-    .modal-proyecto {
-        width: 96%;
-        max-height: 95dvh;
-    }
+    .modal-proyecto {width: 100%;}
+    .modal-contenido {padding: 48px 0 0;}
 
     .modal-cerrar {
         top: 12px;
