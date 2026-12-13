@@ -1951,6 +1951,10 @@ footer {
 
     /* Entradas de los proyectos */
     .proyecto-detalle {
+        .proyecto-detalle-oscuro[data-aos="zoom-in"] {
+            opacity: 1;
+            &:not(.aos-animate) {transform: scale(.9);}
+        }
         [data-aos="linea-seccion"].aos-init {
             > h2 {
                 position: relative;
