@@ -458,12 +458,13 @@ header {
 ====================================== */
 #web-producto-portfolio {
     width: 100%;
-    padding: 130px 0 100px;
+    padding: 0;
+    overflow-x: clip;
     background-color: #FAFBFB;
     color: #21232A;
-    .contenido {
+    > .contenido {
         width: 90%;
-        padding: 0;
+        padding: 130px 0 100px;
     }
     /* ---------- CABECERA ---------- */
     .web-cabecera, .producto-cabecera {
@@ -611,12 +612,13 @@ header {
     min-width: 0;
     display: flex;
     flex-direction: column;
-    background: #FAFBFB;
 }
 
 #web-producto-portfolio {
     @media (prefers-reduced-motion: no-preference) {
-        article[data-aos="fade-up"]:not(.aos-animate) {transform: translateY(36px);}
+        article[data-aos="fade-up"]:not(.aos-animate) {transform: translateY(45px);}
+        article[data-aos="fade-up-right"]:not(.aos-animate) {transform: translate(-65px, 45px);}
+        article[data-aos="fade-up-left"]:not(.aos-animate) {transform: translate(65px, 45px);}
     }
     @media (prefers-reduced-motion: reduce) {
         article[data-aos] {
@@ -2277,10 +2279,9 @@ footer {
 
     /* WEB Y PRODUCTO */
     #web-producto-portfolio {
-        padding-top: 100px;
-
         > .contenido {
             width: 92%;
+            padding-top: 100px;
             background-image: linear-gradient(var(--linea-editorial), var(--linea-editorial));
             background-position: center top;
         }
@@ -2292,6 +2293,11 @@ footer {
         }
 
         .web-intro {margin-bottom: 80px;}
+
+        @media (prefers-reduced-motion: no-preference) {
+            .web-proyectos > article[data-aos]:nth-of-type(odd):not(.aos-animate) {transform: translate(-65px, 45px);}
+            .web-proyectos > article[data-aos]:nth-of-type(even):not(.aos-animate) {transform: translate(65px, 45px);}
+        }
 
         .web-proyectos {
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2766,6 +2772,11 @@ footer {
     /* ---------- PROYECTOS ---------- */
     #web-producto-portfolio {
         > .contenido {background-image: none;}
+
+        @media (prefers-reduced-motion: no-preference) {
+            article[data-aos^="fade-up"]:not(.aos-animate),
+            .web-proyectos > article[data-aos]:nth-of-type(n):not(.aos-animate) {transform: translateY(45px);}
+        }
 
         .producto-proyectos {
             width: 100%;
