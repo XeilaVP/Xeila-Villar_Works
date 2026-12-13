@@ -1970,9 +1970,19 @@ footer {
         }
         &.aos-animate > h2::before {transform: scaleX(1);}
     }
+    @media (prefers-reduced-motion: no-preference) {
+        [data-aos="revelar-imagen"].aos-init {
+            clip-path: inset(0 0 100% 0);
+            transition-property: clip-path;
+            &.aos-animate {clip-path: inset(0);}
+        }
+    }
     /* Limitar el recorrido de los efectos de AOS */
     .proyecto-detalle-encabezado > h3[data-aos="fade-up"]:not(.aos-animate) {transform: translateY(18px);}
-    .proyecto-detalle-oscuro[data-aos="zoom-in"]:not(.aos-animate) {transform: scale(.96);}
+    .proyecto-detalle-oscuro[data-aos="zoom-in"] {
+        opacity: 1;
+        &:not(.aos-animate) {transform: scale(.96);}
+    }
 }
 @media (prefers-reduced-motion: reduce) {
     .proyecto-detalle [data-aos].aos-init,
