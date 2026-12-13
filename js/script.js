@@ -317,3 +317,19 @@ document.addEventListener("click", (e) => {
     });
 
 });
+
+
+// Revelado de imágenes al entrar en pantalla
+document.addEventListener("DOMContentLoaded", () => {
+    if (!window.Motion || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const { animate, inView } = window.Motion;
+    inView("[data-revelar]", (elemento, entrada) => {
+        const desdeArriba = entrada.boundingClientRect.top < 0;
+        const inicio = desdeArriba ? "inset(100% 0% 0% 0%)" : "inset(0% 0% 100% 0%)";
+        const revelado = animate(elemento, {
+            clipPath: [inicio, "inset(0% 0% 0% 0%)"]
+        }, { duration: 2.8, ease: "easeInOut" });
+        return () => revelado.cancel();
+    });
+});
