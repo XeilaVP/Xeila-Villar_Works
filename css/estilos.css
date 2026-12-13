@@ -988,7 +988,7 @@ footer {
     overscroll-behavior: contain;
     scroll-behavior: auto;
 
-    &::backdrop {background: rgb(0 0 0 / 65%);}
+    &::backdrop {background: rgb(0 0 0 / 85%);}
 
     @media (prefers-reduced-motion: no-preference) {
         &[open] {animation: modal-entrar .55s ease both;}
