@@ -508,7 +508,7 @@ header {
 /* Categorías debajo del hero */
 .web-categorias, .producto-categorias {
     width: 100%;
-    border-top: 1px solid #777;
+    border-top: 1px solid #D9DDDF;
     padding-top: 13px;
     font-size: 12px;
     font-weight: 400;
@@ -576,8 +576,8 @@ header {
 
 /* Información del proyecto */
 .web-proyecto-info, .producto-proyecto-info {
-    border-top: 1px dotted #ACACAC;
-    border-bottom: 1px dotted #ACACAC;
+    border-top: 1px dotted #D9DDDF;
+    border-bottom: 1px dotted #D9DDDF;
     padding: 8px 0 10px;
     display: flex;
     flex: 1;
@@ -981,6 +981,8 @@ footer {
 /* Estilo cabecera para todos los pryectos */
 
 .proyecto-detalle {
+    --color-separador: #D9DDDF;
+
     h1 {
     width: 100%;
     margin: 0 0 35px;
@@ -1006,7 +1008,8 @@ footer {
             width: 100%;
             padding: 16px 0;
             margin-bottom: clamp(55px, 8vw, 95px);
-            border-top: 1px solid #21232A;
+            border-top: 1px solid var(--color-separador);
+            #freelance-connect & {border-top-color: #21232A;}
             gap: 20px;
             text-transform: uppercase;
             font-size: 11px;
@@ -1100,7 +1103,7 @@ footer {
         letter-spacing: .1em;
         text-transform: uppercase;
         padding: 23px 0;
-        border-top: 1px solid #21232A;
+        border-top: 1px solid var(--color-separador);
         letter-spacing: .11em;
     }
 
@@ -1282,6 +1285,7 @@ footer {
     }
     /* Variante de sección con fondo oscuro */
     .proyecto-detalle-oscuro {
+        --color-separador: #63666D;
         background: #21232A;
         color: #FAFBFB;
         padding:100px 0;
@@ -1302,7 +1306,10 @@ footer {
     }
     /* Variante reutilizable: validación y mejoras */
     .proyecto-detalle-validacion {
-        h2{border:none;}
+        h2 {
+            border: none;
+            &::before {display: none;}
+        }
 
         .proyecto-validacion-principal {
             display: grid;
@@ -1999,7 +2006,7 @@ footer {
         align-items: end;
         margin-bottom: 30px;
         padding: 40px 0 15px;
-        border-top: 1px solid #21232A;
+        border-top: 1px solid var(--color-separador);
 
         > h2:first-child {
             padding: 0;
@@ -2030,24 +2037,29 @@ footer {
             opacity: 1;
             &:not(.aos-animate) {transform: scale(.9);}
         }
-        [data-aos="linea-seccion"].aos-init {
+        [data-aos="linea-seccion"] {
             > h2 {
                 position: relative;
-                border-top-color: transparent;
+                border-top: 0;
                 &::before {
                     content: "";
                     position: absolute;
-                    inset: -1px 0 auto;
-                    border-top: inherit;
-                    border-top-color: #21232A;
+                    inset: 0 0 auto;
+                    height: 1px;
+                    background: var(--color-separador);
                     transform-origin: left;
-                    transform: scaleX(0);
-                    transition: transform ease-in-out;
-                    transition-duration: inherit;
                 }
-                transition-duration: inherit;
             }
-            &.aos-animate > h2::before {transform: scaleX(1);}
+            @media (prefers-reduced-motion: no-preference) {
+                &.aos-init > h2 {
+                    transition-duration: inherit;
+                    &::before {
+                        transition: transform ease-in-out;
+                        transition-duration: inherit;
+                    }
+                }
+                &.aos-init:not(.aos-animate) > h2::before {transform: scaleX(0);}
+            }
         }
     }
 
