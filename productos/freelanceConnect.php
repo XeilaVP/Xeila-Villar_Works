@@ -323,12 +323,12 @@ require __DIR__ . "/../includes/head.php";
                             crear un flujo que permitiese a los empleados, que utilizan Clickup como herramienta de gestión
                             de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
                     </div>
-                    <div class="proyecto-detalle-pasos">
-                        <div><strong>01</strong><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
-                        <div><strong>02</strong><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
-                        <div><strong>03</strong><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
-                        <div><strong>04</strong><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
-                        <div><strong>05</strong><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
+                    <div class="proyecto-detalle-pasos" data-aos="linea-tiempo">
+                        <div style="--espera: 0ms"><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
+                        <div style="--espera: 350ms"><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
+                        <div style="--espera: 700ms"><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
+                        <div style="--espera: 1050ms"><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
+                        <div style="--espera: 1400ms"><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
