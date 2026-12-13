@@ -35,7 +35,8 @@ require __DIR__ . "/../includes/head.php";
             </header>
 
             <!-- INFORMACIÓN DEL PROYECTO -->
-            <div class="proyecto-detalle-info m-90" data-aos="lineas-info">
+            <div class="proyecto-detalle-info m-90">
+                <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
                 <div data-aos="zoom-out" data-aos-duration="500" data-aos-delay="500">
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>
@@ -54,6 +55,7 @@ require __DIR__ . "/../includes/head.php";
                     <p>Lovable · Supabase · pgAdmin<br>
                         ClickUp · Gmail · Google Drive</p>
                 </div>
+                <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
             </div>
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
