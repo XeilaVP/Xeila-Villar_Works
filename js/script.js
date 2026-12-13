@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
         actualizarBotones();
     });
 
-    // Entrada de las fichas de la galería, vinculada al scroll.
+    // Parallax de las fichas de la galería, vinculado al scroll.
     const proyectos = document.querySelectorAll("#web-producto-portfolio article[data-entrada]");
 
     if (proyectos.length && window.gsap && window.ScrollTrigger) {
@@ -103,39 +103,26 @@ document.addEventListener("DOMContentLoaded", () => {
             const { desktop, tablet, movil, reducido } = contexto.conditions;
             if (reducido) return;
 
-            let indiceWeb = 0;
+            const velocidades = [1, .6, .85, .45, .7];
 
-            proyectos.forEach(proyecto => {
-                let lado = proyecto.dataset.entrada === "izquierda" ? -1
-                    : proyecto.dataset.entrada === "derecha" ? 1 : 0;
+            proyectos.forEach((proyecto, i) => {
+                const velocidad = velocidades[i % velocidades.length];
+                const distancia = (desktop ? 120 : tablet ? 65 : 28) * velocidad;
 
-                // En tablet la galería pasa a dos columnas.
-                if (proyecto.classList.contains("web-proyecto")) {
-                    if (tablet) lado = indiceWeb % 2 === 0 ? -1 : 1;
-                    indiceWeb++;
-                }
-
-                const distanciaX = movil ? 0 : lado * (desktop ? 120 : 70);
-                const distanciaY = movil ? 75 : 125;
-
-                // Calcula la posición de la ficha sin su desplazamiento animado.
+                // Posición de la ficha sin su desplazamiento animado.
                 const posicionNatural = () => proyecto.getBoundingClientRect().top
                     + window.scrollY - (parseFloat(gsap.getProperty(proyecto, "y")) || 0);
 
                 gsap.fromTo(proyecto, {
-                    x: distanciaX,
-                    y: distanciaY,
-                    opacity: 0.2
+                    y: distancia
                 }, {
-                    x: 0,
-                    y: 0,
-                    opacity: 1,
-                    ease: "power2.out",
+                    y: -distancia,
+                    ease: "none",
                     scrollTrigger: {
                         trigger: proyecto,
-                        start: () => Math.max(0, posicionNatural() - window.innerHeight * 0.98),
-                        end: () => Math.max(1, posicionNatural() - window.innerHeight * 0.38),
-                        scrub: 0.65,
+                        start: () => posicionNatural() - window.innerHeight,
+                        end: () => posicionNatural() + proyecto.offsetHeight,
+                        scrub: 1.8,
                         invalidateOnRefresh: true
                     }
                 });
