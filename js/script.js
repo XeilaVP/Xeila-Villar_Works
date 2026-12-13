@@ -87,21 +87,42 @@ document.addEventListener("DOMContentLoaded", () => {
         actualizarBotones();
     });
 
-    const imagenesProyecto = document.querySelectorAll(".web-proyecto-imagen img");
+    // Parallax de las imágenes de la galería. AOS sigue animando el article.
+    const imagenesProyecto = document.querySelectorAll(
+        "#web-producto-portfolio .web-proyecto-imagen img, #web-producto-portfolio .producto-proyecto-imagen img"
+    );
 
-    if (imagenesProyecto.length) {
-        if (typeof window.SimpleParallax !== "function") {
-            console.error("No se pudo cargar simpleParallax.js para las imágenes de proyecto.");
-        } else {
-           new window.SimpleParallax(imagenesProyecto, {
-            orientation: "up",
-            scale: 1.2,
-            delay: 0,
-            transition: 'cubic-bezier(0,0,0,5)',
-            customWrapper: ".web-proyecto-imagen"
+    if (imagenesProyecto.length && window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+        const parallaxMedia = gsap.matchMedia();
+
+        parallaxMedia.add("(min-width: 701px) and (prefers-reduced-motion: no-preference)", () => {
+            imagenesProyecto.forEach(imagen => {
+                const contenedor = imagen.parentElement;
+
+                gsap.fromTo(imagen, {
+                    scale: 1.12,
+                    yPercent: -4
+                }, {
+                    scale: 1.12,
+                    yPercent: 4,
+                    ease: "none",
+                    scrollTrigger: {
+                        trigger: contenedor,
+                        start: "top bottom",
+                        end: "bottom top",
+                        scrub: 0.8,
+                        invalidateOnRefresh: true
+                    }
+                });
+            });
         });
+
+        if (document.readyState !== "complete") {
+            window.addEventListener("load", () => ScrollTrigger.refresh(), { once: true });
         }
     }
+
 // ======================================
 // CARRUSEL GLOBAL
 // ======================================
