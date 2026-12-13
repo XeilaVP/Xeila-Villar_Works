@@ -1,12 +1,12 @@
 <?php
 $esInicio = false;
 $idPagina = "producto";
-$titulo = "Producto | Xeila Villar";
+$titulo = "Producto y Web UX/UI | Xeila Villar";
 
 require __DIR__ . "/includes/head.php";
 ?>
 
-    <!-- producto Y PRODUCTO -->
+    <!-- PRODUCTO Y WEB -->
     <main id="producto-portfolio" class="contenedor">
 
         <div class="contenido m-columna flex m-aic m-jcc">
@@ -15,14 +15,14 @@ require __DIR__ . "/includes/head.php";
             <section class="producto-cabecera">
 
                 <div class="producto-superior flex m-jcsb">
-                    <span>01 / producto &amp; PRODUCTO</span>
+                    <span>01 / PRODUCTO &amp; WEB UX/UI</span>
                 </div>
 
                 <div class="producto-presentacion flex m-jcsb">
 
                     <h1>
-                        DEL PROBLEMA<br>
-                        A LA SOLUCIÓN.
+                        DEL DISEÑO<br>
+                        AL CÓDIGO.
                     </h1>
 
                     <p>
@@ -50,19 +50,19 @@ require __DIR__ . "/includes/head.php";
             </section>
 
 
-            <!-- GRID DE PROYECTOS -->
-            <section id="proyectos-producto" class="producto-proyectos flex m-jcsb m-aic">
+            <!-- PROYECTO DE PRODUCTO DESTACADO -->
+            <section id="proyectos-producto" class="producto-proyectos">
 
-                <!-- PROYECTO FREELANCE BOARD -->
-                <article class="producto-proyecto t-40">
+                <!-- PROYECTO FREELANCE CONNECT -->
+                <article class="producto-proyecto">
 
                     <div class="producto-proyecto-cabecera flex m-jcsb m-aic">
-                        <h2>FREELANCE BOARD</h2>
+                        <h2>FREELANCE CONNECT</h2>
                         <span>Elogia Media</span>
                     </div>
 
-                    <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen" data-proyecto aria-label="Ver Freelance Board">
-                        <img src="imagenes/producto/freelance-connect/freelance-connect-mockup.png" alt="Freelance Board">
+                    <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen" aria-label="Ver Freelance Connect">
+                        <img src="imagenes/producto/freelance-connect/freelance-connect-mockup.png" alt="Freelance Connect">
                     </a>
 
                     <div class="producto-proyecto-info">
@@ -72,7 +72,7 @@ require __DIR__ . "/includes/head.php";
                                 <b class="accent-orange">PRODUCTO</b>
                                 · DISEÑO · DESARROLLO VIBE-CODING
                             </p>
-                            <a href="productos/freelanceConnect.php" aria-label="Ver Freelance Board">
+                            <a href="productos/freelanceConnect.php" aria-label="Ver Freelance Connect">
                                 <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
@@ -124,8 +124,8 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
                 -->
-                
-                <!-- PROYECTO REPORT -->
+
+                <!-- PROYECTO REPORT
                 <article class="producto-proyecto t-40">
 
                     <div class="producto-proyecto-cabecera flex m-jcsb m-aic">
@@ -159,6 +159,275 @@ require __DIR__ . "/includes/head.php";
 
                     </div>
                 </article>
+                -->
+
+            </section>
+
+            <!-- PROYECTOS WEB UX/UI -->
+            <section id="web" class="web-seccion">
+
+                <div class="web-intro">
+                    <h2 class="web-superior">02 / WEB &amp; UX/UI</h2>
+
+                    <p>
+                        Diseño y desarrollo experiencias web que combinan identidad visual, 
+                        usabilidad y funcionalidad. Desde la creación de interfaces orientadas 
+                        a reforzar la identidad de marca, captar leads o generar conversiones, 
+                        hasta su implementación y adaptación a distintos dispositivos.
+                    </p>
+
+                    <div class="web-categorias flex m-aic">
+                        <div class="web-categorias-lista flex m-aic">
+                            <span>UX/UI</span>
+                            <span>—</span>
+                            <span>DISEÑO WEB</span>
+                            <span>—</span>
+                            <span>DESARROLLO WEB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="web-proyectos">
+
+                    <!-- PROYECTO KRAZ -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>KRAZ</h2>
+                            <span>Viko Group</span>
+                        </div>
+    
+                        <a href="webs/kraz.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Kraz">
+                            <img src="imagenes/WEB/KRAZ/mockup-kraz.png" alt="Kraz">
+                        </a>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">PRODUCTO</b>
+                                    · DISEÑO · DESARROLLO
+                                </p>
+                                <a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                React / CSS / Typescript
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO AVON -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>AVON</h2>
+                            <span>Elogia Media</span>
+                        </div>
+    
+                        <a href="webs/avon.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Avon">
+                            <img src="imagenes/WEB/AVON/avon.png" alt="Avon">
+                        </a>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">LANDING PAGE</b>
+                                    · DISEÑO · MAQUETACIÓN CMS
+                                </p>
+                                <a href="webs/avon.php" data-proyecto aria-label="Ver Avon">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                Wordpress / CSS
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO blip -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>BLIP</h2>
+                            <span>Elogia Media</span>
+                        </div>
+    
+                        <a href="webs/blip.php" class="web-proyecto-imagen"  data-proyecto aria-label="Ver Blip">
+                            <img src="imagenes/WEB/BLIP/blip-mockup.png" alt="Blip">
+                        </a>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">LANDING PAGE</b>
+                                    · DISEÑO · MAQUETACIÓN
+                                </p>
+                                <a href="webs/blip.php" data-proyecto aria-label="Ver Blip">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Diseño y desarrollo de una landing page para 
+                                la campaña de paid media de Blip.</br>
+                                <a href="https://digital.blip.ai/es/blip-meta-conversations-for-business/" target="_blank" rel="noopener noreferrer">Blip & Meta: Conversations for business</a>
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                Wordpress / HTML / CSS / Figma
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO esue -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>ESUE</h2>
+                            <span>Viko Group</span>
+                        </div>
+    
+                        <a href="webs/esue.php" class="web-proyecto-imagen" data-proyecto  aria-label="Ver Esue">
+                            <img src="imagenes/WEB/ESUE_EBS/esue-mockup.png" alt="Esue">
+                        </a>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">PRODUCTO</b>
+                                    · DISEÑO · DESARROLLO
+                                </p>
+                                <a href="webs/esue.php" data-proyecto aria-label="Ver Esue">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                React / CSS / Typescript
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO gorlomi -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>GORLOMI</h2>
+                            <span>Freelance</span>
+                        </div>
+    
+                        <div class="web-proyecto-imagen">
+                            <img src="imagenes/WEB/GORLOMI/gorlomi-home.png" alt="GORLOMI">
+                        </div>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">PRODUCTO</b>
+                                    · DISEÑO · DESARROLLO
+                                </p>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                React / CSS / Typescript
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO fotografía -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>FOTOGRAFIA</h2>
+                            <span>Freelance</span>
+                        </div>
+    
+                        <div class="web-proyecto-imagen">
+                            <img src="imagenes/WEB/FOTOGRAFIA/fotografia-mockup.png" alt="FOTOGRAFIA">
+                        </div>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">PRODUCTO</b>
+                                    · DISEÑO · DESARROLLO
+                                </p>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                React / CSS / Typescript
+                            </p>
+    
+                        </div>
+                    </article>
+    
+                    <!-- PROYECTO restaurante -->
+                    <article class="web-proyecto">
+    
+                        <div class="web-proyecto-cabecera flex m-jcsb m-aic">
+                            <h2>RESTAURANTE</h2>
+                            <span>Freelance</span>
+                        </div>
+    
+                        <div class="web-proyecto-imagen">
+                            <img src="imagenes/WEB/RESTAURANTE/restaurante-mockup.png" alt="RESTAURANTE">
+                        </div>
+    
+                        <div class="web-proyecto-info">
+    
+                            <div class="web-proyecto-etiquetas flex m-jcsb m-aic">
+                                <p>
+                                    <b class="accent-blue">PRODUCTO</b>
+                                    · DISEÑO · DESARROLLO
+                                </p>
+                            </div>
+    
+                            <p class="web-proyecto-descripcion">
+                                Lorem ipsum
+                            </p>
+    
+                            <p class="web-proyecto-tecnologias">
+                                React / CSS / Typescript
+                            </p>
+    
+                        </div>
+                    </article>
+
+                </div>
 
             </section>
 
@@ -166,18 +435,18 @@ require __DIR__ . "/includes/head.php";
 
     </main>
 
-    <!-- Modal proyectos  <dialog id="modal-proyecto" class="modal-proyecto">
+    <dialog id="modal-proyecto" class="modal-proyecto" aria-label="Detalle del proyecto">
         <button class="modal-cerrar" aria-label="Cerrar">×</button>
         <div class="modal-contenido"></div>
     </dialog>
-    -->
+
 <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@7.0.0/dist/vanilla/simpleParallaxVanilla.umd.js"></script>
 
 <?php
 require __DIR__ . "/includes/footer.php";
 ?>
 
-<!-- <script src="js/proyectos-modal.js"></script> -->
+<script src="js/proyectos-modal.js"></script>
 
 </body>
 </html>
