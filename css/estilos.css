@@ -1539,8 +1539,28 @@ footer {
             border-top: 1px solid #D9DDDF;
         }
         .proyecto-punto {
+            display: grid;
+            grid-template-rows: auto 0fr;
             border-bottom: 1px solid #D9DDDF;
-            transition: background .2s ease;
+            @media (prefers-reduced-motion: no-preference) {
+                transition: background .2s ease, grid-template-rows .4s ease;
+            }
+            > div {
+                min-height: 0;
+                overflow: hidden;
+                opacity: 0;
+                visibility: hidden;
+                @media (prefers-reduced-motion: no-preference) {
+                    transition: opacity .4s ease, visibility .4s;
+                }
+            }
+            &:has(.activo) {
+                grid-template-rows: auto 1fr;
+                > div {
+                    opacity: 1;
+                    visibility: visible;
+                }
+            }
         
             &:hover,
             &:has(.activo) {
@@ -1555,7 +1575,6 @@ footer {
             }
         
             p {
-                display: none;
                 margin: 0;
                 padding: 0 60px 12px 78px;
                 font-size: 18px;
@@ -1567,10 +1586,6 @@ footer {
                 &:last-child {
                     padding-bottom: 32px;
                 }
-            }
-        
-            &:has(.activo) p {
-                display: block;
             }
         }
         
@@ -1595,6 +1610,10 @@ footer {
                 font-weight: 800;
             }
         
+            @media (prefers-reduced-motion: no-preference) {
+                transition: padding-bottom .4s ease;
+            }
+
             /* Flecha larga */
             &::after {
                 content: "";
