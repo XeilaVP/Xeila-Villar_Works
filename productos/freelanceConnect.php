@@ -55,7 +55,7 @@ require __DIR__ . "/../includes/head.php";
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
                 <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png"
-                class="m-90 t-70" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine"
+                class="m-90 t-70" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine"
                 alt="Freelance Connect en un portátil" data-ampliar>
             </section>
 
@@ -195,7 +195,7 @@ require __DIR__ . "/../includes/head.php";
                     <p>El directorio permite explorar. La ficha permite actuar: consultar condiciones, 
                         preparar presupuestos, recuperar documentos y conservar el historial compartido.</p>
                 </div>
-                <div class="proyecto-detalle-visual" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
+                <div class="proyecto-detalle-visual" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
                     <div class="imagen-interactiva">
                         <img src="/imagenes/producto/freelance-connect/freelance-ficha.png" alt="Directorio de profesionales con buscador, filtros y tarjetas" data-ampliar>
                             <button type="button" class="punto-interactivo" style="left: 70%; top: 15%" data-punto="1" aria-label="1. Datos personales">1</button>
@@ -305,7 +305,7 @@ require __DIR__ . "/../includes/head.php";
                     <p>La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
                         colaboraciones, comunicación, documentación y conocimiento compartido.</p>
                 </div>
-                <figure data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
+                <figure data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
                     <img src="/imagenes/producto/freelance-connect/mapa-funcional.jpg" width="2048" height="1396" alt="Mapa funcional de Freelance Connect y sus ocho áreas" data-ampliar loading="lazy">
                 </figure>
             </section>
@@ -329,15 +329,15 @@ require __DIR__ . "/../includes/head.php";
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-etiqueta.png" width="727" height="647" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Etiqueta Externalizada en ClickUp" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-etiqueta.png" width="727" height="647" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Etiqueta Externalizada en ClickUp" loading="lazy" data-ampliar>
                             <figcaption><b>01</b> Etiqueta que inicia el flujo.</figcaption>
                         </figure>
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-mensaje.png" width="737" height="492" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Comentario automático con enlace a Freelance Connect" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-mensaje.png" width="737" height="492" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Comentario automático con enlace a Freelance Connect" loading="lazy" data-ampliar>
                             <figcaption><b>02</b> Enlace generado desde ClickUp.</figcaption>
                         </figure>
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-asignar.png" width="1100" height="447" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Selección del freelance para la tarea" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-asignar.png" width="1100" height="447" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Selección del freelance para la tarea" loading="lazy" data-ampliar>
                             <figcaption><b>03</b> Asignación confirmada por una persona.</figcaption>
                         </figure>
                     </div>
