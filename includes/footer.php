@@ -156,7 +156,10 @@
     }
 })();
 
-  AOS.init();
+  AOS.init({
+      // El modal activa sus efectos con el scroll de su propio contenedor.
+      disableMutationObserver: !!document.querySelector("#modal-proyecto")
+  });
 </script>
 <script src="/js/script.js"></script>
 <script src="/js/lightbox.js"></script>

@@ -11,6 +11,44 @@ document.addEventListener("DOMContentLoaded", () => {
     const caso = modal.querySelector(".modal-caso");
     const empresa = modal.querySelector(".modal-empresa");
 
+    let observadores = [];
+
+    function iniciarAnimaciones() {
+        const elementos = [...contenido.querySelectorAll("[data-aos]")];
+        const reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        elementos.forEach(elemento => elemento.classList.add("aos-init"));
+
+        if (reducido || !("IntersectionObserver" in window)) {
+            elementos.forEach(elemento => elemento.classList.add("aos-animate"));
+            return;
+        }
+
+        const grupos = new Map();
+        elementos.forEach(elemento => {
+            const selector = elemento.dataset.aosAnchor;
+            const ancla = (selector && contenido.querySelector(selector)) || elemento;
+            const offset = Math.min(Number(elemento.dataset.aosOffset || 120), contenido.clientHeight / 3);
+            if (!grupos.has(offset)) grupos.set(offset, new Map());
+            const objetivos = grupos.get(offset);
+            if (!objetivos.has(ancla)) objetivos.set(ancla, []);
+            objetivos.get(ancla).push(elemento);
+        });
+
+        grupos.forEach((objetivos, offset) => {
+            const observador = new IntersectionObserver(entradas => {
+                entradas.forEach(entrada => {
+                    if (!entrada.isIntersecting) return;
+                    objetivos.get(entrada.target).forEach(elemento => elemento.classList.add("aos-animate"));
+                    observador.unobserve(entrada.target);
+                });
+            }, { root: contenido, rootMargin: `0px 0px -${offset}px 0px` });
+
+            objetivos.forEach((_, objetivo) => observador.observe(objetivo));
+            observadores.push(observador);
+        });
+    }
+
     let tooltips = [];
     let limpiarComponentes = null;
     let peticion = null;
@@ -48,6 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 document.body.style.overflow = "hidden";
                 document.documentElement.style.overflow = "hidden";
                 contenido.scrollTop = 0;
+                iniciarAnimaciones();
                 limpiarComponentes = window.inicializarComponentesProyecto?.(contenido);
                 contenido.querySelectorAll("a, button").forEach(elemento => elemento.classList.add("cursor-pointer"));
 
@@ -100,6 +139,8 @@ document.addEventListener("DOMContentLoaded", () => {
         tooltips = [];
         limpiarComponentes?.();
         limpiarComponentes = null;
+        observadores.forEach(observador => observador.disconnect());
+        observadores = [];
         modal.classList.remove("cerrando");
         document.body.style.overflow = overflowBody;
         document.documentElement.style.overflow = overflowHtml;

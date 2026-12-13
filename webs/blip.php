@@ -6,7 +6,7 @@
             <span>CASO DE ESTUDIO / 04</span>
             <span>ELOGIA MEDIA · DISEÑO WEB</span>
         </div>
-        <h1>BLIP<em>Lorem ipsum</em></h1>
+        <h1 data-aos="fade-right" data-aos-duration="1600">BLIP<em>Lorem ipsum</em></h1>
         <p>
             <span>Lorem ipsum</span>
             <span>Lorem ipsum</span>
@@ -20,35 +20,35 @@
 
     <!-- INFORMACIÓN DEL PROYECTO -->
     <div class="proyecto-detalle-info m-90">
-        <hr aria-hidden="true">
-        <div>
+        <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
+        <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="400">
             <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
-        <div>
+        <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="600">
             <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
-        <div>
+        <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="800">
             <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
-        <div>
+        <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="1000">
             <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
-        <hr aria-hidden="true">
+        <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
     </div>
     
-    <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
+    <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
         <img src="/imagenes/placeholder.svg"
         class="m-90 t-70"
         alt="" data-ampliar>
     </section>
 
     <!-- 01 · BRIEF: patrón de dos columnas existente -->
-    <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90">
-        <div class="text proyecto-detalle-encabezado" id="encabezado-brief">
+    <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+        <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>01 / Brief · El punto de partida</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -71,8 +71,8 @@
     </section>
 
      <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
-    <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto>
-        <div class="text proyecto-detalle-encabezado" id="encabezado-solucion">
+    <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+        <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>02 / La solución</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -163,8 +163,8 @@
     </section>
 
     <!-- 03 · EL PROYECTO: puntos interactivos -->
-    <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo>
-        <div class="text proyecto-detalle-encabezado" id="encabezado-producto">
+    <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+        <div class="text proyecto-detalle-encabezado" id="encabezado-producto" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>03 / El proyecto</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -257,8 +257,8 @@
     </section>
 
     <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
-    <section class="proyecto-detalle-mapa">
-        <div class="text proyecto-detalle-encabezado" id="encabezado-mapa">
+    <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+        <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>04 / Arquitectura funcional</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -269,14 +269,14 @@
     </section>
     
     <!-- 05 · CASO DE USO: bloque oscuro existente, a ancho completo -->
-    <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic">   
+    <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic" data-aos="zoom-in" data-aos-offset="0" data-aos-duration="1800">   
         <div class="proyecto-detalle-flujo contenido">
-            <div class="text proyecto-detalle-encabezado" id="encabezado-proceso">
+            <div class="text proyecto-detalle-encabezado" id="encabezado-proceso" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                 <h2>05 / Proceso</h2>
                 <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
             </div>
-            <div class="proyecto-detalle-pasos">
+            <div class="proyecto-detalle-pasos" data-aos="linea-tiempo">
                 <div style="--espera: 0ms"><i class="fa-solid fa-tag"></i><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
                 <div style="--espera: 350ms"><i class="fa-solid fa-right-to-bracket"></i><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
                 <div style="--espera: 700ms"><i class="fa-solid fa-user-check"></i><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
@@ -301,9 +301,9 @@
     </section>
 
     <!-- 06 · TESTING Y EVOLUCIÓN -->
-    <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion>
+    <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
         <!-- Encabezado editorial común -->
-        <div class="proyecto-detalle-encabezado" id="encabezado-testing">
+        <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>06 / Testing y evolución</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -347,7 +347,7 @@
     </section>
     <!-- 07 · CONCLUSIONES -->
     <section class="proyecto-detalle-text contenedor bg-grey">
-        <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones">
+        <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
             <h2>07 / Conclusiones</h2>
             <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>

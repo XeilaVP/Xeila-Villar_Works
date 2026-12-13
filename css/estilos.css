@@ -1141,7 +1141,9 @@ footer {
     scroll-behavior: auto;
 
     .proyecto-detalle {width: 100%;}
-    .proyecto-detalle-info > hr {transform: none;}
+    @media (prefers-reduced-motion: reduce) {
+        [data-aos] {transition: none !important;}
+    }
     .proyecto-detalle-cabecera > div:first-child > span {display: none;}
 }
 
