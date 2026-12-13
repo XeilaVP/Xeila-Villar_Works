@@ -1950,25 +1950,13 @@ footer {
 }
 
 /* Entradas de los proyectos */
-@keyframes entrada-titulo {
-    from {opacity: .55; transform: translateY(12px);}
-}
-@keyframes dibujar-separador {
-    from {transform: scaleX(0);}
-}
-@keyframes revelar-imagen {
-    from {clip-path: inset(0 0 100%);}
-    to {clip-path: inset(0);}
-}
 @keyframes ampliar-seccion {
     from {scale: .96;}
     to {scale: 1;}
 }
 @media (prefers-reduced-motion: no-preference) {
     .proyecto-detalle {
-        [data-aos="entrada-seccion"].aos-animate {
-            > h3 {animation: entrada-titulo .45s ease-out;}
-
+        [data-aos="entrada-seccion"].aos-init {
             > h2 {
                 position: relative;
                 border-top-color: transparent;
@@ -1979,12 +1967,27 @@ footer {
                     border-top: inherit;
                     border-top-color: #21232A;
                     transform-origin: left;
-                    animation: dibujar-separador .6s ease-out;
+                    transform: scaleX(0);
+                    transition: transform .75s ease-in-out;
+                }
+            }
+            > h3 {
+                opacity: 0;
+                transform: translateY(18px);
+                transition: opacity .65s ease, transform .65s ease;
+            }
+            &.aos-animate {
+                > h2::before {transform: scaleX(1);}
+                > h3 {
+                    opacity: 1;
+                    transform: translateY(0);
                 }
             }
         }
-        [data-aos="revelar-imagen"].aos-animate {
-            animation: revelar-imagen .65s cubic-bezier(.22, 1, .36, 1);
+        [data-aos="revelar-imagen"].aos-init {
+            clip-path: inset(0 0 100% 0);
+            transition: clip-path .8s cubic-bezier(.22, 1, .36, 1);
+            &.aos-animate {clip-path: inset(0);}
         }
         @supports (animation-timeline: view()) and (animation-range: entry 0% entry 45%) {
             .proyecto-detalle-oscuro[data-ampliar-seccion] {
