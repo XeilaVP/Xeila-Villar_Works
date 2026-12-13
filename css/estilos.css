@@ -1948,9 +1948,10 @@ footer {
     #pagina-proyecto {
         padding: 120px 0 0 0 ;
     }
-    
+
     /* Entradas de los proyectos */
     .proyecto-detalle {
+        [data-aos="linea-seccion"].aos-init {
             > h2 {
                 position: relative;
                 border-top-color: transparent;
@@ -1967,8 +1968,10 @@ footer {
                 }
                 transition-duration: inherit;
             }
+            &.aos-animate > h2::before {transform: scaleX(1);}
         }
-    
+    }
+
 
 /* =========================================================
    RESPONSIVE · TABLET
