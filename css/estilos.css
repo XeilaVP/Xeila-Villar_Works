@@ -1309,6 +1309,9 @@ footer {
             font-family: 'Inter';
             color: #7c7c7c;
 
+            @media (prefers-reduced-motion: no-preference) {
+                transition: background-color .25s, border-color .25s, color .25s;
+            }
             &[aria-current="true"],
             &:hover {
                 background: #21232A;

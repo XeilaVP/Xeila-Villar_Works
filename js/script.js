@@ -228,10 +228,22 @@ document.addEventListener("click", (e) => {
         const botones = [...galeria.querySelectorAll("[data-imagen]")];
         if (!imagen) return;
 
+        let seleccion = 0;
         botones.forEach(boton => {
-            boton.addEventListener("click", () => {
-                imagen.src = boton.dataset.imagen;
+            boton.addEventListener("click", async () => {
+                const actual = ++seleccion;
+                if (boton.getAttribute("aria-current") === "true") return;
+                const captura = new Image();
+                captura.src = boton.dataset.imagen;
+                try {
+                    await captura.decode();
+                } catch {
+                    return;
+                }
+                if (actual !== seleccion) return;
+                imagen.src = captura.src;
                 imagen.alt = boton.dataset.alt || "Imagen de la galería";
+                animar(imagen, { opacity: [.25, 1], scale: [.98, 1] }, 450);
                 botones.forEach(opcion => {
                     if (opcion === boton) opcion.setAttribute("aria-current", "true");
                     else opcion.removeAttribute("aria-current");
