@@ -170,11 +170,11 @@ header {
         justify-content: center;
         text-align: center;
         white-space: nowrap;
-        font-size: clamp(16px, 2.1vw, 22px);
+        font-size: clamp(14px, 1.65vw, 22px);
         flex: 0 0 clamp(112px, 17vw, 240px);
         color: #21232A;
         border: 1px solid #868686;
-        padding: 10px 30px;
+        padding: 10px clamp(8px, 1.4vw, 24px);
         border-radius: 30px;
         transition: all .5s;
         position: relative;
@@ -2438,7 +2438,7 @@ footer {
         color: #21232A;
     }
     .menu-logo {
-        font-size: 22px;
+        font-size: clamp(16px, 5vw, 22px);
         /* Idéntico en index y web, sin reglas #web que interfieran */
     }
     .abrir-menu,
@@ -2460,9 +2460,12 @@ footer {
     /* Dar espacio al nombre central en pantallas estrechas. */
     #menu-top a,
     #menu-bottom a {
-        flex-basis: clamp(90px, 25vw, 112px);
+        flex-basis: clamp(76px, 25vw, 112px);
         padding: 10px 8px;
         font-size: 13px;
+    }
+    #menu-bottom a {
+        flex-basis: clamp(112px, 34vw, 150px);
     }
     #menu-top.menu-abierto,
     .seccion-pags #menu-top.menu-abierto {

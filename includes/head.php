@@ -135,8 +135,8 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
 
             <!-- MENÚ INFERIOR -->
             <div id="menu-bottom" class="flex m-jcsb m-aic cursor-pointer">
-                <a href="/producto.php#web">Web UX/UI</a>
-                <a href="/grafico.php">Gráfico</a>
+                <a href="/producto.php#web">Web &amp; UX/UI</a>
+                <a href="/grafico.php">Diseño gráfico</a>
             </div>
 
         </div>
