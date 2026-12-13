@@ -185,6 +185,7 @@ document.addEventListener("click", (e) => {
         if (!pista || !textos.length) return;
 
         let pendiente = false;
+        let anterior = null;
 
         function actualizar() {
             pendiente = false;
@@ -195,9 +196,15 @@ document.addEventListener("click", (e) => {
                 Math.round(pista.scrollLeft / pista.clientWidth)
             ));
 
+            if (actual === anterior) return;
             textos.forEach(texto => {
                 texto.hidden = Number(texto.dataset.slideTexto) !== actual;
+                if (!texto.hidden && anterior !== null) animar(texto, { opacity: [0, 1] }, 400);
             });
+            if (anterior !== null) {
+                animar(pista.children[actual].querySelector("img"), { opacity: [.55, 1] }, 400);
+            }
+            anterior = actual;
 
             if (contador) {
                 contador.textContent = `${String(actual + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
