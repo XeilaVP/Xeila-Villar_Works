@@ -1200,15 +1200,37 @@ footer {
             gap: 18px;
             margin: 38px 0;
             > div {
-                border-top: 1px solid #6C7177;
-                padding-top: 17px;
+                position: relative;
+                padding-top: 24px;
+                &::before, &::after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    background: #F2B768;
+                }
+                &::before {
+                    top: 0;
+                    width: 11px;
+                    height: 11px;
+                    border-radius: 50%;
+                }
+                &:not(:last-child)::after {
+                    top: 5px;
+                    width: calc(100% + 18px);
+                    height: 1px;
+                    transform-origin: left;
+                }
+                &:last-child::after {content: none;}
             }
-            strong {
-                display: block;
-                color: #F2B768;
-                font-size: 15px;
-                font-weight: 800;
-                margin-bottom: 22px;
+            @media (prefers-reduced-motion: no-preference) {
+                &.aos-init > div {
+                    transition: opacity .4s ease var(--espera);
+                    &::after {transition: scale .35s ease var(--espera);}
+                }
+                &.aos-init:not(.aos-animate) > div {
+                    opacity: 0;
+                    &::after {scale: 0 1;}
+                }
             }
             h4 {
                 margin: 0 0 8px;
@@ -1309,6 +1331,9 @@ footer {
             font-family: 'Inter';
             color: #7c7c7c;
 
+            @media (prefers-reduced-motion: no-preference) {
+                transition: background-color .25s, border-color .25s, color .25s;
+            }
             &[aria-current="true"],
             &:hover {
                 background: #21232A;
@@ -2277,9 +2302,23 @@ footer {
         .proyecto-detalle-flujo {
 
             .proyecto-detalle-pasos {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-                gap: 25px 20px;
+                grid-template-columns: 1fr;
+                gap: 22px;
                 margin: 30px 0;
+                > div {
+                    padding: 0 0 0 26px;
+                    &::before {top: 5px;}
+                    &:not(:last-child)::after {
+                        top: 10px;
+                        left: 5px;
+                        width: 1px;
+                        height: calc(100% + 22px);
+                        transform-origin: top;
+                    }
+                }
+                @media (prefers-reduced-motion: no-preference) {
+                    &.aos-init:not(.aos-animate) > div::after {scale: 1 0;}
+                }
 
                 p {
                     font-size: 14px;
@@ -2803,14 +2842,6 @@ footer {
             border-radius: 17px;
 
             .proyecto-detalle-flujo {
-
-                /* Pasos del proceso */
-
-                .proyecto-detalle-pasos {
-                    grid-template-columns: repeat(2, minmax(0, 1fr));
-                    gap: 24px 18px;
-                    margin: 30px 0;
-                }
 
                 /* Capturas del proceso */
 
