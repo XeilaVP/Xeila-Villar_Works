@@ -648,7 +648,7 @@ header {
             width: 100%;
             aspect-ratio: 4 / 3;
             object-fit: contain;
-            border-radius: 22px;
+            
             padding:10px;
         }
     }
@@ -946,7 +946,7 @@ footer {
     max-height: 94dvh;
     padding: 45px 16px 16px;
     border: 0;
-    border-radius: 16px;
+    border-radius: 15px;
     background: #FAFBFB;
 
     &::backdrop { background: rgba(18, 20, 25, .88); }
@@ -1123,7 +1123,7 @@ footer {
         display: block;
         max-width: 100%;
         height: auto;
-        border-radius: 20px;
+        
     }
 
     div.galeria-opciones {
@@ -1285,7 +1285,7 @@ footer {
         background: #21232A;
         color: #FAFBFB;
         padding:100px 0;
-        border-radius: 150px;
+        border-radius: 150px 150px 0 0;
         p {
             color: #bfbfbf;
         }
@@ -1297,9 +1297,8 @@ footer {
         width: 70%;
         margin: 0 auto;
         padding: 15px;
-        background: #F0F1F1;
-        border: 1px solid #D9DDDF;
-        border-radius: 22px;
+        box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
+        
     }
     /* Variante reutilizable: validación y mejoras */
     .proyecto-detalle-validacion {
@@ -1326,7 +1325,7 @@ footer {
             }
             img{
                 width:80%;
-                border-radius: 22px;
+                
             }
         }
         .column2 {
@@ -1358,7 +1357,7 @@ footer {
     .proyecto-detalle-imagen img{
         background: #F0F1F1;
         border: 5px solid #ffffff;
-        border-radius: 22px;
+        box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
         padding: 50px;
     }
     section {
@@ -1433,7 +1432,7 @@ footer {
     .proyecto-detalle-texto:first-of-type {
         margin-bottom: 110px;
         background: #ffffff;
-        border-radius: 22px;
+        
         overflow: hidden;
         box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
         width:70%;
@@ -1441,7 +1440,7 @@ footer {
         img {
             width: 100%;
             object-fit: cover;
-            border-radius: 22px;
+            
             padding: 10px;
         }
     }
@@ -1470,20 +1469,19 @@ footer {
         video{
             padding: 50px;
             background-color: white;
-            border-radius: 30px;
+            
             margin: 30px 0;
         }
         .column1{
             background: #F0F1F1;
             border: 5px solid #ffffff;
-            border-radius: 22px;
+            box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
             padding: 50px;
             
         }
         .column1, .column2 {
             width: 47%;
             padding: clamp(24px, 3.8vw, 40px);
-            border-radius: 24px;
 
             h3 {
                 color: #BD802C;
@@ -1508,12 +1506,6 @@ footer {
                 letter-spacing: -.055em;
             }
         }
-        .column1{i{color:#BD802C;} }
-        .column2 {
-            background: #37677D;
-            p, h4{color: #FAFBFB;}
-            h3 { color: #F2B768;}
-        }
     }
     .proyecto-detalle-texto-2columnas > div {margin:20px 0;}
 
@@ -1529,8 +1521,9 @@ footer {
         .proyecto-detalle-visual {
             min-width: 0;
             padding: 22px;
-            border: 2px solid #D9DDDF;
-            border-radius: 22px;
+            border: 5px solid #ffffff;
+            box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
+            
 
             .imagen-interactiva {
                 position: relative;
@@ -1539,7 +1532,7 @@ footer {
                 margin: 0;
                 padding: 0;
                 border: 0;
-                border-radius: 12px;
+                
                 background: transparent;
             }
             .proyecto-detalle-indicacion {
@@ -1703,7 +1696,7 @@ footer {
                 margin-top: 50px;
                 background: #D9DDDF;
                 border: 1px solid #D9DDDF;
-                border-radius: 22px;
+                
                 overflow: hidden;
                 counter-reset: funcionalidad;
 
@@ -1755,7 +1748,7 @@ footer {
                 overflow: hidden;
                 background: #FAFBFB;
                 border: 5px solid #ffffff;
-                border-radius: 22px;
+                
                 box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
             }
 
@@ -1774,7 +1767,7 @@ footer {
                 min-width: 0;
                 margin: 0;
                 padding: clamp(22px, 3vw, 45px);
-                border-radius: 0;
+                
                 border: none;
 
                 img {
@@ -1786,7 +1779,7 @@ footer {
                     aspect-ratio: auto;
                     object-fit: contain;
                     padding: 0;
-                    border-radius: 12px;
+                    
                     background: #FAFBFB;
                     box-shadow: 0 15px 32px rgb(33 35 42 / 12%);
                 }
@@ -1959,13 +1952,13 @@ footer {
                 .proyecto-detalle-imagen {
                     margin: 0 0 30px;
                     overflow: hidden;
-                    border-radius: 22px;
+                    
                     background: #E9EAEB;
                     box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
 
                     img {
                         width: 100%;
-                        border-radius: 22px;
+                        
                         padding: 10px;
                     }
                 }
@@ -2227,7 +2220,7 @@ footer {
 
         .column1, .column2 {
             padding: 25px;
-            border-radius: 18px;
+            
 
             h3 {
                 margin-bottom: 24px;
@@ -2372,7 +2365,7 @@ footer {
 
                 figure {
                     padding: 10px;
-                    border-radius: 15px;
+                    
                 }
 
                 img {
@@ -2746,9 +2739,7 @@ footer {
             .column2 {
                 width: 100%;
                 padding: 25px;
-                border-radius: 18px;
                 box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
-
                 h3 {
                     margin-bottom: 20px;
                 }
@@ -2782,7 +2773,7 @@ footer {
                     max-width: 480px;
                     min-width: 0;
                     margin: 0 auto;
-                    border-radius: 20px;
+                    
                 }
 
                 .carrusel-pista {
@@ -2880,7 +2871,7 @@ footer {
         .proyecto-detalle-oscuro {
             padding-top: 35px;
             padding-bottom: 35px;
-            border-radius: 17px;
+            
 
             .proyecto-detalle-flujo {
 
@@ -2897,7 +2888,7 @@ footer {
                         justify-content: space-between;
                         gap: 5%;
                         padding: 5% 7%;
-                        border-radius: 18px;
+                        
                         box-shadow: 1px 4px 11px 0px rgb(0 0 0 / 9%);
                     }
 
