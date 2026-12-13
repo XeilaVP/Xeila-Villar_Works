@@ -55,15 +55,15 @@ require __DIR__ . "/../includes/head.php";
             
             <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila">
                 <img src="/imagenes/producto/freelance-connect/freelance-connect-login.png"
-                class="m-90 t-70" data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100"
+                class="m-90 t-70" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine"
                 alt="Freelance Connect en un portátil" data-ampliar>
             </section>
 
             <!-- 01 · BRIEF: patrón de dos columnas existente -->
             <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90">
-                <div class="text proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / Brief · Elpunto de partida</h2>
-                    <h3>El problema no era solo <em>encontrar un contacto.</em></h3>
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-brief" data-aos-offset="120" data-aos-duration="1400">El problema no era solo <em>encontrar un contacto.</em></h3>
                     <p>La información existía, pero no estaba conectada: cada departamento conservaba parte del conocimiento sobre las personas con las que había trabajado. </p>
                 </div>
                 <div class="flex m-jcsa t-fila m-columna">
@@ -92,9 +92,9 @@ require __DIR__ . "/../includes/head.php";
 
              <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
             <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto>
-                <div class="text proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / La solución</h2>
-                    <h3>Encontrar, filtrar y <em>decidir mejor.</em></h3>
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-solucion" data-aos-offset="120" data-aos-duration="1400">Encontrar, filtrar y <em>decidir mejor.</em></h3>
                     <p>Un directorio único como puerta de entrada, 
                         pensado para reconocer perfiles relevantes 
                         antes de abrir la información completa.</p>
@@ -189,13 +189,13 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- 03 · EL PRODUCTO: titular a ancho completo + imagen y lista debajo -->
             <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo>
-                <div class="text proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="text proyecto-detalle-encabezado" id="encabezado-producto" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / El producto</h2>
-                    <h3>Toda la colaboración <em>en unsa sola ficha.</em></h3>
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-producto" data-aos-offset="120" data-aos-duration="1400">Toda la colaboración <em>en unsa sola ficha.</em></h3>
                     <p>El directorio permite explorar. La ficha permite actuar: consultar condiciones, 
                         preparar presupuestos, recuperar documentos y conservar el historial compartido.</p>
                 </div>
-                <div class="proyecto-detalle-visual" data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100">
+                <div class="proyecto-detalle-visual" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
                     <div class="imagen-interactiva">
                         <img src="/imagenes/producto/freelance-connect/freelance-ficha.png" alt="Directorio de profesionales con buscador, filtros y tarjetas" data-ampliar>
                             <button type="button" class="punto-interactivo" style="left: 70%; top: 15%" data-punto="1" aria-label="1. Datos personales">1</button>
@@ -299,23 +299,23 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
             <section class="proyecto-detalle-mapa">
-                <div class="text proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / Arquitectura funcional</h2>
-                    <h3>Mucho más que <em>un directorio.</em></h3>
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-mapa" data-aos-offset="120" data-aos-duration="1400">Mucho más que <em>un directorio.</em></h3>
                     <p>La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
                         colaboraciones, comunicación, documentación y conocimiento compartido.</p>
                 </div>
-                <figure data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100">
-                    <img src="/imagenes/producto/freelance-connect/mapa-funcional.jpg" alt="Mapa funcional de Freelance Connect y sus ocho áreas" data-ampliar loading="lazy">
+                <figure data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
+                    <img src="/imagenes/producto/freelance-connect/mapa-funcional.jpg" width="2048" height="1396" alt="Mapa funcional de Freelance Connect y sus ocho áreas" data-ampliar loading="lazy">
                 </figure>
             </section>
             
             <!-- 05 · CASO DE USO: bloque oscuro existente, a ancho completo -->
-            <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic " data-ampliar-seccion>   
+            <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic" data-aos="zoom-in" data-aos-offset="0" data-aos-duration="1800">   
                 <div class="proyecto-detalle-flujo contenido">
-                    <div class="text proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                    <div class="text proyecto-detalle-encabezado" id="encabezado-clickup" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                         <h2>05 / Un caso de uso real</h2>
-                        <h3>De una tarea en ClickUp <em>a una colaboración.</em></h3>
+                        <h3 data-aos="fade-up" data-aos-anchor="#encabezado-clickup" data-aos-offset="120" data-aos-duration="1400">De una tarea en ClickUp <em>a una colaboración.</em></h3>
                         <p>Adaptar a todo un equipo a usar una herramienta nueva lleva tiempo. Por eso decidí
                             crear un flujo que permitiese a los empleados, que utilizan Clickup como herramienta de gestión
                             de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
@@ -329,15 +329,15 @@ require __DIR__ . "/../includes/head.php";
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-etiqueta.png" data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100" alt="Etiqueta Externalizada en ClickUp" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-etiqueta.png" width="727" height="647" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Etiqueta Externalizada en ClickUp" loading="lazy" data-ampliar>
                             <figcaption><b>01</b> Etiqueta que inicia el flujo.</figcaption>
                         </figure>
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-mensaje.png" data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100" alt="Comentario automático con enlace a Freelance Connect" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-mensaje.png" width="737" height="492" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Comentario automático con enlace a Freelance Connect" loading="lazy" data-ampliar>
                             <figcaption><b>02</b> Enlace generado desde ClickUp.</figcaption>
                         </figure>
                         <figure>
-                            <img src="/imagenes/producto/freelance-connect/clickup-asignar.png" data-aos="revelar-imagen" data-aos-once="false" data-aos-offset="100" alt="Selección del freelance para la tarea" loading="lazy" data-ampliar>
+                            <img src="/imagenes/producto/freelance-connect/clickup-asignar.png" width="1100" height="447" data-aos="fade" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine" alt="Selección del freelance para la tarea" loading="lazy" data-ampliar>
                             <figcaption><b>03</b> Asignación confirmada por una persona.</figcaption>
                         </figure>
                     </div>
@@ -347,16 +347,16 @@ require __DIR__ . "/../includes/head.php";
             <!-- 06 · TESTING Y EVOLUCIÓN -->
             <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion>
                 <!-- Encabezado editorial común -->
-                <div class="proyecto-detalle-encabezado" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>06 / Testing y evolución</h2>
-                    <h3>No solo construir. <em>Probar y mejorar.</em></h3>
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-testing" data-aos-offset="120" data-aos-duration="1400">No solo construir. <em>Probar y mejorar.</em></h3>
                     <p>Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
                 </div>
 
                 <!-- BLOQUE 1: TEST DE USABILIDAD -->
                 <div class="proyecto-validacion-principal">
                     <div class="proyecto-detalle-galeria column1 flex m-columna m-jcc m-aic" data-galeria>
-                        <img src="/imagenes/producto/freelance-connect/test-ejecucion.png"
+                        <img src="/imagenes/producto/freelance-connect/test-ejecucion.png" width="879" height="752"
                              alt="Realización del test de usabilidad"
                              data-galeria-imagen data-ampliar loading="lazy">
                         <div class="galeria-opciones flex m-jcc">
@@ -392,9 +392,9 @@ require __DIR__ . "/../includes/head.php";
             </section>
             <!-- 07 · CONCLUSIONES -->
             <section class="proyecto-detalle-text contenedor bg-grey">
-                <div class="text proyecto-detalle-encabezado contenido" data-aos="entrada-seccion" data-aos-once="false" data-aos-offset="120">
+                <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>07 / Conclusiones</h2>
-                    <h3>De un listado de contactos a una
+                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-conclusiones" data-aos-offset="120" data-aos-duration="1400">De un listado de contactos a una
                         <em>memoria operativa.</em>
                     </h3>
                     <p>Este proyecto me permitió trabajar desde el análisis
