@@ -456,7 +456,7 @@ header {
 /* ======================================
    WEB Y PRODUCTO - ESTILOS
 ====================================== */
-#web-portfolio, #producto-portfolio {
+#web-producto-portfolio {
     width: 100%;
     padding: 130px 0 100px;
     background-color: #FAFBFB;
@@ -532,7 +532,7 @@ header {
 }
 
 /* ---------- GRID PROYECTOS ---------- */
-#web-portfolio .web-proyectos, #producto-portfolio .producto-proyectos {
+#web-producto-portfolio .web-proyectos, #web-producto-portfolio .producto-proyectos {
     width: 90%;
     padding: 160px 0;
     display: flex;
@@ -2080,7 +2080,7 @@ footer {
     }
 
     /* WEB Y PRODUCTO */
-    #web-portfolio, #producto-portfolio {
+    #web-producto-portfolio {
         padding-top: 100px;
 
         > .contenido {
@@ -2514,8 +2514,8 @@ footer {
         }
     }
     /* ---------- WEB Y PRODUCTO ---------- */
-    #web-portfolio > .contenido, #producto-portfolio > .contenido { width: 90%; }
-    #web-portfolio .web-cabecera, #producto-portfolio .producto-cabecera { margin-bottom: 35px; }
+    #web-producto-portfolio > .contenido { width: 90%; }
+    #web-producto-portfolio .web-cabecera, #web-producto-portfolio .producto-cabecera { margin-bottom: 35px; }
     .web-superior, .producto-superior {
         margin-bottom: 24px;
         font-size: 10px;
@@ -2548,7 +2548,7 @@ footer {
     .web-categorias-lista, .producto-categorias-lista { gap: 6px; }
     .web-bajar, .producto-bajar { font-size: 10px; }
     /* ---------- PROYECTOS ---------- */
-    #web-portfolio .web-proyectos, #producto-portfolio .producto-proyectos {
+    #web-producto-portfolio .web-proyectos, #web-producto-portfolio .producto-proyectos {
         grid-template-columns: 1fr;
         gap: 38px;
     }
