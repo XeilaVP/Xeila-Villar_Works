@@ -339,9 +339,9 @@ require __DIR__ . "/includes/head.php";
                             <span>Freelance</span>
                         </div>
     
-                        <div class="web-proyecto-imagen">
+                        <a href="webs/gorlomi.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver GORLOMI">
                             <img src="imagenes/WEB/GORLOMI/gorlomi-home.png" alt="GORLOMI">
-                        </div>
+                        </a>
     
                         <div class="web-proyecto-info">
     
@@ -350,6 +350,9 @@ require __DIR__ . "/includes/head.php";
                                     <b class="accent-blue">PRODUCTO</b>
                                     · DISEÑO · DESARROLLO
                                 </p>
+                                <a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
                             </div>
     
                             <p class="web-proyecto-descripcion">
@@ -371,9 +374,9 @@ require __DIR__ . "/includes/head.php";
                             <span>Freelance</span>
                         </div>
     
-                        <div class="web-proyecto-imagen">
+                        <a href="webs/fotografia.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver FOTOGRAFÍA">
                             <img src="imagenes/WEB/FOTOGRAFIA/fotografia-mockup.png" alt="FOTOGRAFIA">
-                        </div>
+                        </a>
     
                         <div class="web-proyecto-info">
     
@@ -382,6 +385,9 @@ require __DIR__ . "/includes/head.php";
                                     <b class="accent-blue">PRODUCTO</b>
                                     · DISEÑO · DESARROLLO
                                 </p>
+                                <a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
                             </div>
     
                             <p class="web-proyecto-descripcion">
@@ -403,9 +409,9 @@ require __DIR__ . "/includes/head.php";
                             <span>Freelance</span>
                         </div>
     
-                        <div class="web-proyecto-imagen">
+                        <a href="webs/restaurante.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver RESTAURANTE">
                             <img src="imagenes/WEB/RESTAURANTE/restaurante-mockup.png" alt="RESTAURANTE">
-                        </div>
+                        </a>
     
                         <div class="web-proyecto-info">
     
@@ -414,6 +420,9 @@ require __DIR__ . "/includes/head.php";
                                     <b class="accent-blue">PRODUCTO</b>
                                     · DISEÑO · DESARROLLO
                                 </p>
+                                <a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
                             </div>
     
                             <p class="web-proyecto-descripcion">
