@@ -1944,54 +1944,31 @@ footer {
     }
 }
 
-/* PÁGINAS INDIVIDUALES DE PRODUCTO */
-#pagina-proyecto {
-    padding: 120px 0 0 0 ;
-}
-
-/* Entradas de los proyectos */
-.proyecto-detalle {
-    [data-aos="linea-seccion"].aos-init {
-        > h2 {
-            position: relative;
-            border-top-color: transparent;
-            &::before {
-                content: "";
-                position: absolute;
-                inset: -1px 0 auto;
-                border-top: inherit;
-                border-top-color: #21232A;
-                transform-origin: left;
-                transform: scaleX(0);
-                transition: transform ease-in-out;
+    /* PÁGINAS INDIVIDUALES DE PRODUCTO */
+    #pagina-proyecto {
+        padding: 120px 0 0 0 ;
+    }
+    
+    /* Entradas de los proyectos */
+    .proyecto-detalle {
+            > h2 {
+                position: relative;
+                border-top-color: transparent;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    inset: -1px 0 auto;
+                    border-top: inherit;
+                    border-top-color: #21232A;
+                    transform-origin: left;
+                    transform: scaleX(0);
+                    transition: transform ease-in-out;
+                    transition-duration: inherit;
+                }
                 transition-duration: inherit;
             }
-            transition-duration: inherit;
         }
-        &.aos-animate > h2::before {transform: scaleX(1);}
-    }
-    @media (prefers-reduced-motion: no-preference) {
-        [data-aos="revelar-imagen"].aos-init {
-            clip-path: inset(0 0 100% 0);
-            transition-property: clip-path;
-            &.aos-animate {clip-path: inset(0);}
-        }
-    }
-    /* Limitar el recorrido de los efectos de AOS */
-    .proyecto-detalle-encabezado > h3[data-aos="fade-up"]:not(.aos-animate) {transform: translateY(18px);}
-    .proyecto-detalle-oscuro[data-aos="zoom-in"] {
-        opacity: 1;
-        &:not(.aos-animate) {transform: scale(.96);}
-    }
-}
-@media (prefers-reduced-motion: reduce) {
-    .proyecto-detalle [data-aos].aos-init,
-    .proyecto-detalle [data-aos="linea-seccion"].aos-init > h2::before {
-        opacity: 1 !important;
-        transform: none !important;
-        transition: none !important;
-    }
-}
+    
 
 /* =========================================================
    RESPONSIVE · TABLET
