@@ -1949,6 +1949,54 @@ footer {
     padding: 120px 0 0 0 ;
 }
 
+/* Entradas de los proyectos */
+@keyframes entrada-titulo {
+    from {opacity: .55; transform: translateY(12px);}
+}
+@keyframes dibujar-separador {
+    from {transform: scaleX(0);}
+}
+@keyframes revelar-imagen {
+    from {clip-path: inset(0 0 100%);}
+    to {clip-path: inset(0);}
+}
+@keyframes ampliar-seccion {
+    from {scale: .96;}
+    to {scale: 1;}
+}
+@media (prefers-reduced-motion: no-preference) {
+    .proyecto-detalle {
+        [data-aos="entrada-seccion"].aos-animate {
+            > h3 {animation: entrada-titulo .45s ease-out;}
+
+            > h2 {
+                position: relative;
+                border-top-color: transparent;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    inset: -1px 0 auto;
+                    border-top: inherit;
+                    border-top-color: #21232A;
+                    transform-origin: left;
+                    animation: dibujar-separador .6s ease-out;
+                }
+            }
+        }
+        [data-aos="revelar-imagen"].aos-animate {
+            animation: revelar-imagen .65s cubic-bezier(.22, 1, .36, 1);
+        }
+        @supports (animation-timeline: view()) and (animation-range: entry 0% entry 45%) {
+            .proyecto-detalle-oscuro[data-ampliar-seccion] {
+                transform-origin: center top;
+                animation: ampliar-seccion auto linear both;
+                animation-timeline: view();
+                animation-range: entry 0% entry 45%;
+            }
+        }
+    }
+}
+
 /* =========================================================
    RESPONSIVE · TABLET
 ========================================================= */
