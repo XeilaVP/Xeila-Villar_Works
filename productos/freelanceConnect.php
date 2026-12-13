@@ -12,11 +12,14 @@ require __DIR__ . "/../includes/head.php";
 
             <!-- CABECERA: reutiliza la existente en el portfolio -->
             <header class="proyecto-detalle-cabecera m-100 m-columna">
-                <div class="flex m-jcsb">
+                <div class="flex m-jcsb" data-aos="fade-right" data-aos-duration="1400">
                     <span>CASO DE ESTUDIO / 01</span>
                     <span>ELOGIA MEDIA · PRODUCTO INTERNO · 2026</span>
                 </div>
-                <h1>FREELANCE <em>CONNECT</em></h1>
+                <h1>
+                    <span class="flex" data-aos="fade-right" data-aos-duration="1600">FREELANCE</span>
+                    <em data-aos="fade-left" data-aos-duration="1600">CONNECT</em>
+                </h1>
                 <p>
                     <span>Producto digital</span>
                     <span>Diseño UX/UI</span>
@@ -25,28 +28,28 @@ require __DIR__ . "/../includes/head.php";
                     <span>Testing</span>
                 </p>
                 <div class="proyecto-detalle-texto">
-                    <h2>De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
-                    <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
+                    <h2 data-aos="fade-right" data-aos-duration="1400">De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
+                    <p data-aos="fade-up" data-aos-duration="1400">Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
                         de profesionales externos, conservando el conocimiento compartido entre los equipos.</p>
                 </div>
             </header>
 
             <!-- INFORMACIÓN DEL PROYECTO -->
             <div class="proyecto-detalle-info m-90">
-                <div>
+                <div data-aos="fade-up" data-aos-duration="1400">
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>
                 </div>
-                <div>
+                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">
                     <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
                     <p>Análisis de necesidades, prototipado, implementación,
                         integraciones y testing.</p>
                 </div>
-                <div>
+                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
                     <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
                     <p>React · TypeScript · PostgreSQL</p>
                 </div>
-                <div>
+                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
                     <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
                     <p>Lovable · Supabase · pgAdmin<br>
                         ClickUp · Gmail · Google Drive</p>
