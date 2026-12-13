@@ -135,6 +135,14 @@ document.addEventListener("click", (e) => {
     // COMPONENTES REUTILIZABLES DE PROYECTOS
     // =========================================
 
+    const movimientoReducido = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function animar(elemento, efectos, duracion, retraso = 0) {
+        if (movimientoReducido.matches || !elemento?.animate) return;
+        return elemento.animate(efectos, {
+            duration: duracion, delay: retraso, easing: "ease-out", fill: "backwards"
+        });
+    }
+
     // Números vinculados a una explicación en cualquier proyecto.
     document.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
     
