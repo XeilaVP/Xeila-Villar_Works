@@ -37,20 +37,20 @@ require __DIR__ . "/../includes/head.php";
             <!-- INFORMACIÓN DEL PROYECTO -->
             <div class="proyecto-detalle-info m-90">
                 <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
-                <div data-aos="zoom-out" data-aos-duration="500" data-aos-delay="500">
+                <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="400">
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>
                 </div>
-                <div data-aos="zoom-out" data-aos-duration="500" data-aos-delay="700">
+                <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="600">
                     <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
                     <p>Análisis de necesidades, prototipado, implementación,
                         integraciones y testing.</p>
                 </div>
-                <div data-aos="zoom-out" data-aos-duration="500" data-aos-delay="900">
+                <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="800">
                     <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
                     <p>React · TypeScript · PostgreSQL</p>
                 </div>
-                <div data-aos="zoom-out" data-aos-duration="500" data-aos-delay="1200">
+                <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="1000">
                     <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
                     <p>Lovable · Supabase · pgAdmin<br>
                         ClickUp · Gmail · Google Drive</p>
@@ -73,15 +73,15 @@ require __DIR__ . "/../includes/head.php";
                 </div>
                 <div class="flex m-jcsa t-fila m-columna">
                     <div class="column1">
-                        <h3>Contexto</h3>
-                        <h4>Cuando un Excel deja de ser suficiente.</h4>
-                        <p>El registro de freelancers reunía datos de contacto, departamentos,
-                            especialidades, tareas realizadas hace meses e incluso años y distintas tarifas <b>en un excel de 24 pestañas</b>.
-                            Con el aumento de las colaboraciones, aparecieron duplicados,
-                            formatos heterogéneos y datos difíciles de consultar.</p>
+                    <h3><i class="fa-solid fa-magnifying-glass"></i> Contexto</h3>
+                            <h4>Cuando un Excel deja de ser suficiente.</h4>
+                            <p>El registro de freelancers reunía datos de contacto, departamentos,
+                                especialidades, tareas realizadas hace meses e incluso años y distintas tarifas <b>en un excel de 24 pestañas</b>.
+                                Con el aumento de las colaboraciones, aparecieron duplicados,
+                                formatos heterogéneos y datos difíciles de consultar.</p>
                     </div>
                     <div class="column2">
-                        <h3>El problema</h3>
+                    <h3><i class="fa-solid fa-file-circle-exclamation"></i> El problema</h3>
                         <h4>¿Con quién trabajamos y qué histórico tenemos?</h4>
                         <p>Localizar a un profesional suponía consultar distintas pestañas,
                             recuperar documentación y preguntar a compañeros por trabajos anteriores,
@@ -338,11 +338,11 @@ require __DIR__ . "/../includes/head.php";
                             de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
                     </div>
                     <div class="proyecto-detalle-pasos" data-aos="linea-tiempo">
-                        <div style="--espera: 0ms"><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
-                        <div style="--espera: 350ms"><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
-                        <div style="--espera: 700ms"><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
-                        <div style="--espera: 1050ms"><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
-                        <div style="--espera: 1400ms"><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
+                        <div style="--espera: 0ms"><i class="fa-solid fa-tag"></i><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
+                        <div style="--espera: 350ms"><i class="fa-solid fa-right-to-bracket"></i><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
+                        <div style="--espera: 700ms"><i class="fa-solid fa-user-check"></i><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
+                        <div style="--espera: 1050ms"><i class="fa-solid fa-link"></i><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
+                        <div style="--espera: 1400ms"><i class="fa-solid fa-box-archive"></i><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
@@ -398,7 +398,7 @@ require __DIR__ . "/../includes/head.php";
 
                     <div class="proyecto-validacion-panel column2">
                         <div>
-                            <h3>INSTRUMENTO DE VALIDACIÓN</h3>
+                            <h3><i class="fa-solid fa-wrench"></i> INSTRUMENTO DE VALIDACIÓN</h3>
                             <h4>Un test de usabilidad dentro de la aplicación.</h4>
                             <p>En la fase previa a la validación, era necesario conocer la experiencia y necesidades de mejora desde
                                 el punto de vista de los usuarios, por eso completé el desarrollo con un módulo reutilizable para configurar tareas, recoger respuestas y observaciones y registrar el tiempo de ejecución sin interrumpir la navegación.</p>
@@ -408,7 +408,7 @@ require __DIR__ . "/../includes/head.php";
                 </div>
             </section>
             <!-- 07 · CONCLUSIONES -->
-            <section class="proyecto-detalle-text contenedor bg-grey" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+            <section class="proyecto-detalle-text contenedor bg-grey">
                 <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>07 / Conclusiones</h2>
                     <h3>De un listado de contactos a una

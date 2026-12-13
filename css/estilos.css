@@ -981,7 +981,6 @@ footer {
 /* Estilo cabecera para todos los pryectos */
 
 .proyecto-detalle {
-
     h1 {
     width: 100%;
     margin: 0 0 35px;
@@ -1201,23 +1200,31 @@ footer {
             margin: 38px 0;
             > div {
                 position: relative;
-                padding-top: 32px;
+                padding-top: 58px;
                 text-align: center;
                 &::before, &::after {
                     content: "";
                     position: absolute;
                     left: 50%;
-                    background: #F2B768;
+                    background: #BD802C;
                 }
-                &::before {
+                > i {
+                    position: absolute;
                     top: 0;
-                    width: 18px;
-                    height: 18px;
+                    left: 50%;
                     transform: translateX(-50%);
+                    display: grid;
+                    place-items: center;
+                    width: 40px;
+                    height: 40px;
                     border-radius: 50%;
+                    background: #BD802C;
+                    color: #21232A;
+                    font-size: 18px;
+                    z-index: 1;
                 }
                 &:not(:last-child)::after {
-                    top: 8px;
+                    top: 19px;
                     width: calc(100% + 18px);
                     height: 2px;
                     transform-origin: left;
@@ -1236,6 +1243,7 @@ footer {
             }
             h4 {
                 margin: 0 0 8px;
+                color: #BD802C;
             }
             p {
                 font-size: 13px;
@@ -1485,6 +1493,11 @@ footer {
                 letter-spacing: .12em;
                 text-transform: uppercase;
                 line-height: 1.4;
+                i {
+                    display: block;
+                    font-size: 40px;
+                    margin-bottom: 15px;
+                }
             }
 
             h4 {
@@ -1495,11 +1508,11 @@ footer {
                 letter-spacing: -.055em;
             }
         }
-
+        .column1{i{color:#BD802C;} }
         .column2 {
             background: #37677D;
             p, h4{color: #FAFBFB;}
-            h3 { color: #F2B768; }
+            h3 { color: #F2B768;}
         }
     }
     .proyecto-detalle-texto-2columnas > div {margin:20px 0;}
@@ -2330,11 +2343,11 @@ footer {
                 gap: 22px;
                 margin: 30px 0;
                 > div {
-                    padding: 0 0 0 32px;
+                    padding: 0 0 0 56px;
                     text-align: left;
-                    &::before {
-                        top: 2px;
-                        left: 9px;
+                    > i {
+                        top: 0;
+                        left: 20px;
                     }
                     &:not(:last-child)::after {
                         top: 11px;
