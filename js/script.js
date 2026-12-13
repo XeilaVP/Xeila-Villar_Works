@@ -135,6 +135,14 @@ document.addEventListener("click", (e) => {
     // COMPONENTES REUTILIZABLES DE PROYECTOS
     // =========================================
 
+    const movimientoReducido = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function animar(elemento, efectos, duracion, retraso = 0) {
+        if (movimientoReducido.matches || !elemento?.animate) return;
+        return elemento.animate(efectos, {
+            duration: duracion, delay: retraso, easing: "ease-out", fill: "backwards"
+        });
+    }
+
     // Números vinculados a una explicación en cualquier proyecto.
     document.querySelectorAll("[data-puntos-grupo]").forEach(grupo => {
     
@@ -142,6 +150,18 @@ document.addEventListener("click", (e) => {
     
         if (!controles.length) return;
     
+        const puntos = [...grupo.querySelectorAll(".punto-interactivo")];
+        if (puntos.length && "IntersectionObserver" in window) {
+            const observador = new IntersectionObserver(entradas => {
+                if (!entradas.some(entrada => entrada.isIntersecting)) return;
+                puntos.forEach((punto, i) => {
+                    animar(punto, { opacity: [0, 1], scale: [.85, 1] }, 400, i * 100);
+                });
+                observador.disconnect();
+            });
+            observador.observe(puntos[0]);
+        }
+
         function activar(numero) {
             controles.forEach(control => {
             
@@ -153,6 +173,9 @@ document.addEventListener("click", (e) => {
                     control.setAttribute("aria-expanded", String(activo));
                 } else {
                     control.setAttribute("aria-pressed", String(activo));
+                    if (activo) animar(control, {
+                        boxShadow: ["0 0 0 0 rgb(242 183 104 / 80%)", "0 0 0 18px rgb(242 183 104 / 0%)"]
+                    }, 700);
                 }
             });
         }
@@ -177,6 +200,7 @@ document.addEventListener("click", (e) => {
         if (!pista || !textos.length) return;
 
         let pendiente = false;
+        let anterior = null;
 
         function actualizar() {
             pendiente = false;
@@ -187,9 +211,15 @@ document.addEventListener("click", (e) => {
                 Math.round(pista.scrollLeft / pista.clientWidth)
             ));
 
+            if (actual === anterior) return;
             textos.forEach(texto => {
                 texto.hidden = Number(texto.dataset.slideTexto) !== actual;
+                if (!texto.hidden && anterior !== null) animar(texto, { opacity: [0, 1] }, 400);
             });
+            if (anterior !== null) {
+                animar(pista.children[actual].querySelector("img"), { opacity: [.55, 1] }, 400);
+            }
+            anterior = actual;
 
             if (contador) {
                 contador.textContent = `${String(actual + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
@@ -213,10 +243,22 @@ document.addEventListener("click", (e) => {
         const botones = [...galeria.querySelectorAll("[data-imagen]")];
         if (!imagen) return;
 
+        let seleccion = 0;
         botones.forEach(boton => {
-            boton.addEventListener("click", () => {
-                imagen.src = boton.dataset.imagen;
+            boton.addEventListener("click", async () => {
+                const actual = ++seleccion;
+                if (boton.getAttribute("aria-current") === "true") return;
+                const captura = new Image();
+                captura.src = boton.dataset.imagen;
+                try {
+                    await captura.decode();
+                } catch {
+                    return;
+                }
+                if (actual !== seleccion) return;
+                imagen.src = captura.src;
                 imagen.alt = boton.dataset.alt || "Imagen de la galería";
+                animar(imagen, { opacity: [.25, 1], scale: [.98, 1] }, 450);
                 botones.forEach(opcion => {
                     if (opcion === boton) opcion.setAttribute("aria-current", "true");
                     else opcion.removeAttribute("aria-current");
