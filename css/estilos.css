@@ -508,7 +508,7 @@ header {
 /* Categorías debajo del hero */
 .web-categorias, .producto-categorias {
     width: 100%;
-    border-top: 1px solid #D9DDDF;
+    border-top: 1px solid #b3b5b7;
     padding-top: 13px;
     font-size: 12px;
     font-weight: 400;
@@ -576,8 +576,8 @@ header {
 
 /* Información del proyecto */
 .web-proyecto-info, .producto-proyecto-info {
-    border-top: 1px dotted #D9DDDF;
-    border-bottom: 1px dotted #D9DDDF;
+    border-top: 1px dotted #b3b5b7;
+    border-bottom: 1px dotted #b3b5b7;
     padding: 8px 0 10px;
     display: flex;
     flex: 1;
@@ -981,7 +981,7 @@ footer {
 /* Estilo cabecera para todos los pryectos */
 
 .proyecto-detalle {
-    --color-separador: #D9DDDF;
+    --color-separador: #b3b5b7;
 
     h1 {
     width: 100%;
@@ -1286,6 +1286,7 @@ footer {
     /* Variante de sección con fondo oscuro */
     .proyecto-detalle-oscuro {
         --color-separador: #63666D;
+        #encabezado-clickup > h2::before {display: none;}
         background: #21232A;
         color: #FAFBFB;
         padding:100px 0;
