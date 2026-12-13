@@ -123,6 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const movimiento = escritorio ? 500 : tablet ? 240 : 85;
+            const desplazamiento = escritorio ? 120 : tablet ? 64 : 32;
             const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
             const profundidad = .25;
             const contenedores = [];
@@ -133,16 +134,19 @@ document.addEventListener("DOMContentLoaded", () => {
                 seccion.querySelectorAll("article[data-entrada]").forEach((proyecto, i) => {
                     const velocidad = velocidades[i % velocidades.length];
 
+                    // Limita el recorrido exterior para conservar la separación del grid.
+                    const distancia = desplazamiento * velocidad;
+
                     gsap.fromTo(proyecto, {
-                        y: -movimiento * velocidad / 2
+                        y: -distancia / 2
                     }, {
-                        y: movimiento * velocidad / 2,
+                        y: distancia / 2,
                         ease: "none",
                         scrollTrigger: {
                             trigger: seccion,
                             start: "top bottom",
                             end: "bottom top",
-                            scrub: 1.8
+                            scrub: 2.4
                         }
                     });
 
