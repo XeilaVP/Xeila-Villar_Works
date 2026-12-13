@@ -1,4 +1,5 @@
 <?php
+// Prueba de conexión con GitHub desde Codex.
 $esInicio = true;
 $titulo = "Portfolio | Xeila Villar";
 
