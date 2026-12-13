@@ -2480,7 +2480,8 @@ footer {
         .right { padding-bottom: 30%; }
 
         .subfooter-dual {
-            height: 100%;
+            height: 80vh;
+            height: 80svh;
             position: relative;
 
             > .left, > .right {
