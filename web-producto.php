@@ -445,8 +445,19 @@ require __DIR__ . "/includes/head.php";
     </main>
 
     <dialog id="modal-proyecto" class="modal-proyecto" aria-label="Detalle del proyecto">
-        <button class="modal-cerrar" aria-label="Cerrar">×</button>
-        <div class="modal-contenido"></div>
+        <aside class="modal-lateral">
+            <div class="modal-referencia">
+                <h2>Web &amp; UX/UI</h2>
+                <p class="modal-caso"></p>
+                <p class="modal-empresa"></p>
+            </div>
+        </aside>
+        <div class="modal-panel">
+            <div class="modal-superior">
+                <button type="button" class="modal-cerrar" aria-label="Volver a proyectos">Volver</button>
+            </div>
+            <div class="modal-contenido"></div>
+        </div>
     </dialog>
 
 <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@7.0.0/dist/vanilla/simpleParallaxVanilla.umd.js"></script>

@@ -974,26 +974,27 @@ footer {
 ====================================== */
 .modal-proyecto {
     position: fixed;
-    inset: 0 0 0 auto;
+    inset: 0;
     margin: 0;
-    width: 90%;
+    width: 100%;
     max-width: none;
     height: 100dvh;
     max-height: none;
     padding: 0;
     border: 0;
-    background: #FAFBFB;
+    background: transparent;
     color: #21232A;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    scroll-behavior: auto;
+    overflow: hidden;
 
+    &[open] {display: flex;}
     &::backdrop {background: rgb(0 0 0 / 85%);}
 
     @media (prefers-reduced-motion: no-preference) {
-        &[open] {animation: modal-entrar .55s ease both;}
+        &[open] .modal-panel {animation: modal-entrar .55s ease both;}
+        &[open] .modal-lateral,
         &[open]::backdrop {animation: modal-fondo .55s ease both;}
-        &[open].cerrando {animation: modal-salir .4s ease both;}
+        &[open].cerrando .modal-panel {animation: modal-salir .4s ease both;}
+        &[open].cerrando .modal-lateral,
         &[open].cerrando::backdrop {animation: modal-fondo-salir .4s ease both;}
     }
 }
@@ -1018,30 +1019,79 @@ footer {
     to {opacity: 0;}
 }
 
-/* Se conserva el botón de cierre del <dialog> original */
-.modal-cerrar {
-    position: sticky;
-    top: 15px;
-    z-index: 10;
-    display: block;
-    margin: 15px 15px -55px auto;
-    width: 44px;
-    height: 44px;
-    border: 2px solid #BD802C;
-    outline: 3px solid #21232A;
-    outline-offset: -6px;
-    border-radius: 50%;
-    background: #21232A;
+/* Información lateral y regreso a proyectos */
+.modal-lateral {
+    width: 20%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    padding: 22px clamp(14px, 2.2vw, 40px);
     color: #FAFBFB;
-    font-size: 25px;
-    line-height: 1;
+    overflow-y: auto;
+}
+.modal-referencia {
+    margin-top: clamp(45px, 8vh, 100px);
+    overflow-wrap: anywhere;
+
+    h2 {
+        font-size: clamp(16px, 1.65vw, 24px);
+        font-weight: 700;
+        line-height: 1.15;
+        margin-bottom: 20px;
+        color: inherit;
+    }
+
+    p {
+        font-size: 11px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        color: inherit;
+    }
+}
+
+.modal-panel {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    min-width: 0;
+    height: 100%;
+    background: #FAFBFB;
+}
+
+.modal-superior {
+    flex-shrink: 0;
+    padding: 5px 7.5%;
+}
+
+.modal-cerrar {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 36px;
+    padding: 5px 0;
+    border: 0;
+    background: transparent;
+    color: #BD802C;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
     cursor: pointer;
 
-    &:hover,
-    &:focus-visible {
-        background: #BD802C;
-        color: #21232A;
+    &::before {
+        content: "";
+        display: block;
+        width: 25px;
+        height: 15px;
+        background: currentColor;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 24' fill='none' stroke='black' stroke-width='1.7'%3E%3Cpath d='M1 12H34 M24 2L34 12L24 22'/%3E%3C/svg%3E") center / contain no-repeat;
+        transform: rotate(180deg);
+        transition: translate .3s ease;
     }
+
+    &:hover::before {translate: -4px 0;}
+    &:focus-visible {outline: 1px solid currentColor; outline-offset: 4px;}
 }
 
 .imagen-ampliada {
@@ -1081,9 +1131,18 @@ footer {
 }
 
 .modal-contenido {
-    padding: 60px 0 0;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    padding: 12px 0 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scroll-behavior: auto;
+
     .proyecto-detalle {width: 100%;}
     .proyecto-detalle-info > hr {transform: none;}
+    .proyecto-detalle-cabecera > div:first-child > span {display: none;}
 }
 
 /* Estilo cabecera para todos los pryectos */
@@ -2756,14 +2815,12 @@ footer {
     }
     .cursor-background { display: none; }
     /* MODAL · MÓVIL */
-    .modal-proyecto {width: 100%;}
-    .modal-contenido {padding: 48px 0 0;}
-
-    .modal-cerrar {
-        top: 12px;
-        margin: 12px 12px -56px auto;
-        width: 40px;
-        height: 40px;
+    .modal-lateral {display: none;}
+    .modal-panel {width: 100%;}
+    .modal-superior {padding: 5px 5%;}
+    .modal-contenido {
+        padding: 0;
+        .proyecto-detalle-cabecera > div:first-child > span {display: inline;}
     }
     /* ---------- DETALLE DE PROYECTOS ---------- */
 

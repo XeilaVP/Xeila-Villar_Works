@@ -6,6 +6,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const contenido = modal.querySelector(".modal-contenido");
     const cerrar = modal.querySelector(".modal-cerrar");
+    const panel = modal.querySelector(".modal-panel");
+    const lateral = modal.querySelector(".modal-lateral");
+    const caso = modal.querySelector(".modal-caso");
+    const empresa = modal.querySelector(".modal-empresa");
 
     let tooltips = [];
     let limpiarComponentes = null;
@@ -34,13 +38,16 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (controlador.signal.aborted) return;
 
                 contenido.innerHTML = html;
+                const referencia = contenido.querySelectorAll(".proyecto-detalle-cabecera > div:first-child > span");
+                caso.textContent = referencia[0]?.textContent.trim() || "";
+                empresa.textContent = referencia[1]?.textContent.trim() || "";
                 enlaceActivo = enlace;
                 overflowBody = document.body.style.overflow;
                 overflowHtml = document.documentElement.style.overflow;
                 modal.showModal();
                 document.body.style.overflow = "hidden";
                 document.documentElement.style.overflow = "hidden";
-                modal.scrollTop = 0;
+                contenido.scrollTop = 0;
                 limpiarComponentes = window.inicializarComponentesProyecto?.(contenido);
                 contenido.querySelectorAll("a, button").forEach(elemento => elemento.classList.add("cursor-pointer"));
 
@@ -71,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
     async function cerrarModal() {
         if (!modal.open || modal.classList.contains("cerrando")) return;
         modal.classList.add("cerrando");
-        const animaciones = modal.getAnimations();
+        const animaciones = panel.getAnimations();
         await Promise.allSettled(animaciones.map(animacion => animacion.finished));
         modal.close();
     }
@@ -84,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     modal.addEventListener("click", e => {
-        if (e.target === modal && e.clientX < modal.getBoundingClientRect().left) cerrarModal();
+        if (e.target === modal || e.target === lateral) cerrarModal();
     });
 
     // LIMPIAR AL CERRAR
