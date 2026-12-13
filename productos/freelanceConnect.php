@@ -29,27 +29,27 @@ require __DIR__ . "/../includes/head.php";
                 </p>
                 <div class="proyecto-detalle-texto">
                     <h2 data-aos="fade-right" data-aos-duration="1400">De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
-                    <p data-aos="fade-up" data-aos-duration="1400">Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
+                    <p data-aos="zoom-in" data-aos-duration="1400">Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
                         de profesionales externos, conservando el conocimiento compartido entre los equipos.</p>
                 </div>
             </header>
 
             <!-- INFORMACIÓN DEL PROYECTO -->
             <div class="proyecto-detalle-info m-90">
-                <div data-aos="fade-up" data-aos-duration="1400">
+                <div data-aos="zoom-in" data-aos-duration="1400">
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
                     <p>Diseño UX/UI y desarrollo de producto digital.</p>
                 </div>
-                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="200">
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="200">
                     <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
                     <p>Análisis de necesidades, prototipado, implementación,
                         integraciones y testing.</p>
                 </div>
-                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="400">
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="400">
                     <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
                     <p>React · TypeScript · PostgreSQL</p>
                 </div>
-                <div data-aos="fade-up" data-aos-duration="1400" data-aos-delay="600">
+                <div data-aos="zoom-in" data-aos-duration="1400" data-aos-delay="600">
                     <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
                     <p>Lovable · Supabase · pgAdmin<br>
                         ClickUp · Gmail · Google Drive</p>
@@ -66,8 +66,8 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / Brief · Elpunto de partida</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-brief" data-aos-offset="120" data-aos-duration="1400">El problema no era solo <em>encontrar un contacto.</em></h3>
-                    <p>La información existía, pero no estaba conectada: cada departamento conservaba parte del conocimiento sobre las personas con las que había trabajado. </p>
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-brief" data-aos-offset="120" data-aos-duration="1400">El problema no era solo <em>encontrar un contacto.</em></h3>
+                    <p data-aos="zoom-in" data-aos-duration="1400">La información existía, pero no estaba conectada: cada departamento conservaba parte del conocimiento sobre las personas con las que había trabajado. </p>
                 </div>
                 <div class="flex m-jcsa t-fila m-columna">
                     <div class="column1">
@@ -97,8 +97,8 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto>
                 <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / La solución</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-solucion" data-aos-offset="120" data-aos-duration="1400">Encontrar, filtrar y <em>decidir mejor.</em></h3>
-                    <p>Un directorio único como puerta de entrada, 
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-solucion" data-aos-offset="120" data-aos-duration="1400">Encontrar, filtrar y <em>decidir mejor.</em></h3>
+                    <p data-aos="zoom-in" data-aos-duration="1400">Un directorio único como puerta de entrada, 
                         pensado para reconocer perfiles relevantes 
                         antes de abrir la información completa.</p>
                 </div>
@@ -194,8 +194,8 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo>
                 <div class="text proyecto-detalle-encabezado" id="encabezado-producto" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / El producto</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-producto" data-aos-offset="120" data-aos-duration="1400">Toda la colaboración <em>en unsa sola ficha.</em></h3>
-                    <p>El directorio permite explorar. La ficha permite actuar: consultar condiciones, 
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-producto" data-aos-offset="120" data-aos-duration="1400">Toda la colaboración <em>en unsa sola ficha.</em></h3>
+                    <p data-aos="zoom-in" data-aos-duration="1400">El directorio permite explorar. La ficha permite actuar: consultar condiciones, 
                         preparar presupuestos, recuperar documentos y conservar el historial compartido.</p>
                 </div>
                 <div class="proyecto-detalle-visual" data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
@@ -304,8 +304,8 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-mapa">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>03 / Arquitectura funcional</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-mapa" data-aos-offset="120" data-aos-duration="1400">Mucho más que <em>un directorio.</em></h3>
-                    <p>La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-mapa" data-aos-offset="120" data-aos-duration="1400">Mucho más que <em>un directorio.</em></h3>
+                    <p data-aos="zoom-in" data-aos-duration="1400">La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
                         colaboraciones, comunicación, documentación y conocimiento compartido.</p>
                 </div>
                 <figure data-aos="revelar-imagen" data-aos-offset="100" data-aos-duration="2200" data-aos-easing="ease-in-out-sine">
@@ -318,8 +318,8 @@ require __DIR__ . "/../includes/head.php";
                 <div class="proyecto-detalle-flujo contenido">
                     <div class="text proyecto-detalle-encabezado" id="encabezado-clickup" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                         <h2>05 / Un caso de uso real</h2>
-                        <h3 data-aos="fade-up" data-aos-anchor="#encabezado-clickup" data-aos-offset="120" data-aos-duration="1400">De una tarea en ClickUp <em>a una colaboración.</em></h3>
-                        <p>Adaptar a todo un equipo a usar una herramienta nueva lleva tiempo. Por eso decidí
+                        <h3 data-aos="fade-right" data-aos-anchor="#encabezado-clickup" data-aos-offset="120" data-aos-duration="1400">De una tarea en ClickUp <em>a una colaboración.</em></h3>
+                        <p data-aos="zoom-in" data-aos-duration="1400">Adaptar a todo un equipo a usar una herramienta nueva lleva tiempo. Por eso decidí
                             crear un flujo que permitiese a los empleados, que utilizan Clickup como herramienta de gestión
                             de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
                     </div>
@@ -352,8 +352,8 @@ require __DIR__ . "/../includes/head.php";
                 <!-- Encabezado editorial común -->
                 <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>06 / Testing y evolución</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-testing" data-aos-offset="120" data-aos-duration="1400">No solo construir. <em>Probar y mejorar.</em></h3>
-                    <p>Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-testing" data-aos-offset="120" data-aos-duration="1400">No solo construir. <em>Probar y mejorar.</em></h3>
+                    <p data-aos="zoom-in" data-aos-duration="1400">Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
                 </div>
 
                 <!-- BLOQUE 1: TEST DE USABILIDAD -->
@@ -397,10 +397,10 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-text contenedor bg-grey">
                 <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>07 / Conclusiones</h2>
-                    <h3 data-aos="fade-up" data-aos-anchor="#encabezado-conclusiones" data-aos-offset="120" data-aos-duration="1400">De un listado de contactos a una
+                    <h3 data-aos="fade-right" data-aos-anchor="#encabezado-conclusiones" data-aos-offset="120" data-aos-duration="1400">De un listado de contactos a una
                         <em>memoria operativa.</em>
                     </h3>
-                    <p>Este proyecto me permitió trabajar desde el análisis
+                    <p data-aos="zoom-in" data-aos-duration="1400">Este proyecto me permitió trabajar desde el análisis
                         de necesidades y el diseño UX/UI hasta el desarrollo,
                         la estructura de datos y la mejora continua de una
                         aplicación real. La herramienta está actualmente
