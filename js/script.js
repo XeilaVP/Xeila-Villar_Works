@@ -129,8 +129,60 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
 
-        if (document.readyState !== "complete") {
-            window.addEventListener("load", () => ScrollTrigger.refresh(), { once: true });
+        // Parallax interior: recorta la imagen sin ampliarla y recorre su altura sobrante.
+        function inicializarParallaxImagenes() {
+            galeriaMedia.add({
+                desktop: "(min-width: 1001px)",
+                tablet: "(min-width: 701px) and (max-width: 1000px)",
+                movil: "(max-width: 700px)",
+                reducido: "(prefers-reduced-motion: reduce)"
+            }, contexto => {
+                const { desktop, tablet, reducido } = contexto.conditions;
+                if (reducido) return;
+
+                const recorte = desktop ? .26 : tablet ? .20 : .15;
+                const contenedores = [];
+
+                proyectos.forEach(proyecto => {
+                    const contenedor = proyecto.querySelector(".web-proyecto-imagen, .producto-proyecto-imagen");
+                    const imagen = contenedor?.querySelector("img");
+                    if (!imagen?.naturalWidth || !imagen.naturalHeight) return;
+
+                    const proporcion = imagen.naturalWidth / (imagen.naturalHeight * (1 - recorte));
+                    gsap.set(contenedor, { "--proporcion-parallax": proporcion });
+                    contenedor.classList.add("parallax-imagen");
+                    contenedores.push(contenedor);
+
+                    const posicionNatural = () => contenedor.getBoundingClientRect().top
+                        + window.scrollY - (parseFloat(gsap.getProperty(proyecto, "y")) || 0);
+
+                    gsap.fromTo(imagen, {
+                        y: 0
+                    }, {
+                        y: () => -Math.max(0, imagen.offsetHeight - contenedor.clientHeight),
+                        ease: "none",
+                        scrollTrigger: {
+                            trigger: contenedor,
+                            start: () => posicionNatural() - window.innerHeight,
+                            end: () => posicionNatural() + contenedor.clientHeight,
+                            scrub: 1.2,
+                            invalidateOnRefresh: true
+                        }
+                    });
+                });
+
+                return () => contenedores.forEach(contenedor => {
+                    contenedor.classList.remove("parallax-imagen");
+                });
+            });
+
+            ScrollTrigger.refresh();
+        }
+
+        if (document.readyState === "complete") {
+            inicializarParallaxImagenes();
+        } else {
+            window.addEventListener("load", inicializarParallaxImagenes, { once: true });
         }
     }
 

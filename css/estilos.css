@@ -641,6 +641,16 @@ header {
         width: 100%;
         height: auto;
     }
+    &.parallax-imagen {
+        position: relative;
+        aspect-ratio: var(--proporcion-parallax);
+        flex-shrink: 0;
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+    }
 }
 
 /* Información del proyecto */
