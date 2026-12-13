@@ -8,58 +8,49 @@ require __DIR__ . "/includes/head.php";
 <!--texto intro-->
 <section id="intro" class="color-bgDark contenedor m-aic m-jcc m-100">
     <div class="contenido m-columna m-jcc m-aic m-100">
-        <div class="producto hover-imagen">
+        <div class="producto">
             <p class="color-light">
                 PRODUCTO
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
 
-        <div class="desarrollo hover-imagen">
+        <div class="desarrollo">
             <p class="color-light">
                 DESARROLLO <b class="accent-blue">WEB</b>
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
-        <div class="marketing hover-imagen">
+        <div class="marketing">
             <p class="color-light">
                <b class="accent-orange">DISEÑO </b> WEB · <span class="noto-font" style="font-weight:400; font-style:italic;">UX / UI</span>
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
-        <div class="direccion-arte hover-imagen">
+        <div class="direccion-arte">
             <p class="color-light">
                 <b class="accent-blue">MARKETING DIGITAL</b>
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
-        <div class="direccion-arte hover-imagen">
+        <div class="direccion-arte">
             <p class="color-light">
                 CRM & E-COMMERCE
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
-        <div class="direccion-arte hover-imagen">
+        <div class="direccion-arte">
             <p class="color-light">
                 DIRECCIÓN DE <b class="accent-orange">ARTE</b>
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
 
-        <div class="diseno-grafico hover-imagen">
+        <div class="diseno-grafico">
             <p class="color-light">
                 <b class="accent-blue">DISEÑO</b> GRÁFICO
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
 
-        <div class="ia-generativa hover-imagen">
+        <div class="ia-generativa">
             <p class="color-light">
                 <span class="noto-font" style="font-weight:400; font-style:italic;"><b class="accent-orange">IA GENERATIVA</b></span>
             </p>
-            <img src="imagenes/branding/BOLSA.jpg" alt="">
         </div>
-
     </div>
 </section>
     
