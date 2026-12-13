@@ -1249,6 +1249,8 @@ footer {
             figure {
                 margin: 0;
                 width: auto;
+                background: rgb(55 103 125 / 30%);
+                border: 0;
             }
             img {
                 width: 100%;
@@ -1259,12 +1261,12 @@ footer {
             }
             figcaption {
                 padding: 5px;
-                color: #21232A;
+                color: #FAFBFB;
                 font-size: 13px;
                 line-height: 1.4;
                 b {
                     margin-right: 8px;
-                    color: #BD802C;
+                    color: #F2B768;
                     font-weight: 800;
                 }
             }
