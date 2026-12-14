@@ -154,6 +154,22 @@ document.addEventListener("DOMContentLoaded", () => {
                     const imagen = contenedor?.querySelector("img");
                     if (!imagen) return;
 
+                    // Entrada de la imagen independiente del parallax de la ficha y su contenido.
+                    gsap.fromTo(contenedor, {
+                        y: 20,
+                        opacity: 0
+                    }, {
+                        y: 0,
+                        opacity: 1,
+                        duration: 1.4,
+                        ease: "power2.out",
+                        scrollTrigger: {
+                            trigger: proyecto,
+                            start: "top 95%",
+                            once: true
+                        }
+                    });
+
                     function prepararImagen() {
                         if (!imagen.naturalWidth || !imagen.naturalHeight) return;
                         const altura = contenedor.clientWidth * imagen.naturalHeight / imagen.naturalWidth;
