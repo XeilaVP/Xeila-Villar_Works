@@ -127,7 +127,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
             const profundidad = .25;
             const contenedores = [];
-            const imagenes = [];
 
             // Las fichas comparten el recorrido de su sección, como en la referencia.
             galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
@@ -170,24 +169,10 @@ document.addEventListener("DOMContentLoaded", () => {
                         }
                     });
 
-                    function prepararImagen() {
-                        if (!imagen.naturalWidth || !imagen.naturalHeight) return;
-                        const altura = contenedor.clientWidth * imagen.naturalHeight / imagen.naturalWidth;
-                        const recorrido = Math.min(altura * .30, Math.abs(movimiento * velocidad * profundidad));
-                        if (!altura || !recorrido) return;
-                        contenedor.style.setProperty("--proporcion-parallax", imagen.naturalWidth / (imagen.naturalHeight * (1 - recorrido / altura)));
-                        contenedor.classList.add("parallax-imagen");
-                    }
-
-                    prepararImagen();
+                    // El marco mantiene su proporción 5:4; la altura extra permite el parallax.
+                    contenedor.style.setProperty("--recorrido-parallax", `min(20%, ${Math.abs(movimiento * velocidad * profundidad)}px)`);
+                    contenedor.classList.add("parallax-imagen");
                     contenedores.push(contenedor);
-                    const observador = new ResizeObserver(prepararImagen);
-                    observador.observe(contenedor);
-                    imagen.addEventListener("load", prepararImagen);
-                    imagenes.push(() => {
-                        observador.disconnect();
-                        imagen.removeEventListener("load", prepararImagen);
-                    });
 
                     const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
                     gsap.fromTo(imagen, {
@@ -207,10 +192,9 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
             return () => {
-                imagenes.forEach(limpiar => limpiar());
                 contenedores.forEach(contenedor => {
                     contenedor.classList.remove("parallax-imagen");
-                    contenedor.style.removeProperty("--proporcion-parallax");
+                    contenedor.style.removeProperty("--recorrido-parallax");
                 });
                 if (lenis) {
                     gsap.ticker.remove(actualizarLenis);
