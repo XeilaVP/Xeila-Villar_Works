@@ -122,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 gsap.ticker.add(actualizarLenis);
             }
 
-            const movimiento = escritorio ? 500 : tablet ? 240 : 85;
+            const movimiento = escritorio ? 500 : tablet ? 240 : 180;
             const desplazamiento = escritorio ? 120 : tablet ? 64 : 32;
             const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
             const profundidad = .25;
@@ -160,10 +160,10 @@ document.addEventListener("DOMContentLoaded", () => {
                         const recorrido = Math.min(altura * .30, Math.abs(movimiento * velocidad * profundidad));
                         if (!altura || !recorrido) return;
                         contenedor.style.setProperty("--proporcion-parallax", imagen.naturalWidth / (imagen.naturalHeight * (1 - recorrido / altura)));
+                        contenedor.classList.add("parallax-imagen");
                     }
 
                     prepararImagen();
-                    contenedor.classList.add("parallax-imagen");
                     contenedores.push(contenedor);
                     const observador = new ResizeObserver(prepararImagen);
                     observador.observe(contenedor);
@@ -175,9 +175,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
                     const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
                     gsap.fromTo(imagen, {
-                        y: () => velocidad > 0 ? -recorrido() : 0
+                        y: 0
                     }, {
-                        y: () => velocidad > 0 ? 0 : -recorrido(),
+                        y: () => -recorrido(),
                         ease: "none",
                         scrollTrigger: {
                             trigger: proyecto,
