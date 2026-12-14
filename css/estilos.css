@@ -11,6 +11,13 @@ html {
     scroll-behavior: smooth;
     cursor: default;
 }
+/* Lenis controla el scroll de la galería; sin transiciones de geometría en la raíz. */
+html:has(body#web-producto), body#web-producto {
+    scroll-behavior: auto;
+    transition: color .4s ease, background-color .4s ease;
+}
+html:has(body#web-producto) {scrollbar-gutter: stable;}
+
 p {
     font-weight: lighter;
     font-size: 16px;

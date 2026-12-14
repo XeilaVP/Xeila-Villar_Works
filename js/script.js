@@ -105,11 +105,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const puntero = window.matchMedia("(pointer: fine)").matches;
             const lenis = window.Lenis ? new Lenis({
-                lerp: puntero ? .057 : .075,
+                lerp: puntero ? .10 : .12,
                 smoothWheel: true,
-                syncTouch: true,
-                wheelMultiplier: puntero ? .9 : .7,
-                touchMultiplier: puntero ? 1.1 : .65,
+                syncTouch: false,
+                wheelMultiplier: 1,
                 infinite: false,
                 autoResize: true,
                 overscroll: false,
@@ -144,7 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             trigger: seccion,
                             start: "top bottom",
                             end: "bottom top",
-                            scrub: 2.4
+                            scrub: lenis ? true : .7
                         }
                     });
 
@@ -182,7 +181,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             trigger: proyecto,
                             start: "top bottom",
                             end: "bottom top",
-                            scrub: 1.8,
+                            scrub: lenis ? true : .7,
                             invalidateOnRefresh: true
                         }
                     });
