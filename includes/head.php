@@ -21,6 +21,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
     <link rel="stylesheet" href="/css/estructura.css">
     <link rel="stylesheet" href="/css/all.min.css">
     <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css">
     <link rel="stylesheet" href="/css/lightbox.css">
     <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/dist/tippy.css">
 

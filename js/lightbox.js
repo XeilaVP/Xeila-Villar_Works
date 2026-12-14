@@ -4,137 +4,110 @@
         const visor = document.createElement('dialog');
         visor.className = 'lightbox';
         visor.setAttribute('aria-label', 'Visor de imágenes del proyecto');
-        visor.innerHTML = `
-            <div class="lightbox-barra">
-                <span class="lightbox-contador" aria-live="polite"></span>
-                <div class="lightbox-herramientas">
-                    <button type="button" data-lightbox="menos" aria-label="Reducir zoom">−</button>
-                    <button type="button" data-lightbox="mas" aria-label="Ampliar zoom">+</button>
-                    <button type="button" data-lightbox="restablecer" aria-label="Restablecer zoom">100%</button>
-                    <button type="button" data-lightbox="cerrar" aria-label="Cerrar visor">×</button>
-                </div>
-            </div>
-            <div class="lightbox-vista">
-                <img alt="" draggable="false">
-            </div>
-            <div class="lightbox-navegacion">
-                <button type="button" data-lightbox="anterior" aria-label="Imagen anterior">←</button>
-                <button type="button" data-lightbox="siguiente" aria-label="Imagen siguiente">→</button>
-            </div>`;
+        visor.setAttribute('data-lenis-prevent', '');
         document.body.appendChild(visor);
 
-        const vista = visor.querySelector('.lightbox-vista');
-        const imagen = vista.querySelector('img');
-        const contador = visor.querySelector('.lightbox-contador');
-        const navegacion = visor.querySelector('.lightbox-navegacion');
+        let instancia = null;
+        let cargando = false;
 
-        let imagenes = [];
-        let indice = 0;
-        let escala = 1;
-        let desplazamientoX = 0;
-        let desplazamientoY = 0;
-        let gesto = null;
+        // Las dimensiones reales permiten a PhotoSwipe calcular el zoom y el arrastre.
+        async function obtenerImagen(original) {
+            const src = original.currentSrc || original.src;
+            if (!src) return null;
 
-        function transformar() {
-            imagen.style.transform = `translate(${desplazamientoX}px, ${desplazamientoY}px) scale(${escala})`;
-            vista.classList.toggle('ampliada', escala > 1);
-        }
-
-        function zoom(valor) {
-            escala = Math.min(4, Math.max(1, valor));
-            if (escala === 1) {
-                desplazamientoX = 0;
-                desplazamientoY = 0;
+            let imagen = original;
+            if (!imagen.naturalWidth || !imagen.naturalHeight) {
+                imagen = new Image();
+                imagen.src = src;
+                try {
+                    await imagen.decode();
+                } catch {
+                    return null;
+                }
             }
-            transformar();
-        }
 
-        function mostrar(posicion) {
-            indice = (posicion + imagenes.length) % imagenes.length;
-            const original = imagenes[indice];
-            imagen.src = original.currentSrc || original.src;
-            imagen.alt = original.alt || 'Captura del proyecto';
-            contador.textContent = `${indice + 1} / ${imagenes.length}`;
-            navegacion.hidden = imagenes.length < 2;
-            zoom(1);
+            return {
+                src,
+                width: imagen.naturalWidth,
+                height: imagen.naturalHeight,
+                alt: original.alt || 'Captura del proyecto'
+            };
         }
 
         // La delegación detecta también las capturas insertadas mediante fetch().
-        document.addEventListener('click', (evento) => {
+        document.addEventListener('click', async evento => {
             const original = evento.target.closest('img');
             if (!original || !original.closest('.proyecto-detalle') || original.closest('a, button')) return;
+            if (cargando || instancia) return;
 
+            cargando = true;
+            const focoAnterior = document.activeElement;
             const pista = original.closest('.carrusel-pista');
-            imagenes = pista ? [...pista.querySelectorAll('img')] : [original];
-            if (!imagenes.length) return;
+            const imagenes = pista ? [...pista.querySelectorAll('img')] : [original];
 
-            mostrar(imagenes.indexOf(original));
-            visor.showModal();
-        });
+            let overflowBody;
+            let overflowHtml;
 
-        visor.addEventListener('click', (evento) => {
-            const boton = evento.target.closest('button[data-lightbox]');
-            if (!boton) return;
-            const accion = boton.dataset.lightbox;
-            if (accion === 'cerrar') visor.close();
-            if (accion === 'anterior') mostrar(indice - 1);
-            if (accion === 'siguiente') mostrar(indice + 1);
-            if (accion === 'mas') zoom(escala + 0.5);
-            if (accion === 'menos') zoom(escala - 0.5);
-            if (accion === 'restablecer') zoom(1);
-        });
-
-        visor.addEventListener('keydown', (evento) => {
-            if (evento.key === 'ArrowLeft' && imagenes.length > 1) {
-                evento.preventDefault();
-                mostrar(indice - 1);
-            } else if (evento.key === 'ArrowRight' && imagenes.length > 1) {
-                evento.preventDefault();
-                mostrar(indice + 1);
+            function cerrarVisor() {
+                if (visor.open) visor.close();
+                if (overflowBody !== undefined) document.body.style.overflow = overflowBody;
+                if (overflowHtml !== undefined) document.documentElement.style.overflow = overflowHtml;
+                instancia = null;
+                focoAnterior?.focus({ preventScroll: true });
             }
-            // Escape cierra el <dialog> de forma nativa.
+
+            try {
+                const [{ default: PhotoSwipe }, datos] = await Promise.all([
+                    import('https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.esm.js'),
+                    Promise.all(imagenes.map(obtenerImagen))
+                ]);
+
+                const seleccionada = datos[imagenes.indexOf(original)];
+                const galeria = datos.filter(Boolean);
+                if (!original.isConnected || !seleccionada || !galeria.length) return;
+
+                const movil = window.matchMedia('(max-width: 700px), (pointer: coarse)').matches;
+
+                overflowBody = document.body.style.overflow;
+                overflowHtml = document.documentElement.style.overflow;
+                document.body.style.overflow = 'hidden';
+                document.documentElement.style.overflow = 'hidden';
+
+                // Un segundo diálogo nativo queda por encima del modal de proyectos.
+                visor.showModal();
+
+                instancia = new PhotoSwipe({
+                    dataSource: galeria,
+                    index: galeria.indexOf(seleccionada),
+                    appendToEl: visor,
+                    bgOpacity: 1,
+                    showHideAnimationType: 'fade',
+                    zoom: !movil,
+                    wheelToZoom: !movil,
+                    maxZoomLevel: zoom => Math.max(1, zoom.fit * 4),
+                    escKey: false,
+                    returnFocus: false,
+                    closeTitle: 'Cerrar visor',
+                    zoomTitle: 'Ampliar imagen',
+                    arrowPrevTitle: 'Imagen anterior',
+                    arrowNextTitle: 'Imagen siguiente',
+                    errorMsg: 'No se ha podido cargar la imagen'
+                });
+
+                instancia.on('destroy', cerrarVisor);
+                instancia.init();
+            } catch (error) {
+                console.error('No se ha podido abrir PhotoSwipe:', error);
+                instancia?.destroy();
+                cerrarVisor();
+            } finally {
+                cargando = false;
+            }
         });
 
-        vista.addEventListener('dblclick', () => zoom(escala > 1 ? 1 : 2));
-        vista.addEventListener('wheel', (evento) => {
+        visor.addEventListener('cancel', evento => {
             evento.preventDefault();
-            zoom(escala + (evento.deltaY < 0 ? 0.25 : -0.25));
-        }, { passive: false });
-
-        vista.addEventListener('pointerdown', (evento) => {
-            if (evento.pointerType === 'mouse' && evento.button !== 0) return;
-            gesto = {
-                id: evento.pointerId,
-                x: evento.clientX,
-                y: evento.clientY,
-                originalX: desplazamientoX,
-                originalY: desplazamientoY
-            };
-            vista.setPointerCapture(evento.pointerId);
-        });
-
-        vista.addEventListener('pointermove', (evento) => {
-            if (!gesto || gesto.id !== evento.pointerId || escala === 1) return;
-            desplazamientoX = gesto.originalX + evento.clientX - gesto.x;
-            desplazamientoY = gesto.originalY + evento.clientY - gesto.y;
-            transformar();
-        });
-
-        vista.addEventListener('pointerup', (evento) => {
-            if (!gesto || gesto.id !== evento.pointerId) return;
-            const deltaX = evento.clientX - gesto.x;
-            const deltaY = evento.clientY - gesto.y;
-            if (escala === 1 && imagenes.length > 1 && Math.abs(deltaX) > 55 && Math.abs(deltaX) > Math.abs(deltaY)) {
-                mostrar(indice + (deltaX < 0 ? 1 : -1));
-            }
-            gesto = null;
-        });
-        vista.addEventListener('pointercancel', () => { gesto = null; });
-
-        visor.addEventListener('close', () => {
-            imagenes = [];
-            imagen.removeAttribute('src');
-            gesto = null;
+            instancia?.close();
         });
     }
 
