@@ -2762,10 +2762,17 @@ footer {
     .web-bajar, .producto-bajar { font-size: 10px; }
     /* ---------- PROYECTOS ---------- */
     #web-producto-portfolio {
-        > .contenido {background-image: none;}
+        > .contenido {
+            background-image:
+                linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+                linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+                linear-gradient(var(--linea-editorial), var(--linea-editorial)),
+                linear-gradient(var(--linea-editorial), var(--linea-editorial));
+            background-position: 12.5% 0, 37.5% 0, 62.5% 0, 87.5% 0;
+        }
 
         .producto-proyectos {
-            width: 100%;
+            width: 70%;
             padding-top: 35px;
             margin-bottom: 95px;
             scroll-margin-top: 100px;
@@ -2782,7 +2789,21 @@ footer {
             > article:nth-of-type(n) {
                 grid-column: auto;
                 margin-top: 0;
+                width: 65%;
+                justify-self: start;
             }
+            > article:nth-of-type(7n+1) {width: 60%; justify-self: end;}
+            > article:nth-of-type(7n+2) {width: 70%; justify-self: start;}
+            > article:nth-of-type(7n+3) {width: 65%; justify-self: center;}
+            > article:nth-of-type(7n+4) {width: 70%; justify-self: end;}
+            > article:nth-of-type(7n+5) {width: 60%; justify-self: start;}
+            > article:nth-of-type(7n+6) {width: 70%; justify-self: center;}
+            > article:nth-of-type(7n+7) {width: 65%; justify-self: end;}
+        }
+        .web-proyecto-cabecera, .producto-proyecto-cabecera {
+            flex-wrap: wrap;
+            gap: 5px 10px;
+            > span {white-space: normal;}
         }
     }
     .web-proyecto-cabecera, .producto-proyecto-cabecera {
