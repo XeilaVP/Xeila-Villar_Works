@@ -82,10 +82,23 @@ document.addEventListener("DOMContentLoaded", () => {
                 enlaceActivo = enlace;
                 overflowBody = document.body.style.overflow;
                 overflowHtml = document.documentElement.style.overflow;
-                modal.showModal();
+                document.dispatchEvent(new Event("proyecto:abrir"));
                 document.body.style.overflow = "hidden";
                 document.documentElement.style.overflow = "hidden";
+                try {
+                    modal.showModal();
+                } catch (error) {
+                    document.body.style.overflow = overflowBody;
+                    document.documentElement.style.overflow = overflowHtml;
+                    document.dispatchEvent(new Event("proyecto:cerrar"));
+                    throw error;
+                }
                 contenido.scrollTop = 0;
+                cerrar.focus({ preventScroll: true });
+
+                // Las animaciones del caso comienzan cuando el panel ha llegado a su posición.
+                await Promise.allSettled(panel.getAnimations().map(animacion => animacion.finished));
+                if (!modal.open || modal.classList.contains("cerrando") || enlaceActivo !== enlace) return;
                 iniciarAnimaciones();
                 limpiarComponentes = window.inicializarComponentesProyecto?.(contenido);
                 contenido.querySelectorAll("a, button").forEach(elemento => elemento.classList.add("cursor-pointer"));
@@ -100,8 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         interactive: false
                     });
                 }
-                cerrar.focus({ preventScroll: true });
-
+ 
             } catch (error) {
                 if (error.name !== "AbortError") {
                     console.error(error);
@@ -144,6 +156,7 @@ document.addEventListener("DOMContentLoaded", () => {
         modal.classList.remove("cerrando");
         document.body.style.overflow = overflowBody;
         document.documentElement.style.overflow = overflowHtml;
+        document.dispatchEvent(new Event("proyecto:cerrar"));
         contenido.innerHTML = "";
         enlaceActivo?.focus({ preventScroll: true });
         enlaceActivo = null;

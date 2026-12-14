@@ -989,13 +989,13 @@ footer {
     border: 0;
     background: transparent;
     color: #21232A;
-    overflow: hidden;
+    overflow: clip;
 
     &[open] {display: flex;}
     &::backdrop {background: rgb(0 0 0 / 85%);}
 
     @media (prefers-reduced-motion: no-preference) {
-        &[open] .modal-panel {animation: modal-entrar .55s ease both;}
+        &[open] .modal-panel {animation: modal-entrar .55s cubic-bezier(.22, .61, .36, 1) both;}
         &[open] .modal-lateral,
         &[open]::backdrop {animation: modal-fondo .55s ease both;}
         &[open].cerrando .modal-panel {animation: modal-salir .4s ease both;}
@@ -1144,6 +1144,7 @@ footer {
     overflow-x: hidden;
     overscroll-behavior: contain;
     scroll-behavior: auto;
+    scrollbar-gutter: stable;
 
     .proyecto-detalle {width: 100%;}
     @media (prefers-reduced-motion: reduce) {

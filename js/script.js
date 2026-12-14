@@ -116,9 +116,18 @@ document.addEventListener("DOMContentLoaded", () => {
             }) : null;
 
             const actualizarLenis = tiempo => lenis.raf(tiempo * 1000);
+            const detenerLenis = () => lenis?.stop();
+            const reanudarLenis = () => {
+                if (!lenis) return;
+                lenis.resize();
+                lenis.start();
+            };
             if (lenis) {
                 lenis.on("scroll", ScrollTrigger.update);
                 gsap.ticker.add(actualizarLenis);
+                document.addEventListener("proyecto:abrir", detenerLenis);
+                document.addEventListener("proyecto:cerrar", reanudarLenis);
+                if (document.querySelector("#modal-proyecto[open]")) detenerLenis();
             }
 
             const movimiento = escritorio ? 500 : tablet ? 240 : 180;
@@ -191,6 +200,8 @@ document.addEventListener("DOMContentLoaded", () => {
             return () => {
                 if (lenis) {
                     gsap.ticker.remove(actualizarLenis);
+                    document.removeEventListener("proyecto:abrir", detenerLenis);
+                    document.removeEventListener("proyecto:cerrar", reanudarLenis);
                     lenis.destroy();
                 }
             };

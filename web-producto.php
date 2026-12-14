@@ -281,7 +281,7 @@ require __DIR__ . "/includes/head.php";
         </aside>
         <div class="modal-panel">
             <div class="modal-superior">
-                <button type="button" class="modal-cerrar" aria-label="Volver a proyectos">Volver</button>
+                <button type="button" class="modal-cerrar" aria-label="Volver a proyectos" autofocus>Volver</button>
             </div>
             <div class="modal-contenido"></div>
         </div>
