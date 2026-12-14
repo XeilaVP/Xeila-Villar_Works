@@ -126,8 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const desplazamiento = escritorio ? 120 : tablet ? 64 : 32;
             const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
             const profundidad = .25;
-            const contenedores = [];
-
+ 
             // Las fichas comparten el recorrido de su sección, como en la referencia.
             galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
                 seccion.querySelectorAll("article[data-entrada]").forEach((proyecto, i) => {
@@ -169,16 +168,15 @@ document.addEventListener("DOMContentLoaded", () => {
                         }
                     });
 
-                    // El marco mantiene su proporción 5:4; la altura extra permite el parallax.
-                    contenedor.style.setProperty("--recorrido-parallax", `min(20%, ${Math.abs(movimiento * velocidad * profundidad)}px)`);
-                    contenedor.classList.add("parallax-imagen");
-                    contenedores.push(contenedor);
-
-                    const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
+                    // Recorre únicamente la altura real que sobresale del marco.
+                    const recorrido = () => Math.min(
+                        Math.max(0, imagen.offsetHeight - contenedor.clientHeight),
+                        Math.abs(movimiento * velocidad * profundidad)
+                    );
                     gsap.fromTo(imagen, {
-                        y: 0
+                        y: () => recorrido() / 2
                     }, {
-                        y: () => -recorrido(),
+                        y: () => -recorrido() / 2,
                         ease: "none",
                         scrollTrigger: {
                             trigger: proyecto,
@@ -192,10 +190,6 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
             return () => {
-                contenedores.forEach(contenedor => {
-                    contenedor.classList.remove("parallax-imagen");
-                    contenedor.style.removeProperty("--recorrido-parallax");
-                });
                 if (lenis) {
                     gsap.ticker.remove(actualizarLenis);
                     lenis.destroy();

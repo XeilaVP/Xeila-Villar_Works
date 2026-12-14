@@ -621,7 +621,7 @@ header {
     order: -1;
     display: block;
     width: 100%;
-    aspect-ratio: 5 / 4;
+    aspect-ratio: 4 / 3;
     position: relative;
     overflow: hidden;
     background-color: #f2f2f2;
@@ -629,17 +629,12 @@ header {
     flex-shrink: 0;
     img {
         display: block;
+        position: absolute;
+        top: 50%;
+        left: 0;
         width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-    &.parallax-imagen {
-        img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            height: calc(100% + var(--recorrido-parallax, 0px));
-        }
+        height: auto;
+        translate: 0 -50%;
     }
 }
 
