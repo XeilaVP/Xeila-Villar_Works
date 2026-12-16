@@ -215,7 +215,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="izquierda">
 
                         <a href="webs/fotografia.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver FOTOGRAFÍA">
-                            <img src="imagenes/web/caso-fotografia.webm" alt="FOTOGRAFIA">
+                            <video src="imagenes/WEB/caso-fotografía.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
                         </a>
 
                         <div class="web-proyecto-info">
