@@ -248,7 +248,7 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO restaurante -->
                     <article class="web-proyecto" data-entrada="derecha">
 
-                        <a href="webs/restaurante.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver RESTAURANTE">
+                        <a href="/webs/restaurante/Index.html" target="_blank" class="web-proyecto-imagen" rel="noopener" aria-label="Ver RESTAURANTE">
                             <img src="imagenes/WEB/caso-restaurante.png" alt="RESTAURANTE">
                         </a>
 
