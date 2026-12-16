@@ -434,26 +434,8 @@ document.addEventListener("click", (e) => {
 
             const elemento = document.elementFromPoint(x, y);
 
-            if (esHome) {
-
-                // Comportamiento original de la home
-                const interactivo = !!elemento &&
-                    elemento.classList.contains("cursor-pointer");
-
-                cursor.classList.toggle("pointer", interactivo);
-
-                cursor.style.transform = interactivo
-                    ? "scale(1.2)"
-                    : "scale(0.2)";
-
-            } else {
-
-                // Comportamiento original de las páginas interiores
-                const interactivo = !!elemento &&
-                    !!elemento.closest(".cursor-pointer");
-
-                cursor.classList.toggle("pointer", interactivo);
-            }
+            const interactivo = !!elemento?.closest(".cursor-pointer");
+            cursor.classList.toggle("pointer", interactivo);
         };
 
         if (esHome) {
