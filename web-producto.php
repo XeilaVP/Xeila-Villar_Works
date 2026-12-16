@@ -63,6 +63,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info flex m-jcsb m-aic">
                         <div class="producto-proyecto-cabecera">
                             <h2>Freelance Connect</h2>
+                            <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de una plataforma para centralizar la gestión de profesionales freelance.</p>
                         </div>
                         <a href="productos/freelanceConnect.php" aria-label="Ver Freelance Connect">
@@ -81,6 +82,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info flex m-jcsb m-aic">
                         <div class="producto-proyecto-cabecera">
                             <h2>Exobrain</h2>
+                            <p class="producto-proyecto-tecnologias">HTML, CSS, JS</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
                         </div>
                         <a href="productos/exobrain.php" data-proyecto aria-label="Ver Exobrain">
@@ -100,6 +102,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info flex m-jcsb m-aic">
                         <div class="producto-proyecto-cabecera">
                             <h2>Custom Report</h2>
+                            <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
                         </div>
                         <a href="productos/customReport.php" data-proyecto aria-label="Ver Custom Report">
@@ -147,6 +150,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>KRAZ. Ai Solutions</h2>
+                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Rediseño y maquetación web.</p>
                             </div>
                             <a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">
@@ -165,6 +169,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>Avon</h2>
+                                <p class="web-proyecto-tecnologias">WordPress, CSS</p>
                                 <p class="web-proyecto-descripcion">Diseño y maquetación de landing page en CMS.</p>
                             </div>
                             <a href="webs/avon.php" data-proyecto aria-label="Ver Avon">
@@ -183,6 +188,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>Blip</h2>
+                                <p class="web-proyecto-tecnologias">WordPress, HTML, CSS, Figma</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo de una landing page para la campaña de paid media de Blip.</p>
                             </div>
                             <a href="webs/blip.php" data-proyecto aria-label="Ver Blip">
@@ -201,6 +207,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>ESUE</h2>
+                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
                             <a href="webs/esue.php" data-proyecto aria-label="Ver Esue">
@@ -219,6 +226,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>Gorlomi</h2>
+                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
                             <a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">
@@ -237,6 +245,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>Fotografía</h2>
+                                <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
                             <a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">
@@ -255,6 +264,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info flex m-jcsb m-aic">
                             <div class="web-proyecto-cabecera">
                                 <h2>Restaurante</h2>
+                                <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
                             <a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">
