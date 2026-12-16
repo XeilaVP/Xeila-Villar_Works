@@ -155,27 +155,32 @@ document.addEventListener("DOMContentLoaded", () => {
                     });
 
                     const contenedor = proyecto.querySelector(".web-proyecto-imagen, .producto-proyecto-imagen");
-                    const imagen = contenedor?.querySelector("img");
-                    if (!imagen) return;
+                    if (!contenedor) return;
 
-                    // Entrada conjunta de imagen y texto, sin interferir con el parallax exterior.
+                    // Revelado de cortina desde el centro, vinculado al scroll.
+                    // La máscara no modifica las transformaciones de los dos parallax.
                     const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
-                    const elementos = [contenedor, info].filter(Boolean);
-
-                    gsap.fromTo(elementos, {
-                        y: escritorio || tablet ? 60 : 30,
-                        opacity: 0
-                    }, {
-                        y: 0,
-                        opacity: 1,
-                        duration: 1.2,
-                        ease: "power2.out",
+                    const revelado = gsap.timeline({
+                        defaults: {duration: 1, ease: "none"},
                         scrollTrigger: {
                             trigger: proyecto,
-                            start: "top 85%",
-                            once: true
+                            start: "top 90%",
+                            end: "center center",
+                            scrub: lenis ? true : .7
                         }
                     });
+                    revelado.fromTo(contenedor, {
+                        clipPath: "inset(45% 20% 45% 20% round 4px)",
+                        opacity: 0
+                    }, {
+                        clipPath: "inset(0% 0% 0% 0% round 4px)",
+                        opacity: 1
+                    }, 0);
+                    if (info) revelado.fromTo(info, {opacity: 0}, {opacity: 1}, 0);
+
+                    // Los vídeos tendrán el mismo revelado, pero no parallax interior.
+                    const imagen = contenedor.querySelector("img");
+                    if (!imagen || contenedor.querySelector("video")) return;
 
                     // Aprovecha toda la altura sobrante sin ampliar la imagen ni mostrar huecos.
                     const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
