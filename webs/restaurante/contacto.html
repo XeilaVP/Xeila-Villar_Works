@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+
+    <!--tipografía-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style> @import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600&display=swap'); </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Italianno&family=Kumbh+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style> @import url('https://fonts.googleapis.com/css2?family=Italianno&family=Kumbh+Sans:wght@400;600&display=swap'); </style>
+
+    <!--CSS INICIALES-->
+    <link rel="stylesheet" href="css/reset.css"> <!--reseteo-estilos-->
+    <link rel="stylesheet" href="css/all.min.css"> <!--fontawesome/iconos-->
+    <link rel="stylesheet" href="css/estructura.css"> <!--flex-->
+
+    <!--JQUERY -->
+    <script src="js/jquery-3.6.1.min.js"></script>
+
+    <!--ANIMACION -->
+
+    <!--CSS ESTILOS//final -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!--OWL CAROUSEL -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <script src="js/owl.carousel.min.js"></script>
+
+    <!--FILTERIZR-->
+    <script src="js/jquery.filterizr.min.js"></script>
+
+    <!--SCRIPT-->
+
+    <script>
+
+        $(function(){  
+    
+            $(window).scroll(function (event) {
+                    var scroll = $(window).scrollTop();
+                    if (scroll>100){
+                        $(".flotando").css("background","white")
+                        $(".flotando").css("top","0");
+                        $("#miniMenu a").addClass("h-orange");
+                        $("#nav-top").addClass("oculto");
+                        $(".logo-negro").addClass("flex");
+                        $(".logo-blanco").addClass("oculto");
+                        $("#header-nav-barra").addClass("entrando");
+                        $("#menu-click").addClass("darkgrey");
+                        $("#nav-top").addClass("tablet-nav-top");
+                        
+                    }else{
+                        $(".flotando").css("background","transparent")
+                        $(".flotando").css("top","10px");
+                        $("#nav-top").removeClass("oculto");
+                        $("#miniMenu a").removeClass("h-orange");
+                        $(".logo-negro").removeClass("flex");
+                        $(".logo-blanco").removeClass("oculto");
+                        $("#header-nav-barra").removeClass("entrando");
+                        $("#menu-click").removeClass("darkgrey");
+                        $("#nav-top").removeClass("tablet-nav-top");   
+                    }
+                });
+    
+                $("#menu-click").click(function(){
+                if ( $("#menu-click").hasClass("fa-bars")){
+                    $("#menu-click").addClass("fa-xmark");
+                    $("#menu-click").removeClass("fa-bars");
+                    $("#miniMenu").addClass("despliegue");
+                }else{
+                    $("#menu-click").removeClass("fa-xmark");
+                    $("#menu-click").addClass("fa-bars");
+                    $("#miniMenu").removeClass("despliegue");
+                    $("#miniMenu").removeClass("tdespliegue");
+                }
+            });
+    
+            $(window).scroll(function (event) {
+                var scroll = $(window).scrollTop();
+                if (scroll>10){
+                    $("#btn-to-top").addClass("btn-entrando");
+                }else{
+                    $("#btn-to-top").removeClass("btn-entrando");
+                }
+           });
+
+           $('#slider .owl-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:1
+        },
+        1000:{
+            items:1
+        }
+        }
+    });
+
+})
+</script>
+
+</head>
+<body>
+    <!--menu-->
+
+<div id="header-nav-barra" class="contenedor m-columna">
+    <div id="nav-top" class="contenedor m-jcc">
+
+        <div class="flex m-jcsb m-aic contenido">
+            <div class="flex m-jcsb m-aic t-aifs m-columna p-fila">
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>770 East Linden Street New York</p>
+                </span>
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <p>+707 355-633-755</p>
+                </span>
+            </div>
+            <div class="flex m-jcsb p-aic m-aife m-columna p-fila">
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-clock"></i>
+                    <p>Opening Hours : 8:30am - 10:30pm</p>
+                </span>
+                <ul class="flex rrss m-jcsb">
+                    <li><i class="fa-brands fa-facebook-f"></i></li>
+                    <li><i class="fa-brands fa-twitter"></i></li>
+                    <li><i class="fa-brands fa-linkedin-in"></i></li>
+                    <li><i class="fa-brands fa-google-plus-g"></i></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="nav-menu" class="contenedor m-jcc flotando m-wrap">
+        <div class="contenido m-jcsb">
+            <div class="flex m-jcsb m-aic t-aic m-100 m-wrap">
+                <img class="flex p-20 logo-blanco" src="imagenes/logo.png">
+                <img class="p-20 logo-negro" src="imagenes/logo-black.png">
+                <i class="fa-solid fa-bars" id="menu-click"></i>
+                <ul id="miniMenu" class="flex m-jcsa m-100 m-aic p-50 m-columna p-fila">
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Index.html #about">About Us</a></li>
+                    <li><a href="Index.html #menu-list">Menu</a></li>
+                    <li><a href="Index.html #pages">Pages</a></li>
+                    <li><a href="Index.html #blog">Blog</a></li>
+                    <li><a href="contacto.html">Contact</a></li>
+                </ul>
+                <button class="booking-nav btn btn-horange">
+                    <a href="#booking">Book A Table</a>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>  
+<!--fin-menu-->
+<!--slider-->
+<header>
+    <div id="contacto" class="contenedor m-jcc m-aic">
+        <div class="contenido m-jcc">
+            <div class="text-header flex m-jcc m-100 t-100 p-60 m-aic m-acc m-columna tCentrado">
+                <h1>Contact Us</a></h1>
+                <p><a class="h-orange" href="Index.html">Home</a><span>Contact</span></p>
+            </div>
+        </div>
+    </div>
+</header> 
+
+<section class="contact-section contenedor m-jcc">
+    <div class="contenido p-jcsb m-jcc m-wrap m-aic t-aifs">
+        <div class="flex mb-45 m-columna m-90 t-80 p-30 contact-information-box">
+            <div class="adress-information pb-20">
+                <h6 class="titulo">Address:</h6>
+                <p class="parrafo">4035 Heavens, <br>
+                Los Angeles, California</p>
+            </div>
+            <div class="phone-information pb-20">
+                <h6 class="titulo">Phone:</h6>
+                <p class="parrafo">+707 355-633-755 <br>
+                +707 355-633-777</p>
+            </div>
+            <div class="phone-information pb-20">
+                <h6 class="titulo">Email:</h6>
+                <p class="parrafo">info@example.com<br>
+                support@example.com</p>
+            </div>
+        </div>
+        <form class="flex m-90 p-60 m-wrap m-jcsb" id="contact-form" action="procesar.php" method="GET">
+            <div class="m-100 t-45 box-client-information">
+                <label for="contact-name"></label>
+                <input id="contact-name" name="name" placeholder="Your Name" required type="text">
+            </div>
+            <div class="m-100 t-45 box-client-information">
+                <label for="contact-email"></label>
+                <input id="contact-email" name="email" placeholder="Your Email" required type="email">
+            </div>   
+            <div class="m-100 t-45 box-client-information">
+                <label for="contact-phone"></label>
+                <input id="contact-phone" name="phone" placeholder="Your Phone" required type="tel">
+            </div>
+            <div class="m-100 t-45 box-client-information">
+                <label for="contact-subjet"></label>
+                <input id="contact-subjet" name="subjet" placeholder="Your Subjet" required type="text">
+            </div> 
+            <div class="m-100 box-client-information">  
+                <label for="contact-message"></label>
+                <input id="contact-message" name="message" placeholder="Your Message" required type="text-area">
+            </div> 
+            <div class="m-100 t-45 box-client-information">  
+                <label for="cantidad">Selecciona cantidad</label>
+                <select id="cantidad" name="cantidad">
+                    <option>1</option>
+                    <option>2</option>
+                </select>
+            </div> 
+            <div class="m-100 t-45 box-client-information">  
+                <label for="hombre">Hombre</label>
+                <input id="genero" type="radio" name="genero" value="hombre">
+                <label for="hombre">Mujer</label>
+                <input id="genero" type="radio" name="genero" value="mujer">
+            </div>
+            <div class="m-100 t-45 flex box-client-information m-columna">Elige una opción 
+                <div>
+                    <label for="casa">Casa</label>
+                    <input id="casa" type="checkbox" name="opciones" value="casa"></input>
+                </div>
+                <div>
+                    <label for="coche">Coche</label>
+                    <input id="coche" type="checkbox" name="opciones" value="coche">
+                </div>
+            </div>
+            <button class="m-100 btn h-dark-orange">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<section id="mapa" class="contenedor">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d474118.3689252488!2d-74.31341278643741!3d40.672821213445985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNueva%20York%2C%20EE.%20UU.!5e0!3m2!1ses!2ses!4v1672861359817!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+
+<footer class="contenedor m-jcc bg-darkgrey pad-100">
+    <div class="contenido m-jcsa m-wrap">
+        <div class="footer-box flex m-columna">
+            <a class="pb-20" href="#nav-menu"><img src="imagenes/logo.png"></a>
+            <p class="pb-20">Lorem ipsum dolor sit amet, 
+                consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt 
+                labore et dolore magna aliqua
+            </p>
+
+            <ul class="flex rrss-footer m-jcsb m-80">
+                <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+            </ul>
+
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Contact Info</h5>
+            <ul class="footer-contact">
+                <li><p class="location">770 East Linden Street New York</p></li>
+                <li><a class="phone" href=""><p>+707 355-633-755</p></a></li>
+                <li><a class="mail" href=""><p>contact-info@example.com</p></a></li>
+            </ul>
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Opening Time</h5>
+            <div class="horario linea-puntos flex m-jcsb">
+                <p>Week days</p>
+                <p>09:00 - 22:00</p>
+            </div>
+            <div class="horario linea-puntos flex m-jcsb">
+                <p>Saturday</p>
+                <p>08:00 - 08:00</p>
+            </div>
+            <div class="horario flex m-jcsb">
+                <p>Sunday</p>
+                <p>Day Off</p>
+            </div>
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Subscribe Newsletter</h5>
+            <form action="" enctype="multipart/form-data" name="newsletter-subscription" method="post">
+                <div class="flex m-columna">
+                    <label for="email"></label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <button class="btn btn-horange">Subscribe Now</button>
+                </div>
+            </form>   
+        </div>
+    </div>
+</footer>
+<section id="subfooter" class="contenedor m-jcc">
+    <div class="contenido t-jcsb m-wrap m-jcc">
+        <div class="copyright-box">
+            <p>© 2022 - All Rights Reserved - Designed by <span>Barakah Themes</span></p>
+        </div>
+        <div class="legal-box flex m-jcc p-jcsb">
+            <a class="terminos-condiciones h-orange" href="">Terms & Conditions</a>
+            <a class="privacy-policy h-orange" href="">Privacy Policy</a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nueva web</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/all.min.css"><!--fontawesome-->
+    <link rel="stylesheet" href="css/estructura.css">
+
+    
+    <!--porfolio-galería-->
+
+    <link href="lightbox2-2.11.3/dist/css/lightbox.min.css" rel="stylesheet" />
+    <script src="lightbox2-2.11.3/dist/js/lightbox-plus-jquery.min.js"></script>
+
+    <!--librería animación jquery-->
+    <script src="js/jquery-3.6.1.min.js"></script>
+
+    <!--unite galery-carrusel-->
+    <script type='text/javascript' src='unitegallery/dist/js/jquery-11.0.min.js'></script>
+	<script type='text/javascript' src='unitegallery/dist/js/unitegallery.min.js'></script> 
+		
+	<link rel='stylesheet' href='unitegallery/dist/css/unite-gallery.css' type='text/css' /> 
+	<script type='text/javascript' src='unitegallery/dist/themes/slider/ug-theme-slider.js'></script> 
+	<link rel='stylesheet' href='unitegallery/css/themes/default/ug-theme-default.css' type='text/css'/> 
+    
+    <!--librería animación cajas-aos-->
+    <link href="css/aos.css" rel="stylesheet">
+    <script src="js/aos.js"></script>
+
+    <!--galería-crrusel-->
+    <script type="text/javascript"> </script>
+
+    <!--menu-nav-->
+    <script src="js/jquery.nav.js"></script>
+
+
+    <script>	
+        jQuery(document).ready(function(){ 
+            jQuery("#gallery").unitegallery({
+                gallery_theme: "slider",
+                gallery_width:"100%",
+                slider_enable_progress_indicator: false,
+                slider_control_zoom:false,			
+                gallery_height:"550",
+                gallery_autoplay:true,	
+                slider_enable_text_panel: true,	
+                slider_textpanel_bg_opacity: 0,	
+                slider_textpanel_height: "300",	
+                slider_bullets_offset_vert:50,	
+                slider_arrow_left_offset_hor:50,	
+                slider_arrow_right_offset_hor:50,			
+            }); 
+        }); 
+    
+    </script>
+
+    <!--desaparecer cajas-->
+
+<script>   
+    $(function(){    
+
+        $("#button-all").click(function(){
+            $(".all").css("display","block");
+        });
+        $("#button-people").click(function(){
+            $(".all").css("display","none");
+            $(".people").css("display","block");
+        });
+        $("#button-animal").click(function(){
+            $(".all").css("display","none");
+            $(".animal").css("display","block");
+        });
+        $("#button-nature").click(function(){
+            $(".all").css("display","none");
+            $(".nature").css("display","block");
+        });
+        $("#button-seaScape").click(function(){
+            $(".all").css("display","none");
+            $(".seaScape").css("display","block");
+        });
+    })
+        
+</script>
+<script>
+    $(function(){  
+        $("#miniMenu").click(function(){
+            if ( $("#miniMenu").hasClass("fa-bars")){
+                $("#miniMenu").addClass("fa-xmark");
+                $("#miniMenu").removeClass("fa-bars");
+                $("#menuNav").css("height", "300px");
+            }else{
+                $("#miniMenu").removeClass("fa-xmark");
+                $("#miniMenu").addClass("fa-bars");
+                $("#menuNav").css("height", "0");
+            }
+        });
+})
+</script>
+
+
+<script>
+$(document).ready(function() {
+	$('#menuNav').onePageNav();
+});
+</script>
+
+<script>
+    lightbox.option({
+      'resizeDuration': 200,
+      'wrapAround': true
+    })
+</script>
+
+
+
+<!--estilos.siempre al final-->
+     
+<link rel="stylesheet" href="css/estilos.css">
+
+
+</head>
+
+<body>
+
+    <!--carrusel-->
+<header>
+    <div id="gallery" style="display:none;">
+		
+        <img alt="PASSION" 
+            data-image="imagenes/slide1.jpg"
+            data-description="Beauty can be seen in all things">
+        
+        <img alt="HOBBY" 
+            data-image="imagenes/slide2.jpg"
+            data-description="Best Dreams Happen">
+
+        <img alt="MY WORLD" 
+
+            data-image="imagenes/slide3.jpg"
+            data-description="Take it before its too late">
+    
+    </div>
+</header>
+
+    <!--franja menú-->
+
+<menu id="barra-menu" class="flex m-jcc">
+    <div class="nav flex centrado t-jcc m-jcfe t-jcc m-aic">
+        <i class="fa-solid fa-bars" id="miniMenu"></i>
+        <ul id="menuNav" class="flex m-columna t-fila m-jcsb t-100 p-60">
+            <li><a href="#gallery">HOME</a></li>
+            <li><a href="#about-me">ABOUT ME</a></li>
+            <li><a href="#my-skills">MY SKILLS</a></li>
+            <li><a href="#porfolio">PORFOLIO</a></li>
+            <li><a href="#awards">AWARDS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </div>
+</menu>
+
+    <!--sección about-us//blanco-->
+
+<section id="about-me" class="contenedor flex m-jcc">
+    <div data-aos="fade-right" 
+    data-aos-easing="linear"
+    data-aos-duration="1000"
+    class="contenido m-columna flex centrado m-jcc m-100 m-ptop50">
+        <div class="flex m-columna m-aic mtop40">
+            <h2>About Me</h2>
+            <h6>A persone who loves Nature and It's creations</h6>
+        </div>
+        <div class="flex m-wrap m-jcc p-jcsb m-aic">
+            <div class="flex m-80 p-50 ">
+            <img class="flex m-95" src="imagenes/about1.png">
+            </div>
+            <div class="flex p-50 m-80 m-columna">
+                <h3 class="mtop40">My Passion</h3>
+                <p>Lorem ipsum dolor sit amet, quo meis voluptaria, 
+                    erant bonorum albucius et per, ei placerat eu, te eos 
+                    porro veniam. An everti maiorum detracto mea. Eu eos 
+                    dicam voluptaria, erant bonorum albucius et per, ei 
+                    sapientem accommodare est. Saepe dolorum constituam ei vel. 
+                    Te sit malorum ceteros repudiandae, ne tritani adipisci vis.
+                    </p>
+                <p>
+                    Lorem ipsum dolor sit amet, voluptaria, erant bonorum albucius 
+                    et per, ei meis audire placerat eu, te eos porro veniam. 
+                    An everti maiorum detracto mea. Lorem ipsum dolor sit amet, 
+                    consectetur Morbi sagittis, sem quisci ipsum gravida tortor 
+                    orci ipsum gravida tortor. 
+                </p>
+                <p>Lorem ipsum dolor sit amet, quo meis voluptaria, 
+                <div class="caja-fondo mtop40">
+                    <ul>
+                        <li>
+                            Consectetur Morbi sagittis, sem quisci ipsum gravida tortor
+                        </li>
+                        <li>
+                            Sagittis, sem quis lacinia faucibus, orci ipsum gravida 
+                        </li>
+                        <li>
+                            Ipsum dolor sit amet, consectetur Morbi sagittis, sem quisci
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!--sección my-skills-->
+
+ <section id="my-skills" class="contenedor flex m-jcc mtop40">
+    <div class="service contenido m-columna flex centrado m-jcc m-100 mtop40">
+        <div class="skills flex m-columna m-aic pb-50">
+            <h2 class="t-skills">My Skills</h2>
+            <h6>Lorem ipsum dolor sit amet, consectetur Morbi sagittis, sem quisci ipsum</h6>
+        </div>
+        <div class="flex m-columna p-fila m-aic m-jcsa">
+            <div class="flex m-columna m-aic tCentrado caja-service">
+                <div data-aos="zoom-in" class="icon">
+                <i  class="fa-solid fa-tree"></i>
+                </div>
+                <div class="t-services">
+                <h3 data-aos="fade-up"
+                data-aos-duration="1000"
+                data-aos-easing="ease-in-sine">Photography</h3>
+                <p data-aos="fade-down"
+                data-aos-duration="1000"
+                data-aos-easing="ease-in-sine">Lorem Ipsum is simply dummy text of 
+                    the printing and typesetting industry.</p>
+                </div>
+            </div>
+            <div class="flex m-columna m-aic tCentrado caja-service">
+                <div data-aos="zoom-in" class="icon">
+                    <i  class="fa-solid fa-tree"></i>
+                </div>
+                <div class="t-services">
+                <h3 data-aos="fade-up"
+                data-aos-duration="1000"
+                data-aos-easing="ease-in-sine">Editing Skills</h3>
+                <p data-aos="fade-down"
+                data-aos-duration="1000"
+                data-aos-easing="ease-in-sine">Lorem Ipsum is simply dummy text of 
+                    the printing and typesetting industry.</p>
+                </div>
+            </div>
+            <div class="flex m-columna m-aic tCentrado caja-service">
+                <div data-aos="zoom-in" class="icon">
+                    <i  class="fa-solid fa-tree"></i>
+                </div>
+                <div class="t-services">
+                    <h3 data-aos="fade-up"
+                    data-aos-duration="1000"
+                    data-aos-easing="ease-in-sine">Lighting</h3>
+                    <p data-aos="fade-down"
+                    data-aos-easing="ease-in-sine"
+                    data-aos-duration="1000">Lorem Ipsum is simply dummy text of 
+                        the printing and typesetting industry.</p>
+                </div>
+            </div>
+            <div class="flex m-columna m-aic tCentrado caja-service">
+                <div data-aos="zoom-in" class="icon">
+                    <i  class="fa-solid fa-tree"></i>
+                </div>
+                <div class="t-services">
+                    <h3 data-aos="fade-up"
+                    data-aos-duration="1000"
+                    data-aos-easing="ease-in-sine">Dimensions</h3>
+                    <p data-aos="fade-down"
+                    data-aos-easing="ease-in-sine"
+                    data-aos-duration="1000">Lorem Ipsum is simply dummy text of 
+                        the printing and typesetting industry.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!--nav porfolio//blanco-->
+
+<section id="porfolio" class="contenedor flex m-acc m-aic m-columna ">
+    <div class="contenido m-columna flex centrado m-jcc m-100 mtop40">
+        <div class="flex m-columna m-aic pb-35">
+            <h2>Portfolio</h2>
+            <h6>Lorem ipsum dolor sit amet, consectetur Morbi sagittis, sem quisci ipsum</h6>
+        </div>
+
+        <div id="filtro-porfolio" class="flex m-jcc">
+            <ul class="flex m-jcc m-wrap m-aic p-45 m-100">
+                <li id="button-all">ALL</li>
+                <li id="button-people">PEOPLE</li>
+                <li id="button-animal">ANIMAL</a></li>
+                <li id="button-nature">NATURE</a></li>
+                <li id="button-seaScape">SEA SCAPE</a></li>
+            </ul>
+        </div>  
+    </div> 
+    
+  <!--galería porfolio-->  
+
+    <div id="my-gallery" class="flex m-wrap cajas-porfolio m-jcfs m-100 mtop40">
+        <div data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-easing="linear"  class="caja-porfolio my-gallery all people caja1 seaScape flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic1.jpg" data-lightbox="image-1">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-easing="linear" class="caja-porfolio all animal caja2 flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic2.jpg" data-lightbox="image-2">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-easing="linear"  class="caja-porfolio all animal caja3 flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic3.jpg" data-lightbox="image-3">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-easing="linear"  class="caja-porfolio all caja4 nature flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic4.jpg" data-lightbox="image-4">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-up"
+        data-aos-anchor-placement="top-bottom"
+        data-aos-duration="500"
+        data-aos-easing="linear"  class="caja-porfolio all animal caja5 flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic5.jpg" data-lightbox="image-5">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-up"
+        data-aos-anchor-placement="top-bottom"
+        data-aos-duration="500"
+        data-aos-easing="linear"  class="caja-porfolio all caja6 flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic6.jpg" data-lightbox="image-6">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-up"
+        data-aos-anchor-placement="top-bottom"
+        data-aos-duration="500"
+        data-aos-easing="linear"  class="caja-porfolio all caja7 animal flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic7.jpg" data-lightbox="image-7">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+        <div data-aos="fade-up"
+        data-aos-anchor-placement="top-bottom"
+        data-aos-duration="500"
+        data-aos-easing="linear"  class="caja-porfolio all caja8 nature flex m-100 t-50 p-25">
+            <a class="flex m-100 m-jcc" href="imagenes/portfolio_pic8.jpg" data-lightbox="image-8">
+                <h2>Warm
+                    <br>
+                    <span>Oscar</span>
+                </h2>
+            </a>
+        </div>
+    </div>   
+</section>
+
+<section id="awards" class="contenedor flex m-acc m-aic m-columna mtop40">
+    <div data-aos="fade-up"
+    data-aos-easing="linear"
+    data-aos-duration="1500"class="contenido m-columna flex centrado m-jcc m-100">
+        <div class="flex m-columna m-aic pb-35">
+            <h2>Awards</h2>
+            <h6>Lorem ipsum dolor sit amet, consectetur Morbi sagittis, sem quisci ipsum</h6>
+        </div>
+
+        <!--Contenedor cajas premios-->
+
+        <div class="timeline flex m-columna">
+
+            <!--Año cajas premios-->
+
+        <div class="años flex m-jcc">
+            <span>2015</span>
+        </div>
+
+            <!--Contenido: cajas premios-->
+
+        <div class="flex cajas t-fila m-columna">
+
+            <!--Cajas premios-->
+
+            <div class="caja-left flex m-90 t-50">
+
+                <div class="awards flex m-jcsb">
+
+                    <div class="mes flex m-jcfs">
+                        <p>Oct</p>
+                    </div>
+                    <div class="text-premios flex m-columna m-aifs">
+                        <h2>Best Photographer</h2>
+                        <span>Animal Care Group</span>
+                        <p>October 2013 - November 2013 (2 months)Menlo Park, CA, 
+                            United States of America or one who avoids a pain that 
+                            produces no resultant pleasure…</p>
+                        <a class="cta" href="">
+                            Read More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="caja-right flex m-90 t-50">
+    
+                <div class="awards flex m-jcsb">
+
+                    <div class="mes flex m-jcfs">
+                        <p>Oct</p>
+                    </div>
+                    <div class="text-premios flex m-columna m-aifs">
+                        <h2>Best Photographer</h2>
+                        <span>Animal Care Group</span>
+                        <p>October 2013 - November 2013 (2 months)Menlo Park, CA, 
+                            United States of America or one who avoids a pain that 
+                            produces no resultant pleasure…</p>
+                        <a class="cta" href="">
+                            Read More
+                        </a>
+                    </div>
+                </div>
+            </div> 
+        </div>
+            <!--Año cajas premios-->
+
+            <div class="años flex m-jcc">
+                <span>2013</span>
+            </div>
+    
+                <!--Contenido: cajas premios-->
+    
+            <div class="flex cajas t-fila m-columna">
+    
+                <!--Cajas premios-->
+    
+                <div class="caja-left flex m-90 t-50">
+    
+                    <div class="awards flex m-jcsb">
+    
+                        <div class="mes flex m-jcfs">
+                            <p>Aug</p>
+                        </div>
+                        <div class="text-premios flex m-columna m-aifs">
+                            <h2>Winner</h2>
+                            <span>Digital World</span>
+                            <p>October 2013 - November 2013 (2 months)Menlo Park, CA, United States of 
+                                America or one who avoids a pain that.</p>
+                            <a class="cta" href="">
+                                Read More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="caja-right flex m-90 t-50">
+        
+                    <div class="awards flex m-jcsb">
+    
+                        <div class="mes flex m-jcfs">
+                            <p>Jan</p>
+                        </div>
+                        <div class="text-premios flex m-columna m-aifs">
+                            <h2>Best Pic</h2>
+                            <span>Save World Org</span>
+                            <p>October 2013 - November 2013 (2 months)Menlo Park, CA, 
+                                United States of America or one who avoids a pain that 
+                                produces.</p>
+                            <a class="cta" href="">
+                                Read More
+                            </a>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+        </div> 
+    <div class="timeline-fin">
+    </div>
+    </div>
+</section>
+
+<!--sección-contacto-->
+
+
+<section id="contact" class="f-negro flex m-acc m-aic m-columna">
+    <div class="contenido m-columna flex centrado m-jcc m-100 p-30 mtop40">
+        <div data-aos="fade-up"
+        data-aos-duration="700"
+        data-aos-easing="linear"class="flex m-columna m-aic pb-35">
+            <h2>Contact us</h2>
+            <h6>Lorem ipsum dolor sit amet, consectetur Morbi sagittis, sem quisci ipsum</h6>
+        </div>
+        <div class="flex m-columna t-fila m-aic t-jcsb">
+        <div data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-delay="200"
+        data-aos-easing="linear"
+        class="contact-info flex m-columna p-jcfs pb-35 m-100 t-40 p-30">
+            <div class="flex m-columna">
+                <h4>UNIQUE Infoway</h4>
+                <p>104, Some street, NewYork, USA</p>
+            </div>
+            <div class="flex m-columna">
+                <h4>call us</h4>
+                <p>+1 234 567890</p>
+            </div>
+            <div class="flex m-columna">
+                <h4>Email us</h4>
+                <p>support@sitename.com</p>
+            </div>
+            <div id="rrss">
+                <ul class="flex m-jcsb m-50 p-60">
+                    <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><i class="fa-brands fa-facebook-f"></i></li>
+                    <li><i class="fa-brands fa-pinterest"></i></li>
+                    <li><i class="fa-brands fa-google-plus-g"></i></li>
+                </ul>
+            </div>
+        </div>
+        <form data-aos="fade-right"
+        data-aos-duration="700"
+        data-aos-easing="linear"
+        data-aos-delay="300"
+        class="flex m-90 t-70 p-60 mtop40 m-aic t-jcsb m-columna" action="" method="post" name="contacto">
+            <label for="name"></label>
+            <input type="text" name="name" placeholder="Your Name *"></input>
+            <label for="email"></label>
+            <input type="text" name="email" placeholder="Your Email *"></input>
+            <label for="mensaje"></label>
+            <textarea name="mensaje" placeholder="Your Menssage *"></textarea>
+            <button>Send Message</button>
+        </form>
+    </div>
+</div>
+
+<!--footer-->
+
+<footer class="f-negro flex mtop40">
+    <div class="flex centrado m-columna t-fila m-jcc m-100 t-jcsb t-100 m-aic">
+    <p >Copyright © reserved, Template by </p>
+    <a href="http://webthemez.com">WebThemez.com</a>.
+    </div>
+</footer>
+<!--animaciones aos-->
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>
+    

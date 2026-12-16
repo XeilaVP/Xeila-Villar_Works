@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurante</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--tipografía-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style> @import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600&display=swap'); </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Italianno&family=Kumbh+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style> @import url('https://fonts.googleapis.com/css2?family=Italianno&family=Kumbh+Sans:wght@400;600&display=swap'); </style>
+
+    <!--CSS INICIALES-->
+    <link rel="stylesheet" href="css/reset.css"> <!--reseteo-estilos-->
+    <link rel="stylesheet" href="css/all.min.css"> <!--fontawesome/iconos-->
+    <link rel="stylesheet" href="css/estructura.css"> <!--flex-->
+
+    <!--JQUERY -->
+    <script src="js/jquery-3.6.1.min.js"></script>
+
+    <!--JQUERY ui- selector-fecha -->
+    <script src="js/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="css/jquery-ui.min.css">
+
+
+
+    <!--ANIMACION -->
+
+    <!-- CAJAS -->
+    <link href="css/aos.css" rel="stylesheet"> 
+    <script src="js/aos.js"></script>          
+
+    <!--MENU-->
+    <script src="js/jquery.nav.js"></script>
+
+    <!--CSS ESTILOS//final -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!--OWL CAROUSEL -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <script src="js/owl.carousel.min.js"></script>
+
+    <!--LIGTHBOX-VIDEO-->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <script src="js/jquery.magnific-popup.min.js"></script>
+
+    <!--FILTERIZR-->
+    <script src="js/jquery.filterizr.min.js"></script>
+
+    <!--SCRIPT-->
+
+    <!--1 MINIMENU (CRECE)-->
+    <!--2 ANIMACION-MENU-->
+    
+    <script>
+
+    $(function(){  
+
+        $(window).scroll(function (event) {
+                var scroll = $(window).scrollTop();
+                if (scroll>100){
+                    $(".flotando").css("background","white")
+                    $(".flotando").css("top","0");
+                    $("#miniMenu a").addClass("h-orange");
+                    $("#nav-top").addClass("oculto");
+                    $(".logo-negro").addClass("flex");
+                    $(".logo-blanco").addClass("oculto");
+                    $("#header-nav-barra").addClass("entrando");
+                    $("#menu-click").addClass("darkgrey");
+                    $("#nav-top").addClass("tablet-nav-top");
+                    
+                }else{
+                    $(".flotando").css("background","transparent")
+                    $(".flotando").css("top","10px");
+                    $("#nav-top").removeClass("oculto");
+                    $("#miniMenu a").removeClass("h-orange");
+                    $(".logo-negro").removeClass("flex");
+                    $(".logo-blanco").removeClass("oculto");
+                    $("#header-nav-barra").removeClass("entrando");
+                    $("#menu-click").removeClass("darkgrey");
+                    $("#nav-top").removeClass("tablet-nav-top");   
+                }
+            });
+
+            $("#menu-click").click(function(){
+            if ( $("#menu-click").hasClass("fa-bars")){
+                $("#menu-click").addClass("fa-xmark");
+                $("#menu-click").removeClass("fa-bars");
+                $("#miniMenu").addClass("despliegue");
+            }else{
+                $("#menu-click").removeClass("fa-xmark");
+                $("#menu-click").addClass("fa-bars");
+                $("#miniMenu").removeClass("despliegue");
+                $("#miniMenu").removeClass("tdespliegue");
+            }
+        });
+
+        $(window).scroll(function (event) {
+            var scroll = $(window).scrollTop();
+            if (scroll>10){
+                $("#btn-to-top").addClass("btn-entrando");
+            }else{
+                $("#btn-to-top").removeClass("btn-entrando");
+            }
+       });
+
+        $(".filtr-container").filterizr({
+          gutterPixels:10
+        });
+
+        $( "#datepicker" ).datepicker();
+        $( ".selector" ).datepicker({
+        altField: "#actualDate"
+        });
+
+        $('#slider .owl-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:1
+        },
+        1000:{
+            items:1
+        }
+        }
+    });
+    
+    $('#testimonials .testimonials-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+    autoplay:true,
+    autoplayTimeout:4000,
+    autoplayHoverPause:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:2
+        },
+        1000:{
+            items:3
+        }
+        }
+    });
+
+    $('#partners .partners-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+    autoplay:true,
+    autoplayTimeout:2000,
+    autoplayHoverPause:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:3
+        },
+        1000:{
+            items:5
+        }
+        }
+    });
+    
+    $('.popup-youtube').magnificPopup({
+    type: 'iframe',
+    mainClass: 'mfp-fade',
+    removalDelay:160,
+    preloader:false, 
+    fixedContentPos:false,
+  
+    });
+        $('.photo-gallery-content').magnificPopup({
+        delegate: 'a', // child items selector, by clicking on it popup will open
+        type: 'image',
+        // other options
+        gallery:{enabled:true},
+        mainClass: 'mfp-with-zoom', // this class is for CSS animation below
+
+        zoom: {
+        enabled: true, // By default it's false, so don't forget to enable it
+
+        duration: 300, // duration of the effect, in milliseconds
+        easing: 'ease-in-out',
+        }
+    });
+    })
+
+</script>
+
+
+</head>
+<body id="inicio">
+
+<!--menu-->
+
+<div id="header-nav-barra" class="contenedor m-columna">
+    <div id="nav-top" class="contenedor m-jcc">
+
+        <div class="flex m-jcsb m-aic contenido">
+            <div class="flex m-jcsb m-aic t-aifs m-columna p-fila">
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>770 East Linden Street New York</p>
+                </span>
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <p>+707 355-633-755</p>
+                </span>
+            </div>
+            <div class="flex m-jcsb p-aic m-aife m-columna p-fila">
+                <span class="flex m-aic">
+                    <i class="fa-solid fa-clock"></i>
+                    <p>Opening Hours : 8:30am - 10:30pm</p>
+                </span>
+                <ul class="flex rrss m-jcsb">
+                    <li><i class="fa-brands fa-facebook-f"></i></li>
+                    <li><i class="fa-brands fa-twitter"></i></li>
+                    <li><i class="fa-brands fa-linkedin-in"></i></li>
+                    <li><i class="fa-brands fa-google-plus-g"></i></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="nav-menu" class="contenedor m-jcc flotando m-wrap">
+        <div class="contenido m-jcsb">
+            <div class="flex m-jcsb m-aic t-aic m-100 m-wrap">
+                <img class="flex p-20 logo-blanco" src="imagenes/logo.png">
+                <img class="p-20 logo-negro" src="imagenes/logo-black.png">
+                <i class="fa-solid fa-bars" id="menu-click"></i>
+                <ul id="miniMenu" class="flex m-jcsa m-100 m-aic p-50 m-columna p-fila">
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu-list">Menu</a></li>
+                    <li><a href="#pages">Pages</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="contacto.html">Contact</a></li>
+                </ul>
+                <button class="booking-nav btn btn-horange">
+                    <a href="#booking">Book A Table</a>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>  
+
+
+<!--fin-menu-->
+<!--slider-->
+<header id="slider">
+    <div class="owl-carousel owl-theme">
+
+        <div class="item item1 contenedor m-jcc m-aic">
+            <div class="contenido m-jcc">
+                <div class=" text-slider flex m-jcc m-100 t-100 p-60 m-aic m-acc m-columna tCentrado">
+                    <h4 class="subtitle">Foodies Welcome Here</h4>
+                    <h1>Savor The Flavors</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing 
+                    elit, sed do eiusmod tempor incididunt ut labore 
+                    et dolore magna aliqua, magna aliqua. ipsum is 
+                    simply dummy text of the printing.</p>
+                    <div class="flex m-jcsa m-wrap m-60 pt-20">
+                        <a class="btn bg-white orange btn-horange" href="#menu-list">Check Our Menu</a>
+                        <a class="btn btn-horange" href="#booking">Book a Table</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="item item2 contenedor m-jcc m-aic">
+            <div class="contenido m-jcc">
+                <div class="text-slider flex m-jcc m-100 t-100 p-60  m-aic m-acc m-columna tCentrado">
+                    <h4 class="subtitle">Foodies Welcome Here</h4>
+                    <h1>Savor The Flavors</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing 
+                    elit, sed do eiusmod tempor incididunt ut labore 
+                    et dolore magna aliqua, magna aliqua. ipsum is 
+                    simply dummy text of the printing.</p>
+                    <div class="flex m-jcsa m-wrap m-60 pt-20">
+                        <a class="btn bg-white orange btn-horange" href="#menu-list">Check Our Menu</a>
+                        <a class="btn btn-horange" href="#booking">Book a Table</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--fin slider-->
+</header>
+
+<div>
+    <button id="btn-to-top" class="bg-orange white flex m-jcc m-aic">
+        <a href="#inicio"><i class="fa-solid fa-chevron-up"></a></i>
+    </button>
+</div>
+<section id="about" class="contenedor m-jcc pb-60">
+    <div class="contenido m-jcsb m-wrap">
+        <div class="box">
+            <div class="box-contenido bg-white">
+                <div class="box-img">
+                <img src="imagenes/features-icon-1.svg">
+                </div>
+                <h3 class="darkgrey">Premium Quality</h3>
+                <p class="pt-20">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
+                tempor incididunt dolore magna aliqua</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-contenido">
+                <div class="box-img">
+                    <img src="imagenes/features-icon-2.svg">
+                </div>
+                <h3 class="darkgrey">Premium Quality</h3>
+                <p class="pt-20">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
+                tempor incididunt dolore magna aliqua</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-contenido">
+                <div class="box-img">
+                    <img src="imagenes/features-icon-3.svg">
+                </div>
+                <h3 class="darkgrey">Premium Quality</h3>
+                <p class="pt-20">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
+                tempor incididunt dolore magna aliqua</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="our-story" class="contenedor m-jcc pad-100">
+    <div class="contenido m-jcsb m-wrap">
+        <div class="m-100 p-50 pb-50">
+            <div class="ourStory-text m-100 p-90">
+                <h6 class="subtitle">Explore Our Story</h6>
+                <h2>Nothing brings people together like good food</h2>
+                <p class="mb-15">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut 
+                enim ad minim veniam, nostrud consectetur adipiscing elit.
+                </p>
+                <p class="mb-35">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, nostrud consectetur adipiscing elit. 
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+                <a class="btn btn-horange mt-15" href="">Read Our Story </a>
+            </div>
+        </div>
+        <div class=" m-100 p-50">
+            <div class="ourStory-img">
+                <div class="img-back">
+                    <img src="imagenes/about-1.jpg">
+                </div>
+                <div class="img-front">
+                    <img src="imagenes/about-2.jpg">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="menu-list" class="contenedor m-jcc pad-100">
+    <div class="contenido m-columna m-acc">
+        <div class="menu-text tCentrado pb-60">
+            <h6 class="subtitle">Best Selections</h6>
+            <h2>Our Menu List</h2>
+        </div>
+        <div class="flex m-jcc mb-45">
+            <ul class="menu-filter flex m-wrap">
+                <li data-filter="all" class="btn-square btn-horange2">All items</li>
+                <li data-filter="lunch" class="btn-square btn-horange2">Lunch</li>
+                <li data-filter="dinner"  class="btn-square btn-horange2">Dinner</li>
+                <li data-filter="drinks"  class="btn-square btn-horange2">Drinks</li>
+                <li data-filter="dessert"  class="btn-square btn-horange2">Dessert</li>
+            </ul>
+        </div>
+        <div class="filtr-container">
+            <div class="filtr-item bg-white m-45 " data-category="all, dinner" data-sort="All Items">
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Scallop shell pies</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Moules marinière</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Brown shrimp Ranhofer</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Smoky salmon</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div>    
+            </div>
+            <div class="filtr-item bg-white m-45" data-category="all, dinner" data-sort="All Items">
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Onion Rings</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Onion Rings</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Crab Cake Sandwich</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Roast Turkey</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div>    
+            </div>
+            <div class="filtr-item bg-white m-45" data-category="all, dessert, lunch" data-sort="All Items">
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Scallop shell pies</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Moules marinière</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Brown shrimp Ranhofer</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Smoky salmon</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div>    
+            </div>
+            <div class="filtr-item bg-white m-45" data-category="all, lunch, drinks" data-sort="All Items">
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Scallop shell pies</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Moules marinière</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Brown shrimp Ranhofer</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div> 
+                <div class="product flex m-jcsb">
+                    <div class="name-description">
+                        <h5>Smoky salmon</h5>
+                        <p>Our passion for the excellent food</p>
+                    </div>
+                    <span>$12.00</span>
+                </div>               
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="horario-contacto" class="contenedor m-jcc pb-60 pt-60">
+    <div class="contenido m-wrap m-jcsa m-aic">
+        <div class="selector-video flex m-columna m-aic m-jcc">
+            <!--video-lightbox-->
+            <a class="popup-youtube" href="https://www.youtube.com/watch?v=xg7iNd0qkDM">
+                <img src="imagenes/play-button-light.svg">
+            </a>
+            <!--fin video-lightbox-->
+            <h3>Best Place Of Brulee</h3>
+        </div>
+        <div class="caja-horario-contacto flex m-columna m-aic m-jcsb">
+            <div class="contact-info-title">
+                <h3>Make Call For Reservations</h3>
+                <h2>Contact Info & Opening Hours</h2>
+            </div>
+            <div class="store-location">
+                <h3>Store at USA</h3>  
+                <p>Email: demo@exmaple.com</p>  
+                <p>Phone: +080 707 555-321</p>   
+                <p>526 Melrose Street, 11976 New York</p>  
+            </div>
+            <div class="horarios">
+                <h3>Monday to Saturday</h3>
+                <p>9:00 AM - 10:00 PM</p>
+                <p>Closed Sundays</p>     
+            </div>
+        </div>
+    </div>
+</section>
+<section id="offer" class="contenedor m-jcc">
+    <div class="contenido m-wrap m-jcsb m-acc">
+        <div class="offer-content flex m-columna m-jcc m-aifs m-100 p-50">
+            <h6 class="subtitle">Special Offer</h6>
+            <h2>Fast and yummy - A taste you’ll remember</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore 
+                magna aliqua. Ut enim ad minim veniam, nostrud 
+                consectetur adipiscing elit.
+            </p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore 
+                magna aliqua. Ut enim ad minim veniam, nostrud 
+                consectetur adipiscing elit. sed do eiusmod tempor 
+                incididunt ut labore et dolore magna aliqua.
+            </p>
+            <button class="btn btn-horange">Order Now</button>
+        </div>
+        <div class="flex m-100 p-40 pt-20 offer">
+            <img src="imagenes/offer.png">
+        </div>
+    </div>
+</section>
+<section id="photo-gallery" class="contenedor bg-darkgrey m-jcc">
+    <div class="contenido m-columna m-jcc">
+        <div class="titulo-gallery flex m-columna m-aic">
+            <h6 class="subtitle">View Our Place</h6>
+            <h2 class="white">Brulee Gallery</h2>
+        </div>
+        <div class="flex m-wrap m-jcsa m-acc">
+            <div  class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-1.jpg">
+                    <img src="imagenes/gallery-1.jpg">
+                </a>
+            </div>
+            <div  class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-2.jpg">
+                <img src="imagenes/gallery-2.jpg">
+                </a>
+            </div>
+            <div  class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-3.jpg">
+                <img src="imagenes/gallery-3.jpg">
+                </a>
+            </div>
+            <div  class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-4.jpg">
+                <img src="imagenes/gallery-4.jpg">
+                </a>
+            </div>
+            <div class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-5.jpg">
+                <img src="imagenes/gallery-5.jpg">
+                </a>
+            </div>
+            <div class="item-foto photo-gallery-content">
+                <a href="imagenes/gallery-6.jpg">
+                <img src="imagenes/gallery-6.jpg">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="team" class="contenedor m-jcc bg-white">
+    <div class="contenido m-jcsb m-columna">
+        <div class="team-title flex m-columna m-aic mb-35">
+            <h6 class="subtitle">Our Staff</h6>
+            <h2>Expert Chefs</h2>
+        </div>
+        <div class="team-section flex m-wrap m-jcsa">
+            <div class="team-item flex m-columna m-25">
+                <div class="team-image-box">
+                    <img src="imagenes/team-1.jpg">
+                    <div class="rrss">
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="team-info tCentrado m-columna flex">
+                    <h3>Lewis Lucas</h3>
+                    <h5>Executive Head Chef</h5>
+                </div>
+            </div>
+            <div class="team-item flex m-columna m-25">
+                <div class="team-image-box">
+                    <img src="imagenes/team-2.jpg">
+                    <div class="rrss">
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="team-info tCentrado m-columna flex">
+                    <h3>Arturo Fuller</h3>
+                    <h5>Executive Chef</h5>
+                </div>
+            </div>
+            <div class="team-item flex m-columna m-25">
+                <div class="team-image-box">
+                    <img src="imagenes/team-3.jpg">
+                    <div class="rrss">
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="team-info tCentrado m-columna flex">
+                    <h3>Velma Cain</h3>
+                    <h5>Executive Chef</h5>
+                </div>
+            </div>
+            <div class="team-item flex m-columna m-25">
+                <div class="team-image-box">
+                    <img src="imagenes/team-4.jpg">
+                    <div class="rrss">
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a class="rrss-link" href="">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="team-info tCentrado m-columna flex">
+                    <h3>Marc Gibbs</h3>
+                    <h5>Executive Assistant Chef</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="testimonials" class="contenedor m-jcc bg-white">
+    <div class="contenido m-jcsb m-columna">
+        <div class="testimonials-title flex m-columna m-aic mb-35">
+            <h6 class="subtitle">Our Customer Say</h6>
+            <h2>Our Feedback</h2>
+        </div>
+        <div class="box-testimonials">
+            <div class="testimonials-carousel owl-carousel owl-theme">
+
+                <div class="item">
+                    <div class="caja-texto-testimonials">
+                        <img src="imagenes/testimonial-logo-1.png">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut laboredolore magna 
+                            aliqua
+                        </p>
+                        <ul class="puntuacion flex m-jcfs">
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                        </ul>
+                    </div>
+                    <div class="autor-testimonials flex m-jcfs m-aic">
+                        <div class="foto-testimonials">
+                            <img src="imagenes/testimonial-1.jpg">
+                        </div>
+                        <div class="name-testimonial flex m-columna m-jcc">
+                            <h3>Mario Houston</h3>
+                            <h5>Customer</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="caja-texto-testimonials">
+                        <img src="imagenes/testimonial-logo-2.png">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut laboredolore magna 
+                            aliqua
+                        </p>
+                        <ul class="puntuacion flex m-jcfs">
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                        </ul>
+                    </div>
+                    <div class="autor-testimonials flex m-jcfs m-aic">
+                        <div class="foto-testimonials">
+                            <img src="imagenes/testimonial-2.jpg">
+                        </div>
+                        <div class="name-testimonial flex m-columna m-jcc">
+                            <h3>Stanley Tate</h3>
+                            <h5>Customer</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="caja-texto-testimonials">
+                        <img src="imagenes/testimonial-logo-3.png">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut laboredolore magna 
+                            aliqua
+                        </p>
+                        <ul class="puntuacion flex m-jcfs">
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                            <li><i class="fas fa-star"></i></li>
+                        </ul>
+                    </div>
+                    <div class="autor-testimonials flex m-jcfs m-aic">
+                        <div class="foto-testimonials">
+                            <img src="imagenes/testimonial-3.jpg">
+                        </div>
+                        <div class="name-testimonial flex m-columna m-jcc">
+                            <h3>Lana Shelton</h3>
+                            <h5>Customer</h5>
+                        </div>
+                    </div>
+                </div>
+        </div>
+</section>
+<section id="booking" class="contenedor m-jcc">
+    <div class="contenido m-columna m-aic m-jcsb">
+        <div class="texto-booking tCentrado">
+            <h6 class="subtitle">Book A Table</h6>
+            <h2>Make a Reservation</h2>
+        </div>
+        <form id="booking-select" class="form-row flex m-wrap m-jcc p-jcsb m-100">
+            
+            <label for="party-size"></label>
+            <select id="party-size">
+                <option value="party-size" selected>Party Size</option>
+                <option value="1 person">1 Person</option>
+                <option value="2 person">2 Person</option>
+                <option value="3 person">3 Person</option>
+                <option value="4 person">4 Person</option>
+                <option value="5 person">5 Person</option>
+            </select>
+
+            <label for="time"></label>
+            <select id="time">
+                <option value="time" selected>Time</option>
+                <option value="04:00 pm">04:00 pm</option>
+                <option value="04:30 pm">04:30 pm</option>
+                <option value="05:00 pm">05:00 pm</option>
+                <option value="05:30 pm">05:30 pm</option>
+                <option value="06:00 pm">06:00 pm</option>
+            </select>
+
+            <input type="text" placeholder="Booking Date" id="datepicker" class="selector">
+
+            <button class="btn btn-horange"><a href="#booking"></a>Book a Table</button>
+
+        </form>
+    </div>
+</section>
+<section id="blog" class="contenedor m-jcc bg-white">
+    <div class="contenido m-columna">
+        <div class="title-blog mb-45 flex m-jcc">
+            <h2>Blog & Article</h2>
+        </div>
+        <div class="blog-apartados flex m-wrap m-jcsb">
+            <div class="post-box flex m-columna m-aic tCentrado m-100 p-30">
+                <a href="">
+                    <img src="imagenes/blog-1.jpg">
+                </a>
+                <div class="description-post flex m-columna m-aic">
+                <ul class="flex mb-15">
+                    <li>
+                        <a href="" class="post-autor">Autor</a>
+                    </li>
+                    <li>
+                        <a href="" class="post-date">17 June 2022</a>
+                    </li>
+                </ul>
+                <h3 class="mb-15">
+                    <a href="" class="h-orange">Why Meat Quality Matters When Picking Your Turkey </a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                    sed eiusmod tempor incididunt
+                </p>
+                <button class="btn btn-horange">Continue Reading </button>
+            </div>
+            </div>
+            <div class="post-box flex m-columna m-aic tCentrado m-100 p-30">
+                <a href="">
+                    <img src="imagenes/blog-1.jpg">
+                </a>
+                <div class="description-post flex m-columna m-aic">
+                <ul class="flex mb-15">
+                    <li>
+                        <a href="" class="post-autor">Autor</a>
+                    </li>
+                    <li>
+                        <a href="" class="post-date">17 June 2022</a>
+                    </li>
+                </ul>
+                <h3 class="mb-15">
+                    <a href="" class="h-orange">Why Meat Quality Matters When Picking Your Turkey </a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                    sed eiusmod tempor incididunt
+                </p>
+                <button class="btn btn-horange">Continue Reading </button>
+            </div>
+            </div>
+            <div class="post-box flex m-columna m-aic tCentrado m-100 p-30">
+                <a href="">
+                    <img src="imagenes/blog-1.jpg">
+                </a>
+                <div class="description-post flex m-columna m-aic">
+                <ul class="flex mb-15">
+                    <li>
+                        <a href="" class="post-autor">Autor</a>
+                    </li>
+                    <li>
+                        <a href="" class="post-date">17 June 2022</a>
+                    </li>
+                </ul>
+                <h3 class="mb-15">
+                    <a href="" class="h-orange">Why Meat Quality Matters When Picking Your Turkey </a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                    sed eiusmod tempor incididunt
+                </p>
+                <button class="btn btn-horange">Continue Reading </button>
+            </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="partners" class="contenedor m-jcc">
+    <div class="contenido m-columna">
+        <div class="title-partners m-columna flex m-aic mb-45">
+            <h2>Trusted Partners</h2>
+        </div>
+        <div class="partners-carousel owl-carousel owl-themes">
+
+            <div class="item">
+                <img src="imagenes/client-1.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-2.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-3.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-4.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-5.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-6.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-7.jpg">
+            </div>
+            <div class="item">
+                <img src="imagenes/client-8.jpg">
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="contenedor m-jcc bg-darkgrey pad-100">
+    <div class="contenido m-jcsa m-wrap">
+        <div class="footer-box flex m-columna">
+            <a class="pb-20" href="#nav-menu"><img src="imagenes/logo.png"></a>
+            <p class="pb-20">Lorem ipsum dolor sit amet, 
+                consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt 
+                labore et dolore magna aliqua
+            </p>
+
+            <ul class="flex rrss-footer m-jcsb m-80">
+                <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-google-plus-g"></i></a></li>
+            </ul>
+
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Contact Info</h5>
+            <ul class="footer-contact">
+                <li><p class="location">770 East Linden Street New York</p></li>
+                <li><a class="phone" href=""><p>+707 355-633-755</p></a></li>
+                <li><a class="mail" href=""><p>contact-info@example.com</p></a></li>
+            </ul>
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Opening Time</h5>
+            <div class="horario linea-puntos flex m-jcsb">
+                <p>Week days</p>
+                <p>09:00 - 22:00</p>
+            </div>
+            <div class="horario linea-puntos flex m-jcsb">
+                <p>Saturday</p>
+                <p>08:00 - 08:00</p>
+            </div>
+            <div class="horario flex m-jcsb">
+                <p>Sunday</p>
+                <p>Day Off</p>
+            </div>
+        </div>
+        <div class="footer-box flex m-columna">
+            <h5>Subscribe Newsletter</h5>
+            <form action="" enctype="multipart/form-data" name="newsletter-subscription" method="post">
+                <div class="flex m-columna">
+                    <label for="email"></label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <button class="btn btn-horange">Subscribe Now</button>
+                </div>
+            </form>   
+        </div>
+    </div>
+</footer>
+<section id="subfooter" class="contenedor m-jcc">
+    <div class="contenido t-jcsb m-wrap m-jcc">
+        <div class="copyright-box">
+            <p>© 2022 - All Rights Reserved - Designed by <span>Barakah Themes</span></p>
+        </div>
+        <div class="legal-box flex m-jcc p-jcsb">
+            <a class="terminos-condiciones h-orange" href="">Terms & Conditions</a>
+            <a class="privacy-policy h-orange" href="">Privacy Policy</a>
+        </div>
+    </div>
+</section>
+</body>
+</html>
