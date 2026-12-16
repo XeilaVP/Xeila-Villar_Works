@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
         actualizarBotones();
     });
 
-    // Parallax de la galería: desplazamiento vertical de fichas e imágenes.
+    // Galería: desplazamiento vertical de fichas y revelado de imágenes.
     const galeria = document.querySelector("#web-producto-portfolio");
 
     if (galeria && window.gsap && window.ScrollTrigger) {
@@ -130,15 +130,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (document.querySelector("#modal-proyecto[open]")) detenerLenis();
             }
 
-            const desplazamiento = escritorio ? 120 : tablet ? 64 : 32;
-            const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
- 
-            // Las fichas comparten el recorrido de su sección, como en la referencia.
+            const desplazamiento = escritorio ? 160 : tablet ? 100 : 60;
+            const velocidades = [1, -.85, .65, -1, .85, -.6];
+
+            // Cada ficha tiene su propio recorrido para diferenciar la velocidad al pasar por pantalla.
             galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
                 seccion.querySelectorAll("article[data-entrada]").forEach((proyecto, i) => {
                     const velocidad = velocidades[i % velocidades.length];
 
-                    // Limita el recorrido exterior para conservar la separación del grid.
+                    // Recorrido acotado por la separación vertical del grid.
                     const distancia = desplazamiento * velocidad;
 
                     gsap.fromTo(proyecto, {
@@ -147,7 +147,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         y: distancia / 2,
                         ease: "none",
                         scrollTrigger: {
-                            trigger: seccion,
+                            trigger: proyecto,
                             start: "top bottom",
                             end: "bottom top",
                             scrub: lenis ? true : .7
@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     if (!contenedor) return;
 
                     // Revelado de cortina desde el centro, vinculado al scroll.
-                    // La máscara no modifica las transformaciones de los dos parallax.
+                    // La máscara es independiente del desplazamiento exterior.
                     const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
                     const revelado = gsap.timeline({
                         defaults: {duration: 1, ease: "none"},
@@ -170,33 +170,14 @@ document.addEventListener("DOMContentLoaded", () => {
                         }
                     });
                     revelado.fromTo(contenedor, {
-                        clipPath: "inset(45% 20% 45% 20% round 4px)",
+                        clipPath: "inset(45% 20% 45% 20%)",
                         opacity: 0
                     }, {
-                        clipPath: "inset(0% 0% 0% 0% round 4px)",
+                        clipPath: "inset(0% 0% 0% 0%)",
                         opacity: 1
                     }, 0);
                     if (info) revelado.fromTo(info, {opacity: 0}, {opacity: 1}, 0);
 
-                    // Los vídeos tendrán el mismo revelado, pero no parallax interior.
-                    const imagen = contenedor.querySelector("img");
-                    if (!imagen || contenedor.querySelector("video")) return;
-
-                    // Aprovecha toda la altura sobrante sin ampliar la imagen ni mostrar huecos.
-                    const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
-                    gsap.fromTo(imagen, {
-                        y: () => recorrido() / 2
-                    }, {
-                        y: () => -recorrido() / 2,
-                        ease: "none",
-                        scrollTrigger: {
-                            trigger: proyecto,
-                            start: "top 90%",
-                            end: "bottom 15%",
-                            scrub: lenis ? true : .7,
-                            invalidateOnRefresh: true
-                        }
-                    });
                 });
             });
 
