@@ -57,7 +57,7 @@ require __DIR__ . "/includes/head.php";
                 <article class="producto-proyecto" data-entrada="centro">
 
                     <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen" aria-label="Ver Freelance Connect">
-                        <img src="imagenes/producto/freelance-connect/freelance-connect-mockup.png" alt="Freelance Connect">
+                        <img src="imagenes/producto/caso-freelances.png" alt="Freelance Connect">
                     </a>
 
                     <div class="producto-proyecto-info flex m-jcsb m-aic">
@@ -141,7 +141,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="izquierda">
 
                         <a href="webs/kraz.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Kraz">
-                            <img src="imagenes/WEB/KRAZ/mockup-kraz.png" alt="Kraz">
+                            <img src="imagenes/WEB/caso-kraz.png" alt="Kraz">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -159,7 +159,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="derecha">
 
                         <a href="webs/avon.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Avon">
-                            <img src="imagenes/WEB/AVON/avon.png" alt="Avon">
+                            <img src="imagenes/web/caso-avon.png" alt="Avon">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -177,7 +177,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="izquierda">
 
                         <a href="webs/blip.php" class="web-proyecto-imagen"  data-proyecto aria-label="Ver Blip">
-                            <img src="imagenes/WEB/BLIP/blip-mockup.png" alt="Blip">
+                            <img src="imagenes/web/caso-blip.png" alt="Blip">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -195,7 +195,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="centro">
 
                         <a href="webs/esue.php" class="web-proyecto-imagen" data-proyecto  aria-label="Ver Esue">
-                            <img src="imagenes/WEB/ESUE_EBS/esue-mockup.png" alt="Esue">
+                            <img src="imagenes/web/caso-esue.png" alt="Esue">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -213,7 +213,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="derecha">
 
                         <a href="webs/gorlomi.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver GORLOMI">
-                            <img src="imagenes/WEB/GORLOMI/gorlomi-home.png" alt="GORLOMI">
+                            <img src="imagenes/web/caso-gorlomi.png" alt="GORLOMI">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -231,7 +231,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="izquierda">
 
                         <a href="webs/fotografia.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver FOTOGRAFÍA">
-                            <img src="imagenes/WEB/FOTOGRAFIA/fotografia-mockup.png" alt="FOTOGRAFIA">
+                            <img src="imagenes/web/caso-fotografia.png" alt="FOTOGRAFIA">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
@@ -249,7 +249,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="derecha">
 
                         <a href="webs/restaurante.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver RESTAURANTE">
-                            <img src="imagenes/WEB/RESTAURANTE/restaurante-mockup.png" alt="RESTAURANTE">
+                            <img src="imagenes/web/caso-restaurante.png" alt="RESTAURANTE">
                         </a>
 
                         <div class="web-proyecto-info flex m-jcsb m-aic">
