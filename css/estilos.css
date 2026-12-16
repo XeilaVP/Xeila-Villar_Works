@@ -623,9 +623,7 @@ header {
     container-type: inline-size;
     display: flex;
     flex-direction: column;
-    > article{
-        > a{border: 6px solid rgb(255 255 255);}
-    }
+     > a{border: 6px solid #fff;}
 }
 
 .web-proyecto-imagen, .producto-proyecto-imagen {
