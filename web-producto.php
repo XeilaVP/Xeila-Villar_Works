@@ -60,15 +60,12 @@ require __DIR__ . "/includes/head.php";
                         <img src="imagenes/producto/caso-freelances.png" alt="Freelance Connect">
                     </a>
 
-                    <div class="producto-proyecto-info flex m-jcsb m-aic">
+                    <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
-                            <h2>Freelance Connect</h2>
+                            <h2><a href="productos/freelanceConnect.php" aria-label="Ver Freelance Connect">Freelance Connect</a></h2>
                             <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de una plataforma para centralizar la gestión de profesionales freelance.</p>
                         </div>
-                        <a href="productos/freelanceConnect.php" aria-label="Ver Freelance Connect">
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
                     </div>
                 </article>
 
@@ -79,15 +76,12 @@ require __DIR__ . "/includes/head.php";
                         <img src="imagenes/producto/exobrain.png" alt="Exobrain">
                     </a>
 
-                    <div class="producto-proyecto-info flex m-jcsb m-aic">
+                    <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
-                            <h2>Exobrain</h2>
+                            <h2><a href="productos/exobrain.php" data-proyecto aria-label="Ver Exobrain">Exobrain</a></h2>
                             <p class="producto-proyecto-tecnologias">HTML, CSS, JS</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
                         </div>
-                        <a href="productos/exobrain.php" data-proyecto aria-label="Ver Exobrain">
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
                     </div>
                 </article>
                 -->
@@ -99,15 +93,12 @@ require __DIR__ . "/includes/head.php";
                         <img src="imagenes/producto/repo-edit.png" alt="Custom Report">
                     </a>
 
-                    <div class="producto-proyecto-info flex m-jcsb m-aic">
+                    <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
-                            <h2>Custom Report</h2>
+                            <h2><a href="productos/customReport.php" data-proyecto aria-label="Ver Custom Report">Custom Report</a></h2>
                             <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
                             <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
                         </div>
-                        <a href="productos/customReport.php" data-proyecto aria-label="Ver Custom Report">
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
                     </div>
                 </article>
                 -->
@@ -147,15 +138,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-kraz.png" alt="Kraz">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>KRAZ. Ai Solutions</h2>
+                                <h2><a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">KRAZ. Ai Solutions</a></h2>
                                 <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Rediseño y maquetación web.</p>
                             </div>
-                            <a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -166,15 +154,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-avon.png" alt="Avon">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>Avon</h2>
+                                <h2><a href="webs/avon.php" data-proyecto aria-label="Ver Avon">Avon</a></h2>
                                 <p class="web-proyecto-tecnologias">WordPress, CSS</p>
                                 <p class="web-proyecto-descripcion">Diseño y maquetación de landing page en CMS.</p>
                             </div>
-                            <a href="webs/avon.php" data-proyecto aria-label="Ver Avon">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -185,15 +170,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-blip.png" alt="Blip">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>Blip</h2>
+                                <h2><a href="webs/blip.php" data-proyecto aria-label="Ver Blip">Blip</a></h2>
                                 <p class="web-proyecto-tecnologias">WordPress, HTML, CSS, Figma</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo de una landing page para la campaña de paid media de Blip.</p>
                             </div>
-                            <a href="webs/blip.php" data-proyecto aria-label="Ver Blip">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -204,15 +186,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-esue.png" alt="Esue">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>ESUE</h2>
+                                <h2><a href="webs/esue.php" data-proyecto aria-label="Ver Esue">ESUE</a></h2>
                                 <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
-                            <a href="webs/esue.php" data-proyecto aria-label="Ver Esue">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -223,15 +202,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-gorlomi.png" alt="GORLOMI">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>Gorlomi</h2>
+                                <h2><a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">Gorlomi</a></h2>
                                 <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
-                            <a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -242,15 +218,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/web/caso-fotografia.png" alt="FOTOGRAFIA">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>Fotografía</h2>
+                                <h2><a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
                                 <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
-                            <a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
     
@@ -261,15 +234,12 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/WEB/caso-restaurante.png" alt="RESTAURANTE">
                         </a>
 
-                        <div class="web-proyecto-info flex m-jcsb m-aic">
+                        <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2>Restaurante</h2>
+                                <h2><a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">Restaurante</a></h2>
                                 <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
                             </div>
-                            <a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </a>
                         </div>
                     </article>
 

@@ -619,51 +619,18 @@ header {
     max-height: 66.6667cqi;
     overflow: hidden;
     margin-bottom: 12px;
-    border-radius: 4px;
     flex-shrink: 0;
     img, video {
         display: block;
         width: 100%;
         height: auto;
         flex-shrink: 0;
-        border-radius: 2px;
     }
 }
 
 /* Información del proyecto */
 .web-proyecto-info, .producto-proyecto-info {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: start;
-    gap: 8px;
-    
-    > a {
-        color: #BD802C;
-        text-decoration: none;
-        flex-shrink: 0;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 30px;
-        min-height: 30px;
-        align-self: start;
-        transition: transform .3s ease;
-
-        > i {
-            display: none;
-        }
-
-        &::before {
-            content: "";
-            display: block;
-            width: 19px;
-            height: 19px;
-            background: currentColor;
-            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M4 28L28 4 M10 4H28V22'/%3E%3C/svg%3E") center / contain no-repeat;
-        }
-
-        &:hover {transform: translate(3px, -3px);}
-    }
+    min-width: 0;
 }
 .web-proyecto-cabecera, .producto-proyecto-cabecera {
     min-width: 0;
@@ -678,6 +645,22 @@ header {
         line-height: 1.3;
         letter-spacing: -.02em;
         margin: 0;
+        a {
+            color: inherit;
+            text-decoration: none;
+            &::after {
+                content: "";
+                display: inline-block;
+                width: .9em;
+                height: .9em;
+                margin-left: .4em;
+                vertical-align: -.03em;
+                background: #BD802C;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M4 28L28 4 M10 4H28V22'/%3E%3C/svg%3E") center / contain no-repeat;
+                transition: transform .3s ease;
+            }
+            &:hover::after, &:focus-visible::after {transform: translate(2px, -2px);}
+        }
     }
     .web-proyecto-tecnologias, .producto-proyecto-tecnologias {
         font-size: 13px;
@@ -2768,10 +2751,6 @@ footer {
         }
     }
     .web-proyecto-imagen, .producto-proyecto-imagen {margin-bottom: 10px;}
-    .web-proyecto-info, .producto-proyecto-info {
-        gap: 5px;
-        > a {width: 28px; min-height: 28px;}
-    }
     .web-proyecto-cabecera, .producto-proyecto-cabecera {
         grid-template-columns: minmax(0, 1fr);
         row-gap: 5px;
