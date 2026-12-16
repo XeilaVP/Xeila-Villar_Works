@@ -607,13 +607,12 @@ header {
     container-type: inline-size;
     display: flex;
     flex-direction: column;
-     > a{border: 6px solid #fff;}
 }
 
 .web-proyecto-imagen, .producto-proyecto-imagen {
     order: -1;
     display: flex;
-    align-items: center;
+    align-items: top;
     width: 100%;
     /* Marco de hasta 3:2; si la imagen es más baja, conserva su altura real. */
     max-height: 66.6667cqi;
@@ -623,7 +622,7 @@ header {
     img, video {
         display: block;
         width: 100%;
-        height: auto;
+        height: 100%;
         flex-shrink: 0;
     }
 }
