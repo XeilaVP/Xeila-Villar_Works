@@ -130,10 +130,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (document.querySelector("#modal-proyecto[open]")) detenerLenis();
             }
 
-            const movimiento = escritorio ? 500 : tablet ? 240 : 180;
             const desplazamiento = escritorio ? 120 : tablet ? 64 : 32;
             const velocidades = [.95, -.65, -1, .6, -1, 1, -1];
-            const profundidad = .25;
  
             // Las fichas comparten el recorrido de su sección, como en la referencia.
             galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
@@ -160,27 +158,27 @@ document.addEventListener("DOMContentLoaded", () => {
                     const imagen = contenedor?.querySelector("img");
                     if (!imagen) return;
 
-                    // Entrada de la imagen independiente del parallax de la ficha y su contenido.
-                    gsap.fromTo(contenedor, {
-                        y: 20,
+                    // Entrada conjunta de imagen y texto, sin interferir con el parallax exterior.
+                    const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
+                    const elementos = [contenedor, info].filter(Boolean);
+
+                    gsap.fromTo(elementos, {
+                        y: escritorio || tablet ? 60 : 30,
                         opacity: 0
                     }, {
                         y: 0,
                         opacity: 1,
-                        duration: 1.4,
+                        duration: 1.2,
                         ease: "power2.out",
                         scrollTrigger: {
                             trigger: proyecto,
-                            start: "top 95%",
+                            start: "top 85%",
                             once: true
                         }
                     });
 
-                    // Recorre únicamente la altura real que sobresale del marco.
-                    const recorrido = () => Math.min(
-                        Math.max(0, imagen.offsetHeight - contenedor.clientHeight),
-                        Math.abs(movimiento * velocidad * profundidad)
-                    );
+                    // Aprovecha toda la altura sobrante sin ampliar la imagen ni mostrar huecos.
+                    const recorrido = () => Math.max(0, imagen.offsetHeight - contenedor.clientHeight);
                     gsap.fromTo(imagen, {
                         y: () => recorrido() / 2
                     }, {
@@ -188,8 +186,8 @@ document.addEventListener("DOMContentLoaded", () => {
                         ease: "none",
                         scrollTrigger: {
                             trigger: proyecto,
-                            start: "top bottom",
-                            end: "bottom top",
+                            start: "top 90%",
+                            end: "bottom 15%",
                             scrub: lenis ? true : .7,
                             invalidateOnRefresh: true
                         }
