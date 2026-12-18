@@ -39,6 +39,9 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap"
           rel="stylesheet">
 
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@1,2&amp;display=swap"
+          rel="stylesheet">
+
     <!-- JAVASCRIPT -->
     <script src="/js/jquery-3.6.1.min.js"></script>
     <script src="/js/jquery.nav.js"></script>
