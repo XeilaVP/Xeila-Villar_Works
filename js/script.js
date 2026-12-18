@@ -130,27 +130,38 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (document.querySelector("#modal-proyecto[open]")) detenerLenis();
             }
 
-            const desplazamiento = escritorio ? 160 : tablet ? 100 : 60;
-            const velocidades = [1, -.85, .65, -1, .85, -.6];
+            const desplazamiento = escritorio ? 320 : tablet ? 220 : 180;
+            const velocidades = [1, -.85, .55, -1, .8, -.5];
 
-            // Cada ficha tiene su propio recorrido para diferenciar la velocidad al pasar por pantalla.
+            // Cada ficha sube a una velocidad distinta respecto al scroll.
             galeria.querySelectorAll(".producto-proyectos, .web-proyectos").forEach(seccion => {
+                const esProducto = seccion.classList.contains("producto-proyectos");
+
+                // Acotar el recorrido para mantener separación entre fichas.
+                const distanciaMaxima = () => {
+                    const separacion = parseFloat(getComputedStyle(seccion).rowGap);
+                    return Math.min(
+                        esProducto ? desplazamiento / 2 : desplazamiento,
+                        Number.isFinite(separacion) ? Math.max(0, separacion - 24) : desplazamiento,
+                        window.innerHeight * .42
+                    );
+                };
+
                 seccion.querySelectorAll("article[data-entrada]").forEach((proyecto, i) => {
                     const velocidad = velocidades[i % velocidades.length];
-
-                    // Recorrido acotado por la separación vertical del grid.
-                    const distancia = desplazamiento * velocidad;
+                    const distancia = () => distanciaMaxima() * velocidad;
 
                     gsap.fromTo(proyecto, {
-                        y: -distancia / 2
+                        y: () => -distancia() / 2
                     }, {
-                        y: distancia / 2,
+                        y: () => distancia() / 2,
                         ease: "none",
                         scrollTrigger: {
                             trigger: proyecto,
-                            start: "top bottom",
-                            end: "bottom top",
-                            scrub: lenis ? true : .7
+                            start: "center 80%",
+                            end: "center 20%",
+                            scrub: velocidad > 0 ? 1.4 : .7,
+                            invalidateOnRefresh: true
                         }
                     });
 
