@@ -13,7 +13,7 @@
             <span>Prototipado</span>
         </p>
         <div class="proyecto-detalle-texto">
-            <h2>Una identidad digital alineada con su posicionamiento.</h2>
+            <h2>De web estática a canal estratégico: un site diseñado para informar y convertir.</h2>
             <p>Rediseño integral y maquetación de la web corporativa de KRAZ, adaptando las nuevas directrices de marca de 2025 al entorno digital y reforzando su identidad como consultora especializada en inteligencia artificial y datos.</p>
         </div>
     </header>
