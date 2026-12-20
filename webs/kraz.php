@@ -78,6 +78,16 @@
             <p>El lenguaje visual de la marca se traduce en decisiones de diseño que facilitan la lectura, 
                 orientan la atención y hacen más accesibles los contenidos técnicos.</p>
         </div>
+        <div class="proyecto-detalle-claves flex m-wrap">
+            <div>
+                <h4>Organización y legibilidad</h4>
+                <p>La información se reorganizó mediante tarjetas, iconografía vinculada al sector tecnológico y bloques de contenido visualmente diferenciados. La jerarquía tipográfica y el uso estratégico del color permiten dirigir la atención hacia los mensajes clave, las soluciones y las llamadas a la acción, reduciendo el esfuerzo de lectura.</p>
+            </div>
+            <div>
+                <h4>Interacción y dinamismo</h4>
+                <p>La incorporación de animaciones, microinteracciones y recursos audiovisuales favorece una presentación progresiva de la información. El movimiento se utiliza como recurso funcional para guiar la mirada y mantener el interés del usuario sin interferir en la lectura.</p>
+            </div>
+        </div>
         <figure>
             <img src="/imagenes/placeholder.svg" alt="" data-ampliar loading="lazy">
         </figure>
