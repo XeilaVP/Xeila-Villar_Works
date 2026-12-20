@@ -2737,7 +2737,7 @@ footer {
             > article:nth-of-type(n) {
                 grid-column: auto;
                 margin-top: 0;
-                width: 65%;
+                width: 75%;
                 justify-self: start;
             }
             > article:nth-of-type(even) {justify-self: end;}
