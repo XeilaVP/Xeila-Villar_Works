@@ -54,7 +54,7 @@ require __DIR__ . "/includes/head.php";
             <section id="proyectos-producto" class="producto-proyectos flex m-wrap m-jcc m-aifs m-100">
 
                 <!-- PROYECTO FREELANCE CONNECT -->
-                <article class="producto-proyecto m-70 t-75 p-45" data-entrada="centro">
+                <article class="producto-proyecto m-80 t-65 p-50" data-entrada="centro">
 
                     <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen m-aic" aria-label="Ver Freelance Connect">
                         <img src="imagenes/producto/caso-freelances.png" alt="Freelance Connect">
