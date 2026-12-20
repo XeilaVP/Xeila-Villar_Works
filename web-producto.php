@@ -51,12 +51,12 @@ require __DIR__ . "/includes/head.php";
 
 
             <!-- PROYECTO DE PRODUCTO DESTACADO -->
-            <section id="proyectos-producto" class="producto-proyectos">
+            <section id="proyectos-producto" class="producto-proyectos flex m-wrap m-jcc m-aifs m-100">
 
                 <!-- PROYECTO FREELANCE CONNECT -->
-                <article class="producto-proyecto" data-entrada="centro">
+                <article class="producto-proyecto m-70 t-75 p-45" data-entrada="centro">
 
-                    <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen" aria-label="Ver Freelance Connect">
+                    <a href="productos/freelanceConnect.php" class="producto-proyecto-imagen m-aic" aria-label="Ver Freelance Connect">
                         <img src="imagenes/producto/caso-freelances.png" alt="Freelance Connect">
                     </a>
 
@@ -69,9 +69,9 @@ require __DIR__ . "/includes/head.php";
                 </article>
 
                 <!-- PROYECTO EXOBRAIN
-                <article class="producto-proyecto t-40">
+                <article class="producto-proyecto m-70 t-40 p-40">
 
-                    <a href="productos/exobrain.php" class="producto-proyecto-imagen" aria-label="Ver Exobrain">
+                    <a href="productos/exobrain.php" class="producto-proyecto-imagen m-aic" aria-label="Ver Exobrain">
                         <img src="imagenes/producto/exobrain.png" alt="Exobrain">
                     </a>
 
@@ -85,9 +85,9 @@ require __DIR__ . "/includes/head.php";
                 -->
 
                 <!-- PROYECTO REPORT
-                <article class="producto-proyecto t-40">
+                <article class="producto-proyecto m-70 t-40 p-40">
 
-                    <a href="productos/customReport.php" class="producto-proyecto-imagen" data-proyecto aria-label="Ver Custom Report">
+                    <a href="productos/customReport.php" class="producto-proyecto-imagen m-aic" data-proyecto aria-label="Ver Custom Report">
                         <img src="imagenes/producto/repo-edit.png" alt="Custom Report">
                     </a>
 
@@ -118,12 +118,12 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </div>
 
-                <div class="web-proyectos">
+                <div class="web-proyectos flex m-wrap m-jcsb m-aifs m-100">
 
                     <!-- PROYECTO KRAZ -->
-                    <article class="web-proyecto" data-entrada="izquierda">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/kraz.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Kraz">
+                        <a href="webs/kraz.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Kraz">
                             <img src="imagenes/WEB/caso-kraz.png" alt="Kraz">
                         </a>
 
@@ -136,9 +136,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO AVON -->
-                    <article class="web-proyecto" data-entrada="derecha">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="webs/avon.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver Avon">
+                        <a href="webs/avon.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Avon">
                             <img src="imagenes/WEB/caso-avon.png" alt="Avon">
                         </a>
 
@@ -151,9 +151,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
 
                     <!-- PROYECTO blip -->
-                    <article class="web-proyecto" data-entrada="derecha">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="webs/bizumeria.php" class="web-proyecto-imagen"  data-proyecto aria-label="Ver Bizumería">
+                        <a href="webs/bizumeria.php" class="web-proyecto-imagen m-aifs"  data-proyecto aria-label="Ver Bizumería">
                             <img src="imagenes/WEB/caso-bizumeria.png" alt="Bizumería">
                         </a>
 
@@ -166,9 +166,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
 
                     <!-- PROYECTO blip -->
-                    <article class="web-proyecto" data-entrada="izquierda">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/blip.php" class="web-proyecto-imagen"  data-proyecto aria-label="Ver Blip">
+                        <a href="webs/blip.php" class="web-proyecto-imagen m-aifs"  data-proyecto aria-label="Ver Blip">
                             <img src="imagenes/WEB/caso-blip.png" alt="Blip">
                         </a>
 
@@ -181,9 +181,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO esue -->
-                    <article class="web-proyecto" data-entrada="centro">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="centro">
 
-                        <a href="webs/esue.php" class="web-proyecto-imagen" data-proyecto  aria-label="Ver Esue">
+                        <a href="webs/esue.php" class="web-proyecto-imagen m-aic" data-proyecto  aria-label="Ver Esue">
                             <img src="imagenes/WEB/caso-esue.png" alt="Esue">
                         </a>
 
@@ -196,9 +196,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO gorlomi -->
-                    <article class="web-proyecto" data-entrada="derecha">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="webs/gorlomi.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver GORLOMI">
+                        <a href="webs/gorlomi.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver GORLOMI">
                             <img src="imagenes/WEB/caso-gorlomi.png" alt="GORLOMI">
                         </a>
 
@@ -211,10 +211,10 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO fotografía -->
-                    <article class="web-proyecto" data-entrada="izquierda">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/fotografia.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver FOTOGRAFÍA">
-                            <video src="imagenes/WEB/caso-fotografía-optimizado.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
+                        <a href="webs/fotografia.php" class="web-proyecto-imagen m-aic" data-proyecto aria-label="Ver FOTOGRAFÍA">
+                            <video src="imagenes/WEB/caso-fotografia-optimizado.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
                         </a>
 
                         <div class="web-proyecto-info">
@@ -226,9 +226,9 @@ require __DIR__ . "/includes/head.php";
                     </article>
     
                     <!-- PROYECTO restaurante -->
-                    <article class="web-proyecto" data-entrada="derecha">
+                    <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="/webs/restaurante/Index.html" target="_blank" class="web-proyecto-imagen" rel="noopener" aria-label="Ver RESTAURANTE">
+                        <a href="/webs/restaurante/Index.html" target="_blank" class="web-proyecto-imagen m-aifs" rel="noopener" aria-label="Ver RESTAURANTE">
                             <img src="imagenes/WEB/caso-restaurante.png" alt="RESTAURANTE">
                         </a>
 
