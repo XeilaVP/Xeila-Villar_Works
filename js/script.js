@@ -157,24 +157,25 @@ document.addEventListener("DOMContentLoaded", () => {
                     const contenedor = proyecto.querySelector(".web-proyecto-imagen, .producto-proyecto-imagen");
                     if (!contenedor) return;
 
-                    // Revelado de cortina desde el centro, vinculado al scroll.
+                    // Revelado de cortina desde el centro, de desenfoque a nitidez.
                     // La máscara es independiente del desplazamiento exterior.
                     const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
+                    const desenfoque = escritorio ? 16 : 12;
                     const revelado = gsap.timeline({
-                        defaults: {duration: 1, ease: "none"},
+                        defaults: {duration: 1, ease: "power1.inOut"},
                         scrollTrigger: {
                             trigger: proyecto,
-                            start: "top 90%",
-                            end: "center center",
-                            scrub: lenis ? true : .7
+                            start: "top bottom",
+                            end: "center 35%",
+                            scrub: 1.2
                         }
                     });
                     revelado.fromTo(contenedor, {
-                        clipPath: "inset(45% 20% 45% 20%)",
-                        opacity: 0
+                        clipPath: "inset(50% 20% 50% 20%)",
+                        filter: `blur(${desenfoque}px)`
                     }, {
                         clipPath: "inset(0% 0% 0% 0%)",
-                        opacity: 1
+                        filter: "blur(0px)"
                     }, 0);
                     if (info) revelado.fromTo(info, {opacity: 0}, {opacity: 1}, 0);
 
