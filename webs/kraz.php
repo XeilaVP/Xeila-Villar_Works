@@ -4,17 +4,17 @@
     <header class="proyecto-detalle-cabecera m-100 m-columna">
         <div class="flex m-jcsb">
             <span>CASO DE ESTUDIO / 02</span>
-            <span>VIKO GROUP · DISEÑO WEB</span>
+            <span>VIKO</span>
         </div>
-        <h1 data-aos="fade-right" data-aos-duration="1600">KRAZ<em>Lorem ipsum</em></h1>
+        <h1 data-aos="fade-right" data-aos-duration="1600">KRAZ<em>AI Solutions</em></h1>
         <p>
-            <span>Lorem ipsum</span>
-            <span>Lorem ipsum</span>
-            <span>Lorem ipsum</span>
+            <span>Rediseño web</span>
+            <span>UX/UI</span>
+            <span>Prototipado</span>
         </p>
         <div class="proyecto-detalle-texto">
-            <h2>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <h2>Una identidad digital alineada con su posicionamiento.</h2>
+            <p>Rediseño integral y maquetación de la web corporativa de KRAZ, adaptando las nuevas directrices de marca de 2025 al entorno digital y reforzando su identidad como consultora especializada en inteligencia artificial y datos.</p>
         </div>
     </header>
 
@@ -23,25 +23,25 @@
         <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
         <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="400">
             <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Diseño UX/UI y maquetación web</p>
         </div>
         <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="600">
             <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Web corporativa completa</p>
         </div>
         <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="800">
             <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Figma, WordPress, Divi, Css</p>
         </div>
         <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="1000">
-            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Año</h4>
+            <p>2025</p>
         </div>
         <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
     </div>
     
     <section class="proyecto-detalle-imagen flex m-jcc m-columna t-fila" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
-        <img src="/imagenes/placeholder.svg"
+        <img src="/imagenes/web/kraz/mockup-kraz.png"
         class="m-90 t-70"
         alt="" data-ampliar>
     </section>
@@ -49,52 +49,52 @@
     <!-- 01 · BRIEF: patrón de dos columnas existente -->
     <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
         <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-            <h2>01 / Brief · El punto de partida</h2>
-            <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <h2>01 / El punto de partida</h2>
+            <h3>Simplificar <em>y gerarquizar.</em></h3>
+            <p>La renovación de esta identidad digital necesitaba poner 
+                el foco en la comprensión de la información y fluidez de lectura del usuario.</p>
         </div>
         <div class="flex m-jcsa t-fila m-columna">
             <div class="column1">
             <h3><i class="fa-solid fa-magnifying-glass"></i> Contexto</h3>
-                    <h4>Lorem ipsum.</h4>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <h4>Una web con elevada densidad de contenido.</h4>
+                    <p>La web anterior presentaba una elevada carga de texto y un lenguaje altamente especializado, lo que dificultaba la lectura y la comprensión de la propuesta de valor de KRAZ.</p>
             </div>
             <div class="column2">
-            <h3><i class="fa-solid fa-file-circle-exclamation"></i> El problema</h3>
-                <h4>Lorem ipsum.</h4>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <h3><i class="fa-solid fa-file-circle-exclamation"></i> El Reto</h3>
+                <h4>LUna lectura más clara e intuitiva.</h4>
+                <p>Era necesario adaptar la web a la nueva identidad de marca y reorganizar la información para facilitar su comprensión, mejorar la lectura en diagonal y reducir la fatiga cognitiva.</p>
             </div>
         </div>
         <h5>* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</h5>
         
     </section>
 
-     <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
+    <!-- 03- MAPA: bloque visual reutilizable a ancho completo -->
+    <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
+        <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
+            <h2>03 / Diseño de la interfaz</h2>
+            <h3>Una jerarquía visual<em> al servicio del contenido.</em></h3>
+            <p>El lenguaje visual de la marca se traduce en decisiones de diseño que facilitan la lectura, 
+                orientan la atención y hacen más accesibles los contenidos técnicos.</p>
+        </div>
+        <figure>
+            <img src="/imagenes/placeholder.svg" alt="" data-ampliar loading="lazy">
+        </figure>
+    </section>
+
+     <!-- 04 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
     <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
         <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-            <h2>02 / La solución</h2>
-            <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <h2>04 / Implementación</h2>
+            <h3>Una identidad común<em> para toda la web.</em></h3>
+            <p>La propuesta visual se trasladó al conjunto de la web 
+                corporativa mediante su maquetación en WordPress, adaptando los componentes a las necesidades 
+                de comunicación de cada página.</p>
         </div>
 
         <div class="carrusel proyecto-detalle-visor-panel">
             <div class="carrusel-pista">
-                <figure class="proyecto-carrusel-slide">
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                </figure>
-                <figure class="proyecto-carrusel-slide">
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                </figure>
-                <figure class="proyecto-carrusel-slide">
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                </figure>
-                <figure class="proyecto-carrusel-slide">
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                </figure>
-                <figure class="proyecto-carrusel-slide">
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                </figure>
                 <figure class="proyecto-carrusel-slide">
                     <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
                 </figure>
@@ -114,38 +114,18 @@
 
                 <div class="proyecto-carrusel-textos">
                     <div class="proyecto-carrusel-texto" data-slide-texto="0">
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <h3>Casos de éxito.</h3>
+                        <p>Presentación visual de proyectos y soluciones aplicadas a distintos sectores, 
+                            con módulos que relacionan cada caso con su cliente y su aplicación de negocio.</p>
                     </div>
                     <div class="proyecto-carrusel-texto" data-slide-texto="1" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <h3>Sobre KRAZ.</h3>
+                        <p>Diseño editorial orientado a comunicar la trayectoria, las personas 
+                            y el contexto de la compañía, con bloques que establecen una lectura clara del contenido.</p>
                     </div>
                     <div class="proyecto-carrusel-texto" data-slide-texto="2" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
-                    <div class="proyecto-carrusel-texto" data-slide-texto="3" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
-                    <div class="proyecto-carrusel-texto" data-slide-texto="4" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
-                    <div class="proyecto-carrusel-texto" data-slide-texto="5" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
-                    <div class="proyecto-carrusel-texto" data-slide-texto="6" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
-                    <div class="proyecto-carrusel-texto" data-slide-texto="7" hidden>
-                        <h3>Lorem ipsum.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <h3>Pilares.</h3>
+                        <p>Composición modular que alterna texto e imagen para hacer visibles los valores de la consultora y facilitar la lectura de la información.</p>
                     </div>
                 </div>
 
@@ -162,112 +142,6 @@
         </div>
     </section>
 
-    <!-- 03 · EL PROYECTO: puntos interactivos -->
-    <section class="proyecto-detalle-numerado flex m-jcsb m-columna t-fila" data-puntos-grupo data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
-        <div class="text proyecto-detalle-encabezado" id="encabezado-producto" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-            <h2>03 / El proyecto</h2>
-            <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        </div>
-        <div class="proyecto-detalle-visual">
-            <div class="imagen-interactiva">
-                <img src="/imagenes/placeholder.svg" alt="" data-ampliar>
-                    <button type="button" class="punto-interactivo" style="left: 70%; top: 15%" data-punto="1" aria-label="Punto 1">1</button>
-                    <button type="button" class="punto-interactivo" style="left: 35%; top: 25%" data-punto="2" aria-label="Punto 2">2</button>
-                    <button type="button" class="punto-interactivo" style="left: 70%; top: 35%" data-punto="3" aria-label="Punto 3">3</button>
-                    <button type="button" class="punto-interactivo" style="left: 15%; top: 50%" data-punto="4" aria-label="Punto 4">4</button>
-                    <button type="button" class="punto-interactivo" style="left: 40%; bottom: 30%" data-punto="5" aria-label="Punto 5">5</button>
-                    <button type="button" class="punto-interactivo" style="left: 44%; bottom: 15%" data-punto="6" aria-label="Punto 6">6</button>
-            </div>
-        </div>
-        <div class="proyecto-detalle-puntos">
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="1" aria-expanded="false" aria-controls="detalle-punto-1">
-                        <span class="proyecto-punto-numero">01</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-1">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="2" aria-expanded="false" aria-controls="detalle-punto-2">
-                        <span class="proyecto-punto-numero">02</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-2">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="3" aria-expanded="false" aria-controls="detalle-punto-3">
-                        <span class="proyecto-punto-numero">03</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-3">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="4" aria-expanded="false" aria-controls="detalle-punto-4">
-                        <span class="proyecto-punto-numero">04</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-4">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="5" aria-expanded="false" aria-controls="detalle-punto-5">
-                        <span class="proyecto-punto-numero">05</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-5">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-            <div class="proyecto-punto">
-                <h4>
-                    <button type="button" class="proyecto-punto-texto" data-punto="6" aria-expanded="false" aria-controls="detalle-punto-6">
-                        <span class="proyecto-punto-numero">06</span>
-                        Lorem ipsum.
-                    </button>
-                </h4>
-                <div id="detalle-punto-6">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
-    <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
-        <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-            <h2>04 / Arquitectura funcional</h2>
-            <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        </div>
-        <figure>
-            <img src="/imagenes/placeholder.svg" alt="" data-ampliar loading="lazy">
-        </figure>
-    </section>
-    
     <!-- 05 · CASO DE USO: bloque oscuro existente, a ancho completo -->
     <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic" data-aos="zoom-in" data-aos-offset="0" data-aos-duration="1800">   
         <div class="proyecto-detalle-flujo contenido">
@@ -300,51 +174,6 @@
         </div>
     </section>
 
-    <!-- 06 · TESTING Y EVOLUCIÓN -->
-    <section class="proyecto-detalle-tarjetas proyecto-detalle-texto-2columnas proyecto-detalle-validacion flex m-columna m-90 t-70 p-90" data-validacion data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
-        <!-- Encabezado editorial común -->
-        <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-            <h2>06 / Testing y evolución</h2>
-            <h3>Lorem ipsum <em>dolor sit amet.</em></h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        </div>
-
-        <!-- GALERÍA DE TESTING -->
-        <div class="proyecto-validacion-principal">
-            <div class="proyecto-detalle-galeria column1 flex m-columna m-jcc m-aic" data-galeria>
-                <img src="/imagenes/placeholder.svg"
-                     alt=""
-                     data-galeria-imagen data-ampliar loading="lazy">
-                <div class="galeria-opciones flex m-jcc">
-                    <button type="button" class="galeria-opcion"
-                            data-imagen="/imagenes/placeholder.svg"
-                            data-alt="">Lorem ipsum</button>
-                    <button type="button" class="galeria-opcion"
-                            data-imagen="/imagenes/placeholder.svg"
-                            data-alt="">Lorem ipsum</button>
-                    <button type="button" class="galeria-opcion"
-                            data-imagen="/imagenes/placeholder.svg"
-                            data-alt="">Lorem ipsum</button>
-                    <button type="button" class="galeria-opcion"
-                            data-imagen="/imagenes/placeholder.svg"
-                            data-alt=""
-                            aria-current="true">Lorem ipsum</button>
-                    <button type="button" class="galeria-opcion"
-                            data-imagen="/imagenes/placeholder.svg"
-                            data-alt="">Lorem ipsum</button>
-                </div>
-            </div>
-
-            <div class="proyecto-validacion-panel column2">
-                <div>
-                    <h3><i class="fa-solid fa-wrench"></i> VALIDACIÓN</h3>
-                    <h4>Lorem ipsum.</h4>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                </div>
-            </div>
-        </div>
-    </section>
     <!-- 07 · CONCLUSIONES -->
     <section class="proyecto-detalle-text contenedor bg-grey">
         <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
