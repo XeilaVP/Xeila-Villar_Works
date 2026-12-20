@@ -106,14 +106,6 @@ require __DIR__ . "/includes/head.php";
             <section id="web" class="web-seccion">
 
                 <div class="web-intro">
-                    <h2 class="web-superior">02 / WEB &amp; UX/UI</h2>
-
-                    <p>
-                        Diseño y desarrollo experiencias web que combinan identidad visual, 
-                        usabilidad y funcionalidad. Desde la creación de interfaces orientadas 
-                        a reforzar la identidad de marca, captar leads o generar conversiones, 
-                        hasta su implementación y adaptación a distintos dispositivos.
-                    </p>
 
                     <div class="web-categorias flex m-aic">
                         <div class="web-categorias-lista flex m-aic">
