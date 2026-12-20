@@ -63,8 +63,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
                             <h2><a href="productos/freelanceConnect.php" aria-label="Ver Freelance Connect">Freelance Connect</a></h2>
-                            <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
-                            <p class="producto-proyecto-descripcion">Diseño y desarrollo de una plataforma para centralizar la gestión de profesionales freelance.</p>
+                            <p class="producto-proyecto-descripcion">Producto. UX/UI, desarrollo</p>
                         </div>
                     </div>
                 </article>
@@ -79,8 +78,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
                             <h2><a href="productos/exobrain.php" data-proyecto aria-label="Ver Exobrain">Exobrain</a></h2>
-                            <p class="producto-proyecto-tecnologias">HTML, CSS, JS</p>
-                            <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
+                            <p class="producto-proyecto-descripcion">Producto. Diseño, desarrollo</p>
                         </div>
                     </div>
                 </article>
@@ -96,8 +94,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="producto-proyecto-info">
                         <div class="producto-proyecto-cabecera">
                             <h2><a href="productos/customReport.php" data-proyecto aria-label="Ver Custom Report">Custom Report</a></h2>
-                            <p class="producto-proyecto-tecnologias">Lovable, React, CSS, TypeScript</p>
-                            <p class="producto-proyecto-descripcion">Diseño y desarrollo de producto digital.</p>
+                            <p class="producto-proyecto-descripcion">Producto. Diseño, desarrollo</p>
                         </div>
                     </div>
                 </article>
@@ -140,9 +137,8 @@ require __DIR__ . "/includes/head.php";
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">KRAZ. Ai Solutions</a></h2>
-                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
-                                <p class="web-proyecto-descripcion">Rediseño y maquetación web.</p>
+                                <h2><a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">KRAZ</a></h2>
+                                <p class="web-proyecto-descripcion">Web. Rediseño, maquetación</p>
                             </div>
                         </div>
                     </article>
@@ -157,8 +153,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/avon.php" data-proyecto aria-label="Ver Avon">Avon</a></h2>
-                                <p class="web-proyecto-tecnologias">WordPress, CSS</p>
-                                <p class="web-proyecto-descripcion">Diseño y maquetación de landing page en CMS.</p>
+                                <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
                     </article>
@@ -173,8 +168,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/blip.php" data-proyecto aria-label="Ver Blip">Blip</a></h2>
-                                <p class="web-proyecto-tecnologias">WordPress, HTML, CSS, Figma</p>
-                                <p class="web-proyecto-descripcion">Diseño y desarrollo de una landing page para la campaña de paid media de Blip.</p>
+                                <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
                     </article>
@@ -189,8 +183,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/esue.php" data-proyecto aria-label="Ver Esue">ESUE</a></h2>
-                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
-                                <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
+                                <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
                     </article>
@@ -205,8 +198,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">Gorlomi</a></h2>
-                                <p class="web-proyecto-tecnologias">React, CSS, TypeScript</p>
-                                <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
+                                <p class="web-proyecto-descripcion">Web. Diseño, desarrollo</p>
                             </div>
                         </div>
                     </article>
@@ -221,8 +213,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
-                                <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
-                                <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
+                                <p class="web-proyecto-descripcion">Web. Desarrollo</p>
                             </div>
                         </div>
                     </article>
@@ -237,8 +228,7 @@ require __DIR__ . "/includes/head.php";
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
                                 <h2><a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">Restaurante</a></h2>
-                                <p class="web-proyecto-tecnologias">HTML, CSS, JS</p>
-                                <p class="web-proyecto-descripcion">Diseño y desarrollo.</p>
+                                <p class="web-proyecto-descripcion">Web. Desarrollo</p>
                             </div>
                         </div>
                     </article>
