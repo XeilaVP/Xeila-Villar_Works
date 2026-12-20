@@ -53,9 +53,8 @@ p {
 }
 
 .noto-font {
-    font-family: "Noto Sans Display", serif;
     font-weight: 400;
-    font-style: italic;
+    font-style: normal;
     font-size: 110%;
 }
 strong, b { font-weight: 500; }
@@ -908,8 +907,6 @@ footer {
         &::before { transform: translateX(-100%); }
 
         h2 {
-            font-family: "Noto Serif Display", serif;
-            font-style: italic;
             font-weight: 400;
         }
 
@@ -1162,8 +1159,7 @@ footer {
     }
     em {
         display: block;
-        font-family: 'Noto Serif Display', Georgia, serif;
-        font-style: italic;
+        font-style: normal;
     }
     .proyecto-detalle-cabecera {
         min-height: 0;
@@ -1245,9 +1241,7 @@ footer {
         h3 {
 
             em {
-                font-family: 'Noto Serif Display', Georgia, serif;
                 font-weight: 400;
-                font-style: italic;
             }
         }
     }

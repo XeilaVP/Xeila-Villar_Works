@@ -21,7 +21,7 @@ require __DIR__ . "/includes/head.php";
         </div>
         <div class="marketing">
             <p class="color-light">
-               <b class="accent-orange">DISEÑO </b> WEB · <span class="noto-font" style="font-weight:400; font-style:italic;">UX / UI</span>
+               <b class="accent-orange">DISEÑO </b> WEB · <span class="noto-font" style="font-weight:400;">UX / UI</span>
             </p>
         </div>
         <div class="direccion-arte">
@@ -48,7 +48,7 @@ require __DIR__ . "/includes/head.php";
 
         <div class="ia-generativa">
             <p class="color-light">
-                <span class="noto-font" style="font-weight:400; font-style:italic;"><b class="accent-orange">IA GENERATIVA</b></span>
+                <span class="noto-font" style="font-weight:400;"><b class="accent-orange">IA GENERATIVA</b></span>
             </p>
         </div>
     </div>
