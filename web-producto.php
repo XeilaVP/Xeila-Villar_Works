@@ -213,13 +213,13 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO fotografía -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/fotografia/index.php" class="web-proyecto-imagen m-aic" data-proyecto aria-label="Ver FOTOGRAFÍA">
+                        <a href="webs/fotografia/index.html" class="web-proyecto-imagen m-aic" data-proyecto aria-label="Ver FOTOGRAFÍA">
                             <video src="imagenes/WEB/caso-fotografia-optimizado.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/fotografia/index.php" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
+                                <h2><a href="webs/fotografia/index.html" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Desarrollo</p>
                             </div>
                         </div>
