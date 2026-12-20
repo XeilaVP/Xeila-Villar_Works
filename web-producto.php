@@ -149,7 +149,22 @@ require __DIR__ . "/includes/head.php";
                             </div>
                         </div>
                     </article>
-    
+
+                    <!-- PROYECTO blip -->
+                    <article class="web-proyecto" data-entrada="derecha">
+
+                        <a href="webs/bizumeria.php" class="web-proyecto-imagen"  data-proyecto aria-label="Ver Bizumería">
+                            <img src="imagenes/WEB/caso-bizumeria.png" alt="Bizumería">
+                        </a>
+
+                        <div class="web-proyecto-info">
+                            <div class="web-proyecto-cabecera">
+                                <h2><a href="webs/bizumeria.php" data-proyecto aria-label="Ver Bizumería">Bizumería</a></h2>
+                                <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
+                            </div>
+                        </div>
+                    </article>
+
                     <!-- PROYECTO blip -->
                     <article class="web-proyecto" data-entrada="izquierda">
 
@@ -199,7 +214,7 @@ require __DIR__ . "/includes/head.php";
                     <article class="web-proyecto" data-entrada="izquierda">
 
                         <a href="webs/fotografia.php" class="web-proyecto-imagen" data-proyecto aria-label="Ver FOTOGRAFÍA">
-                            <video src="imagenes/WEB/caso-fotografía.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
+                            <video src="imagenes/WEB/caso-fotografía-optimizado.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
                         </a>
 
                         <div class="web-proyecto-info">
