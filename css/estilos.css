@@ -18,7 +18,7 @@
 /*----------CUERPO----------*/
 body,
 html {
-    font-family: 'Satoshi', 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+    font-family: 'Mona Sans', system-ui, -apple-system, BlinkMacSystemFont,
                'Segoe UI', Roboto, sans-serif;
     color: var(--color-titulo);
     overflow-x: hidden;
@@ -1338,7 +1338,7 @@ footer {
         border-radius: 50%;
         background: var(--color-naranja);
         color: var(--color-titulo);
-        font-family: 'Satoshi', 'Inter', sans-serif;
+        font-family: 'Mona Sans', sans-serif;
         font-size: 14px;
         font-weight: 700;
         line-height: 1;
@@ -1507,7 +1507,7 @@ footer {
             border-radius: 999px;
             background: transparent;
             cursor: pointer;
-            font-family: 'Satoshi', 'Inter', sans-serif;
+            font-family: 'Mona Sans', sans-serif;
             color: var(--color-texto);
 
             @media (prefers-reduced-motion: no-preference) {

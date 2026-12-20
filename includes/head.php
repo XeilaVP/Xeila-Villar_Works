@@ -36,10 +36,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&display=swap"
           rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap"
-          rel="stylesheet">
-
-    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@1,2&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&amp;display=swap"
           rel="stylesheet">
 
     <!-- JAVASCRIPT -->
