@@ -123,13 +123,13 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO KRAZ -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/kraz.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Kraz">
+                        <a href="https://www.figma.com/proto/6bjjznNu4Kc842qCWLGTAV/WEB-KRAZ---REDISE%C3%91O-25?node-id=10979-608&viewport=588%2C40%2C0.17&t=hm1WFDypSoEw66vY-1&scaling=min-zoom&content-scaling=fixed&page-id=10979%3A607" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Kraz">
                             <img src="imagenes/WEB/caso-kraz.png" alt="Kraz">
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/kraz.php" data-proyecto aria-label="Ver Kraz">KRAZ</a></h2>
+                                <h2><a href="https://www.figma.com/proto/6bjjznNu4Kc842qCWLGTAV/WEB-KRAZ---REDISE%C3%91O-25?node-id=10979-608&viewport=588%2C40%2C0.17&t=hm1WFDypSoEw66vY-1&scaling=min-zoom&content-scaling=fixed&page-id=10979%3A607" data-proyecto aria-label="Ver Kraz">KRAZ</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Rediseño, maquetación</p>
                             </div>
                         </div>
@@ -138,13 +138,13 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO AVON -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="webs/avon.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Avon">
+                        <a href="https://www.figma.com/proto/toL05uKKlJ9qWPCz4pJJAc/AVON-Landing-Page?node-id=2151-387&viewport=-138%2C165%2C0.15&t=gR38qrnMA2cbrpKZ-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2151%3A387&page-id=2151%3A386" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver Avon">
                             <img src="imagenes/WEB/caso-avon.png" alt="Avon">
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/avon.php" data-proyecto aria-label="Ver Avon">Avon</a></h2>
+                                <h2><a href="https://www.figma.com/proto/toL05uKKlJ9qWPCz4pJJAc/AVON-Landing-Page?node-id=2151-387&viewport=-138%2C165%2C0.15&t=gR38qrnMA2cbrpKZ-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2151%3A387&page-id=2151%3A386" data-proyecto aria-label="Ver Avon">Avon</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
@@ -168,19 +168,19 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO blip -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/blip.php" class="web-proyecto-imagen m-aifs"  data-proyecto aria-label="Ver Blip">
+                        <a href="https://digital.blip.ai/es/blip-meta-conversations-for-business/" class="web-proyecto-imagen m-aifs"  data-proyecto aria-label="Ver Blip">
                             <img src="imagenes/WEB/caso-blip.png" alt="Blip">
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/blip.php" data-proyecto aria-label="Ver Blip">Blip</a></h2>
+                                <h2><a href="https://digital.blip.ai/es/blip-meta-conversations-for-business/" data-proyecto aria-label="Ver Blip">Blip</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
                     </article>
     
-                    <!-- PROYECTO esue -->
+                    <!-- PROYECTO esue 
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="centro">
 
                         <a href="webs/esue.php" class="web-proyecto-imagen m-aic" data-proyecto  aria-label="Ver Esue">
@@ -193,18 +193,18 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Web. Diseño, maquetación</p>
                             </div>
                         </div>
-                    </article>
+                    </article>-->
     
                     <!-- PROYECTO gorlomi -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="derecha">
 
-                        <a href="webs/gorlomi.php" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver GORLOMI">
+                        <a href="https://gorlomipizza.com" class="web-proyecto-imagen m-aifs" data-proyecto aria-label="Ver GORLOMI">
                             <img src="imagenes/WEB/caso-gorlomi.png" alt="GORLOMI">
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/gorlomi.php" data-proyecto aria-label="Ver GORLOMI">Gorlomi</a></h2>
+                                <h2><a href="https://gorlomipizza.com" data-proyecto aria-label="Ver GORLOMI">Gorlomi</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Diseño, desarrollo</p>
                             </div>
                         </div>
@@ -213,13 +213,13 @@ require __DIR__ . "/includes/head.php";
                     <!-- PROYECTO fotografía -->
                     <article class="web-proyecto m-75 t-45 p-40" data-entrada="izquierda">
 
-                        <a href="webs/fotografia.php" class="web-proyecto-imagen m-aic" data-proyecto aria-label="Ver FOTOGRAFÍA">
+                        <a href="webs/fotografia/index.php" class="web-proyecto-imagen m-aic" data-proyecto aria-label="Ver FOTOGRAFÍA">
                             <video src="imagenes/WEB/caso-fotografia-optimizado.webm" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de la web de Fotografía"></video>
                         </a>
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/fotografia.php" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
+                                <h2><a href="webs/fotografia/index.php" data-proyecto aria-label="Ver FOTOGRAFÍA">Fotografía</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Desarrollo</p>
                             </div>
                         </div>
@@ -234,7 +234,7 @@ require __DIR__ . "/includes/head.php";
 
                         <div class="web-proyecto-info">
                             <div class="web-proyecto-cabecera">
-                                <h2><a href="webs/restaurante.php" data-proyecto aria-label="Ver RESTAURANTE">Restaurante</a></h2>
+                                <h2><a href="webs/restaurante/index.php" data-proyecto aria-label="Ver RESTAURANTE">Restaurante</a></h2>
                                 <p class="web-proyecto-descripcion">Web. Desarrollo</p>
                             </div>
                         </div>

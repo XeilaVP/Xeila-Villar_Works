@@ -29,8 +29,8 @@ require __DIR__ . "/../includes/head.php";
                 </p>
                 <div class="proyecto-detalle-texto">
                     <h2>De una base de contactos dispersa a una memoria de trabajo compartida.</h2>
-                    <p>Diseñé y desarrollé Freelance Connect para facilitar la búsqueda, selección y gestión
-                        de profesionales externos, conservando el conocimiento compartido entre los equipos.</p>
+                    <p>Diseñé y desarrollé Freelance Connect con el objetivo de optimizar los procesos 
+                        de externalización y facilitar la colaboración entre los distintos equipos de la compañía.</p>
                 </div>
             </header>
 
@@ -39,12 +39,11 @@ require __DIR__ . "/../includes/head.php";
                 <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
                 <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="400">
                     <h4><i class="fa-solid fa-user"></i> Mi rol</h4>
-                    <p>Diseño UX/UI y desarrollo de producto digital.</p>
+                    <p>Diseñador de producto y desarrollo.</p>
                 </div>
                 <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="600">
                     <h4><i class="fa-solid fa-layer-group"></i> Alcance</h4>
-                    <p>Análisis de necesidades, prototipado, implementación,
-                        integraciones y testing.</p>
+                    <p>Estrategia de producto, investigación de usuarios, diseño UX/UI, arquitectura de datos, desarrollo asistido por IA, automatización de procesos y pruebas de usabilidad.</p>
                 </div>
                 <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="800">
                     <h4><i class="fa-solid fa-code"></i> Tecnologías</h4>
@@ -52,8 +51,7 @@ require __DIR__ . "/../includes/head.php";
                 </div>
                 <div data-aos="zoom-out" data-aos-duration="300" data-aos-delay="1000">
                     <h4><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas e integraciones</h4>
-                    <p>Lovable · Supabase · pgAdmin<br>
-                        ClickUp · Gmail · Google Drive</p>
+                    <p>Lovable · Supabase · pgAdmin · ClickUp · Gmail · Google Drive</p>
                 </div>
                 <hr aria-hidden="true" data-aos="linea-info" data-aos-anchor=".proyecto-detalle-info > div:first-of-type" data-aos-delay="500" data-aos-duration="1200" data-aos-easing="ease-in-out">
             </div>
@@ -68,38 +66,38 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-texto-2columnas flex m-columna m-jcsb m-90" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-brief" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>02 / Brief · Elpunto de partida</h2>
-                    <h3>El problema no era solo <em>encontrar un contacto.</em></h3>
-                    <p>La información existía, pero no estaba conectada: cada departamento conservaba parte del conocimiento sobre las personas con las que había trabajado. </p>
+                    <h3>Cuando externalizar deja de ahorrar tiempo.</h3>
+                    <p>El creciente volumen de proyectos externalizados en Elogia puso de manifiesto la dificultad 
+                        para recuperar materiales, localizar a los profesionales que habían participado en proyectos anteriores sin tener
+                        que ir preguntando de compañero en compañero. En ocasiones, el tiempo dedicado a coordinar una externalización llegaba a superar el de la propia ejecución de la tarea.
+                    </p>
                 </div>
                 <div class="flex m-jcsa t-fila m-columna">
                     <div class="column1">
                     <h3><i class="fa-solid fa-magnifying-glass"></i> Contexto</h3>
-                            <h4>Cuando un Excel deja de ser suficiente.</h4>
-                            <p>El registro de freelancers reunía datos de contacto, departamentos,
-                                especialidades, tareas realizadas hace meses e incluso años y distintas tarifas <b>en un excel de 24 pestañas</b>.
-                                Con el aumento de las colaboraciones, aparecieron duplicados,
-                                formatos heterogéneos y datos difíciles de consultar.</p>
+                            <h4>Un Excel de 24 pestañas y más de 200 contactos.</h4>
+                            <p>Revisando el registro de profesionales descubrí que las propias anotaciones 
+                                de los equipos reflejaban necesidades que la estructura del documento 
+                                difícilmente podía resolver. Tarifas específicas por proyecto, periodos de 
+                                disponibilidad, especialidades, clientes anteriores y valoraciones convivían 
+                                entre registros duplicados y formatos inconsistentes.</p>
                     </div>
                     <div class="column2">
-                    <h3><i class="fa-solid fa-file-circle-exclamation"></i> El problema</h3>
-                        <h4>¿Con quién trabajamos y qué histórico tenemos?</h4>
-                        <p>Localizar a un profesional suponía consultar distintas pestañas,
-                            recuperar documentación y preguntar a compañeros por trabajos anteriores,
-                            tarifas o disponibilidad.</p>
-                        <p>Hacía falta un punto común donde encontrar, consultar,
-                            comparar tarifas y registrar la experiencia de cada colaboración.</p>
+                    <h3><i class="fa-solid fa-file-circle-exclamation"></i> El reto</h3>
+                        <h4>Una oportunidad para replantear el proceso.</h4>
+                        <p>Como parte de uno de los equipos que experimentaba esta situación, comencé a desarrollar una herramienta 
+                            para centralizar los materiales compartidos con profesionales externos.</p>
+                        <p>Tras compartir la propuesta con los responsables de desarrollo y contrastar las necesidades de otros departamentos, amplié el alcance del proyecto para abordar el ciclo completo de externalización, 
+                            desde la selección del profesional hasta el seguimiento de cada colaboración.</p>
                     </div>
                 </div>
-                <h5>* El reto no era copiar el archivo en una interfaz, sino ordenar
-                        la información para que pudiera compartirse de forma mucho más eficiente.</h5>
-                
             </section>
 
              <!-- 02 · SOLUCIÓN: titular + carrusel con texto sincronizado -->
             <section class="proyecto-detalle-imagen-text proyecto-detalle-visor flex m-columna" data-carrusel-texto data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-solucion" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-                    <h2>02 / La solución</h2>
-                    <h3>Encontrar, filtrar y <em>decidir mejor.</em></h3>
+                    <h2>02 / Estrategia de producto</h2>
+                    <h3>Una herramienta común para equipos que trabajan de forma diferente.</h3>
                     <p>Un directorio único como puerta de entrada, 
                         pensado para reconocer perfiles relevantes 
                         antes de abrir la información completa.</p>
@@ -317,7 +315,7 @@ require __DIR__ . "/../includes/head.php";
             <!-- 04- MAPA: bloque visual reutilizable a ancho completo -->
             <section class="proyecto-detalle-mapa" data-aos="fade-up" data-aos-duration="1800" data-aos-easing="ease-in-out-sine">
                 <div class="text proyecto-detalle-encabezado" id="encabezado-mapa" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-                    <h2>03 / Arquitectura funcional</h2>
+                    <h2>03 / Arquitectura de la información y desarrollo</h2>
                     <h3>Mucho más que <em>un directorio.</em></h3>
                     <p>La búsqueda es el punto de entrada. Freelance Connect reúne ocho áreas funcionales que conectan perfiles, condiciones económicas, 
                         colaboraciones, comunicación, documentación y conocimiento compartido.</p>
@@ -331,18 +329,20 @@ require __DIR__ . "/../includes/head.php";
             <section class="proyecto-detalle-oscuro contenedor flex m-columna m-jcc m-aic" data-aos="zoom-in" data-aos-offset="0" data-aos-duration="1800">   
                 <div class="proyecto-detalle-flujo contenido">
                     <div class="text proyecto-detalle-encabezado" id="encabezado-clickup" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-                        <h2>05 / Un caso de uso real</h2>
-                        <h3>De una tarea en ClickUp <em>a una colaboración.</em></h3>
-                        <p>Adaptar a todo un equipo a usar una herramienta nueva lleva tiempo. Por eso decidí
-                            crear un flujo que permitiese a los empleados, que utilizan Clickup como herramienta de gestión
-                            de tareas, acceder a Freelance Connect sin necesidad de salir de su entorno. </p>
+                        <h2>05 / Integraciones y automatización</h2>
+                        <h3>De una tarea en ClickUp a una colaboración.</h3>
+                        <p>Incorporar una herramienta interna implica introducir nuevos hábitos en equipos 
+                            que ya cuentan con sus propios procesos. Para reducir la curva de aprendizaje y evitar que el 
+                            registro de las colaboraciones dependiese de una gestión adicional, 
+                            desarrollé una integración con ClickUp, la herramienta de gestión de tareas utilizada en la empresa.</p>
+                        <p>La automatización permite iniciar una externalización desde la propia tarea y registrar la asignación en ambas plataformas.</p>
                     </div>
                     <div class="proyecto-detalle-pasos" data-aos="linea-tiempo">
-                        <div style="--espera: 0ms"><i class="fa-solid fa-tag"></i><h4>Marcar tarea</h4><p>El primer paso fue añadir una etiqueta «Externalizada» en la tarea de ClickUp que se desea externalizar.</p></div>
-                        <div style="--espera: 350ms"><i class="fa-solid fa-right-to-bracket"></i><h4>Acceder</h4><p>A través de un webhook, Clickup publica un comentario con un enlace para seleccionar el freelance.</p></div>
-                        <div style="--espera: 700ms"><i class="fa-solid fa-user-check"></i><h4>Seleccionar</h4><p>El usuario asigna la tarea al profesional en la ventana que se abre Freelance Connect.</p></div>
-                        <div style="--espera: 1050ms"><i class="fa-solid fa-link"></i><h4>Vincular</h4><p>La tarea queda registrada en su ficha y llega un comentario de confirmación a la tarea de Clickup.</p></div>
-                        <div style="--espera: 1400ms"><i class="fa-solid fa-box-archive"></i><h4>Documentar</h4><p>De esta manera, se mantiene un registro completo de la colaboración en ambas plataformas.</p></div>
+                        <div style="--espera: 0ms"><i class="fa-solid fa-tag"></i><h4>Etiquetar</h4><p>El responsable añade la etiqueta «Externalizada» a la tarea.</p></div>
+                        <div style="--espera: 350ms"><i class="fa-solid fa-right-to-bracket"></i><h4>Automatizar</h4><p>Un webhook genera un comentario con acceso directo a la selección del profesional.</p></div>
+                        <div style="--espera: 700ms"><i class="fa-solid fa-user-check"></i><h4>Asignar</h4><p>Freelance Connect recupera la información de la tarea y permite seleccionar al freelance.</p></div>
+                        <div style="--espera: 1050ms"><i class="fa-solid fa-link"></i><h4>Vincular</h4><p>La colaboración se registra automáticamente en la ficha del profesional</p></div>
+                        <div style="--espera: 1400ms"><i class="fa-solid fa-box-archive"></i><h4>Confirmar</h4><p>Por medio del webhook, se confirma la asignación con un comentario en la tarea.</p></div>
                     </div>
                     <div class="proyecto-detalle-evidencias">
                         <figure>
@@ -367,7 +367,8 @@ require __DIR__ . "/../includes/head.php";
                 <div class="proyecto-detalle-encabezado" id="encabezado-testing" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
                     <h2>06 / Testing y evolución</h2>
                     <h3>No solo construir. <em>Probar y mejorar.</em></h3>
-                    <p>Las pruebas con departamentos que necesitaban la herramienta permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
+                    <p>Las pruebas con departamentos que necesitaban la herramienta 
+                        permitieron identificar fricciones e incorporar mejoras concretas al producto.</p>
                 </div>
 
                 <!-- BLOQUE 1: TEST DE USABILIDAD -->
@@ -399,7 +400,7 @@ require __DIR__ . "/../includes/head.php";
                     <div class="proyecto-validacion-panel column2">
                         <div>
                             <h3><i class="fa-solid fa-wrench"></i> INSTRUMENTO DE VALIDACIÓN</h3>
-                            <h4>Un test de usabilidad dentro de la aplicación.</h4>
+                            <h4>Evaluar la experiencia de uso dentro del propio producto.</h4>
                             <p>En la fase previa a la validación, era necesario conocer la experiencia y necesidades de mejora desde
                                 el punto de vista de los usuarios, por eso completé el desarrollo con un módulo reutilizable para configurar tareas, recoger respuestas y observaciones y registrar el tiempo de ejecución sin interrumpir la navegación.</p>
                             <p>Estas pruebas de validación no se quedaron en una presentación de resultados, sino que dieron lugar a mejoras sobre qué funcionalidades necesitaban optimizarse según los responsables de la búsqueda, contratación y registro de los freelances.</p>
@@ -410,15 +411,14 @@ require __DIR__ . "/../includes/head.php";
             <!-- 07 · CONCLUSIONES -->
             <section class="proyecto-detalle-text contenedor bg-grey">
                 <div class="text proyecto-detalle-encabezado contenido" id="encabezado-conclusiones" data-aos="linea-seccion" data-aos-offset="120" data-aos-duration="1600">
-                    <h2>07 / Conclusiones</h2>
-                    <h3>De un listado de contactos a una
-                        <em>memoria operativa.</em>
+                    <h2>07 / Resultado</h2>
+                    <h3>Cada nueva colaboración parte de la experiencia anterior.
                     </h3>
-                    <p>Este proyecto me permitió trabajar desde el análisis
-                        de necesidades y el diseño UX/UI hasta el desarrollo,
-                        la estructura de datos y la mejora continua de una
-                        aplicación real. La herramienta está actualmente
-                        en funcionamiento y mejora contínua.</p>
+                    <p>Cuando un equipo necesita retomar un proyecto meses después, puede consultar 
+                        quién participó, qué tareas realizó, qué condiciones se acordaron, qué materiales 
+                        se compartieron y cómo fue la experiencia de trabajo.
+                        Freelance Connect se encuentra actualmente en funcionamiento y continúa evolucionando 
+                        a partir de las necesidades de los equipos que la utilizan.</p>
                 </div>
             </section>
         </article>
