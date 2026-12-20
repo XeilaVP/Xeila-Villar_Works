@@ -157,20 +157,6 @@
                 <div style="--espera: 1050ms"><i class="fa-solid fa-link"></i><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
                 <div style="--espera: 1400ms"><i class="fa-solid fa-box-archive"></i><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
             </div>
-            <div class="proyecto-detalle-evidencias">
-                <figure>
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                    <figcaption><b>01</b> Lorem ipsum.</figcaption>
-                </figure>
-                <figure>
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                    <figcaption><b>02</b> Lorem ipsum.</figcaption>
-                </figure>
-                <figure>
-                    <img src="/imagenes/placeholder.svg" alt="" loading="lazy" data-ampliar>
-                    <figcaption><b>03</b> Lorem ipsum.</figcaption>
-                </figure>
-            </div>
         </div>
     </section>
 
