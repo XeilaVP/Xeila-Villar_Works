@@ -21,8 +21,8 @@ require __DIR__ . "/includes/head.php";
                 <div class="producto-presentacion flex m-jcsb">
 
                     <h1>
-                        DEL DISEÑO<br>
-                        AL CÓDIGO.
+                        Del diseño<br>
+                        al código.
                     </h1>
 
                     <p>
