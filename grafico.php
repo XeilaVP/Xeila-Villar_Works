@@ -5,7 +5,7 @@ $titulo = "Diseño gráfico | Xeila Villar";
 
 $cabeceraGaleria = [
     "superior" => "02 / DISEÑO GRÁFICO",
-    "titulo" => ["Diseño", "gráfico."],
+    "titulo" => ["Diseñar para", "comunicar."],
     "descripcion" => "Identidad visual, diseño editorial y comunicación gráfica aplicados a diferentes marcas y soportes.",
     "categorias" => ["IDENTIDAD VISUAL", "DISEÑO EDITORIAL", "COMUNICACIÓN GRÁFICA"],
     "proyectos" => "#proyectos-grafico"

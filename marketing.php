@@ -5,7 +5,7 @@ $titulo = "Marketing digital | Xeila Villar";
 
 $cabeceraGaleria = [
     "superior" => "03 / MARKETING DIGITAL",
-    "titulo" => ["Marketing", "digital."],
+    "titulo" => ["Comunicar para", "conectar."],
     "descripcion" => "Concepto creativo y dirección de arte, creatividades para redes sociales y diseño de newsletters.",
     "categorias" => ["CONCEPTO CREATIVO", "RRSS", "NEWSLETTERS"],
     "proyectos" => "#proyectos-marketing"
