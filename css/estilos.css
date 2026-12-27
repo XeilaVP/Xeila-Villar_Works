@@ -2343,14 +2343,14 @@ body:has(.proyecto-detalle-numerado) {
         min-width: 0;
         cursor: zoom-in;
 
-        img {
+        img, video {
             display: block;
             width: 100%;
             height: auto;
             transition: opacity .25s ease;
         }
 
-        &:hover img {opacity: .85;}
+        &:hover :is(img, video) {opacity: .85;}
 
         .galeria-play {
             position: absolute;

@@ -119,7 +119,7 @@
             padding: 3px;
             border: 1px solid transparent;
             &[aria-current="true"] {border-color: var(--color-titulo);}
-            img {display: block; width: 100%; height: 100%; object-fit: cover;}
+            img, video {display: block; width: 100%; height: 100%; object-fit: cover;}
             span {position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px;}
         }
     }

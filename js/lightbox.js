@@ -144,7 +144,7 @@
             archivo.controls = true;
             archivo.playsInline = true;
             archivo.preload = "metadata";
-            archivo.poster = imagen.src;
+            if (imagen) archivo.poster = imagen.src;
         } else {
             archivo.alt = imagen.alt;
         }
@@ -200,11 +200,15 @@
         if (piezas.length > 1) {
             piezas.forEach((pieza, i) => {
                 const boton = document.createElement("button");
-                const imagen = pieza.querySelector("img").cloneNode();
+                const vista = pieza.querySelector("img, video");
+                const miniatura = vista.cloneNode(true);
+                const etiqueta = vista.getAttribute("alt") || vista.getAttribute("aria-label") || "";
                 boton.type = "button";
-                boton.setAttribute("aria-label", `Ver pieza ${i + 1}: ${imagen.alt}`);
-                imagen.alt = "";
-                boton.append(imagen);
+                boton.setAttribute("aria-label", `Ver pieza ${i + 1}: ${etiqueta}`);
+                miniatura.setAttribute("aria-hidden", "true");
+                if (miniatura.tagName === "IMG") miniatura.alt = "";
+                else miniatura.removeAttribute("aria-label");
+                boton.append(miniatura);
 
                 if (pieza.dataset.tipo === "video") {
                     const icono = document.createElement("span");
