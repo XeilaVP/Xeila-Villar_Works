@@ -663,7 +663,11 @@ header {
 @media (hover: hover) and (pointer: fine) {
     #web-producto-portfolio {
         article[data-entrada] {
-            transition: opacity .35s ease, filter .35s ease;
+            transition: opacity .35s ease, filter .35s ease, scale .45s ease;
+
+            @media (prefers-reduced-motion: no-preference) {
+                &:hover {scale: 1.025;}
+            }
         }
         &:has(article[data-entrada]:hover) {
             article[data-entrada]:not(:hover, :has(:focus-visible)) {
@@ -699,25 +703,34 @@ header {
 #marketing .galeria-editorial {--color-hover-proyecto: var(--color-azul);}
 .web-proyecto, .producto-proyecto, .galeria-grupo {
     .web-proyecto-cabecera, .producto-proyecto-cabecera, .galeria-pie {
-        gap: 6px 5%;
         text-decoration: none;
         line-height: 1.35;
         transition: color .3s ease;
 
-        p {
-            flex: 1 1 15ch;
+        h2, h3, p {
             margin: 0;
             line-height: inherit;
-            transition: color .3s ease;
         }
+        p {transition: color .3s ease;}
+    }
+
+    .web-proyecto-cabecera, .producto-proyecto-cabecera {
+        display: block;
+
+        h2, p {display: inline;}
+    }
+
+    .galeria-pie {
+        gap: 6px 5%;
+
+        p {flex: 1 1 15ch;}
         h2, h3 {
-            margin: 0 0 0 auto;
+            margin-left: auto;
             white-space: nowrap;
-            line-height: inherit;
         }
     }
 
-    .web-proyecto-cabecera, .producto-proyecto-cabecera, .galeria-pie, .galeria-cta {
+    .galeria-pie, .galeria-cta {
         span::after {
             content: "";
             display: inline-block;
