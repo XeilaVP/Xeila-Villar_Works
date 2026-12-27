@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         scrollTrigger: {
                             trigger: proyecto,
                             start: "top bottom",
-                            end: "top 75%",
+                            end: "top 70%",
                             scrub: true
                         }
                     });
