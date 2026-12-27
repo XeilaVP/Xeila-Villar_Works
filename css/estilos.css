@@ -666,7 +666,8 @@ header {
             transition: opacity .35s ease, filter .35s ease, scale .45s ease;
 
             @media (prefers-reduced-motion: no-preference) {
-                &:hover {scale: 1.025;}
+                /* Prioridad sobre el scale en línea de GSAP durante el parallax. */
+                &:hover {scale: 1.025 !important;}
             }
         }
         &:has(article[data-entrada]:hover) {
