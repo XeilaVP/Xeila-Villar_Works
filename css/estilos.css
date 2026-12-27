@@ -2294,9 +2294,17 @@ footer {
 }
 
 /* Evita que el overflow de body cree un contenedor de scroll para sticky. */
-body:is(#grafico, #marketing) {
+body:is(#grafico, #marketing),
+body:has(.proyecto-detalle-numerado) {
     overflow-x: clip;
     overflow-y: visible;
+}
+
+/* Columna de texto que acompaña a una imagen larga. */
+.galeria-editorial .galeria-lateral .galeria-sticky,
+.proyecto-detalle .proyecto-detalle-numerado .proyecto-detalle-puntos {
+    position: sticky;
+    top: 105px;
 }
 
 .galeria-editorial {
@@ -2404,11 +2412,6 @@ body:is(#grafico, #marketing) {
             p {line-height: 1.55;}
             p + p {margin-top: 15px;}
         }
-
-        .galeria-sticky {
-            position: sticky;
-            top: 105px;
-        }
     }
 
     .galeria-newsletters {
@@ -2427,12 +2430,16 @@ body:is(#grafico, #marketing) {
 }
 
 @media (max-width: 1000px) {
+    .galeria-editorial .galeria-lateral .galeria-sticky,
+    .proyecto-detalle .proyecto-detalle-numerado .proyecto-detalle-puntos {
+        position: static;
+    }
+
     .galeria-editorial {
         .galeria-lateral {
             padding: 0;
             border: 0;
             &:first-child {padding: 0; border: 0;}
-            .galeria-sticky {position: static;}
         }
     }
 
