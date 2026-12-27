@@ -162,7 +162,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
                     const desenfoque = escritorio ? 16 : 12;
                     const revelado = gsap.timeline({
-                        defaults: {duration: 1, ease: "power1.inOut"},
+                        defaults: {duration: 1, ease: "sine.inOut"},
                         scrollTrigger: {
                             trigger: proyecto,
                             start: "top bottom",
