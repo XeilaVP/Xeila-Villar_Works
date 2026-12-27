@@ -660,9 +660,15 @@ header {
 .web-proyecto-cabecera, .producto-proyecto-cabecera, .galeria-editorial .galeria-texto {
     h2, h3, p, .galeria-cta {
         font-size: clamp(14px, 2.5cqi, 18px);
-        font-weight: 300;
         letter-spacing: inherit;
     }
+    h2, h3, .galeria-cta {font-weight: 500;}
+    p {font-weight: 300;}
+}
+
+/* Producto ocupa el 50% y Web el 40% del mismo contenedor. */
+.producto-proyecto .producto-proyecto-cabecera {
+    h2, p {font-size: clamp(14px, 2cqi, 18px);}
 }
 
 /* Información del proyecto */
