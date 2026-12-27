@@ -8,9 +8,9 @@ require __DIR__ . "/includes/head.php";
 
     <!-- DISEÑO GRÁFICO -->
     <main class="galeria-editorial contenedor">
-        <div class="contenido m-columna">
+        <div class="contenido m-columna flex m-aic m-jcc">
 
-            <div class="galeria-cabecera flex m-jcsb m-aife">
+            <div class="producto-presentacion flex m-jcsb">
                 <h1>Diseño gráfico.</h1>
                 <p>Identidad visual, diseño editorial y comunicación gráfica aplicados a diferentes marcas y soportes.</p>
             </div>
@@ -35,16 +35,16 @@ require __DIR__ . "/includes/head.php";
                                 </a>
                             </div>
                         </div>
-                        <div class="galeria-texto mt-15">
-                            <h2><button type="button" data-galeria-abrir>Verdadero Café <span aria-hidden="true">↗</span></button></h2>
+                        <a href="imagenes/muestras/vertical.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark mt-15" data-galeria-abrir>
                             <p>Packaging. Identidad visual</p>
-                        </div>
+                            <h2>Verdadero Café <span aria-hidden="true"></span></h2>
+                        </a>
                     </div>
 
                     <div class="galeria-lateral m-100 p-25">
                         <div class="galeria-texto">
                             <p>Texto breve sobre el proyecto, su planteamiento gráfico y las aplicaciones desarrolladas.</p>
-                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
+                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true"></span></button>
                         </div>
                     </div>
 
@@ -59,20 +59,20 @@ require __DIR__ . "/includes/head.php";
                     <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                         <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Velsan Design" loading="lazy">
                     </a>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Velsan Design <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/horizontal.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Identidad visual. Editorial</p>
-                    </div>
+                        <h2>Velsan Design <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
                 <article class="galeria-grupo flex m-columna m-100 t-45 p-30" data-galeria>
                     <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
                         <img src="imagenes/muestras/cuadrada.webp" alt="Muestra de Con Calore" loading="lazy">
                     </a>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Con Calore <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/cuadrada.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Gráfica para eventos</p>
-                    </div>
+                        <h2>Con Calore <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
                 <article class="galeria-grupo flex m-columna m-100 t-45 p-30" data-galeria>
@@ -84,10 +84,10 @@ require __DIR__ . "/includes/head.php";
                             <img src="imagenes/muestras/horizontal.webp" alt="Detalle editorial de Ourives Compostela" loading="lazy">
                         </a>
                     </div>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Ourives Compostela <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/horizontal.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Diseño editorial</p>
-                    </div>
+                        <h2>Ourives Compostela <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
             </section>
@@ -100,7 +100,7 @@ require __DIR__ . "/includes/head.php";
                     <div class="galeria-lateral m-100 p-25">
                         <div class="galeria-texto">
                             <p>Texto breve opcional sobre el diseño editorial.</p>
-                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
+                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true"></span></button>
                         </div>
                     </div>
 
@@ -118,10 +118,10 @@ require __DIR__ . "/includes/head.php";
                                 </a>
                             </div>
                         </div>
-                        <div class="galeria-texto mt-15">
-                            <h2><button type="button" data-galeria-abrir>Amboage <span aria-hidden="true">↗</span></button></h2>
+                        <a href="imagenes/muestras/horizontal.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark mt-15" data-galeria-abrir>
                             <p>Editorial. Motion graphics</p>
-                        </div>
+                            <h2>Amboage <span aria-hidden="true"></span></h2>
+                        </a>
                     </div>
 
                 </article>
@@ -145,30 +145,30 @@ require __DIR__ . "/includes/head.php";
                             </a>
                         </div>
                     </div>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>4Blocks <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/vertical.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Identidad visual. Comunicación</p>
-                    </div>
+                        <h2>4Blocks <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
                 <article class="galeria-grupo flex m-columna m-100 t-45 p-22" data-galeria>
                     <a class="galeria-imagen" href="imagenes/muestras/vertical.webp" data-galeria-item>
                         <img src="imagenes/muestras/vertical.webp" alt="Muestra de Rivadulla" loading="lazy">
                     </a>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Rivadulla <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/vertical.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Comunicación visual</p>
-                    </div>
+                        <h2>Rivadulla <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
                 <article class="galeria-grupo flex m-columna m-100 t-45 p-22" data-galeria>
                     <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
                         <img src="imagenes/muestras/cuadrada.webp" alt="Muestra de De Meu Escola" loading="lazy">
                     </a>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>De Meu Escola <span aria-hidden="true">↗</span></button></h2>
+                    <a href="imagenes/muestras/cuadrada.webp" class="galeria-texto galeria-pie flex m-wrap m-jcsb m-aifs color-dark" data-galeria-abrir>
                         <p>Identidad visual</p>
-                    </div>
+                        <h2>De Meu Escola <span aria-hidden="true"></span></h2>
+                    </a>
                 </article>
 
             </section>
