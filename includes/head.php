@@ -70,7 +70,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
             <!-- MENÚ SUPERIOR -->
             <div id="menu-top" class="flex m-jcsb m-aic">
                 <a href="/web-producto.php">Producto</a>
-                <a href="/marketing.php">Marketing</a>
+                <a href="/marketing.php" <?= $idPagina === "marketing" ? 'aria-current="page"' : '' ?>>Marketing</a>
             </div>
 
             <div class="title-pag flex m-jcc m-aic m-columna m-90 p-100">
@@ -134,7 +134,7 @@ $idPagina = $idPagina ?? ($esInicio ? "inicio" : "web");
             <!-- MENÚ INFERIOR -->
             <div id="menu-bottom" class="flex m-jcsb m-aic cursor-pointer">
                 <a href="/web-producto.php#web">Web &amp; UX/UI</a>
-                <a href="/grafico.php">Diseño gráfico</a>
+                <a href="/grafico.php" <?= $idPagina === "grafico" ? 'aria-current="page"' : '' ?>>Diseño gráfico</a>
             </div>
 
         </div>

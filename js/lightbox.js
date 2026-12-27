@@ -117,3 +117,140 @@
         iniciarLightbox();
     }
 })();
+
+// Galerías de Gráfico y Marketing: un diálogo nativo por página.
+(() => {
+    const popup = document.querySelector("#galeria-popup");
+    if (!popup || !popup.showModal) return;
+
+    const titulo = popup.querySelector("h2");
+    const medio = popup.querySelector(".galeria-popup-medio");
+    const texto = popup.querySelector(".galeria-popup-texto");
+    const figma = popup.querySelector(".galeria-popup-figma");
+    const miniaturas = popup.querySelector(".galeria-popup-miniaturas");
+    const anterior = popup.querySelector("[data-anterior]");
+    const siguiente = popup.querySelector("[data-siguiente]");
+
+    let piezas = [], indice = 0, origen, overflowBody, overflowHtml;
+
+    function mostrarPieza(posicion) {
+        indice = (posicion + piezas.length) % piezas.length;
+        const pieza = piezas[indice];
+        const imagen = pieza.querySelector("img");
+        const video = pieza.dataset.tipo === "video";
+        const archivo = document.createElement(video ? "video" : "img");
+
+        if (video) {
+            archivo.controls = true;
+            archivo.playsInline = true;
+            archivo.preload = "metadata";
+            archivo.poster = imagen.src;
+        } else {
+            archivo.alt = imagen.alt;
+        }
+
+        archivo.src = pieza.href;
+        medio.querySelector("video")?.pause();
+        medio.replaceChildren(archivo);
+
+        const newsletter = pieza.dataset.tipo === "newsletter";
+        medio.classList.toggle("galeria-popup-newsletter", newsletter);
+        if (newsletter) {
+            medio.tabIndex = 0;
+            medio.setAttribute("aria-label", "Newsletter completa, desplazar para ver");
+            medio.scrollTop = 0;
+        } else {
+            medio.removeAttribute("tabindex");
+            medio.removeAttribute("aria-label");
+        }
+
+        texto.textContent = pieza.dataset.texto || "";
+        texto.hidden = !texto.textContent;
+        figma.hidden = !pieza.dataset.figma;
+        if (pieza.dataset.figma) figma.href = pieza.dataset.figma;
+        else figma.removeAttribute("href");
+
+        [...miniaturas.children].forEach((boton, i) => {
+            boton.setAttribute("aria-current", String(i === indice));
+        });
+
+        const seleccionada = miniaturas.children[indice];
+        if (seleccionada && miniaturas.scrollWidth > miniaturas.clientWidth) {
+            miniaturas.scrollLeft = seleccionada.offsetLeft - miniaturas.offsetLeft
+                - (miniaturas.clientWidth - seleccionada.offsetWidth) / 2;
+        }
+    }
+
+    document.querySelector(".galeria-editorial").addEventListener("click", evento => {
+        const control = evento.target.closest("[data-galeria-item], [data-galeria-abrir]");
+        if (!control || evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
+
+        const grupo = control.closest("[data-galeria]");
+        if (!grupo) return;
+        piezas = [...grupo.querySelectorAll("[data-galeria-item]")];
+        if (!piezas.length) return;
+        evento.preventDefault();
+
+        origen = control;
+        titulo.textContent = grupo.querySelector("h2, h3").textContent.replace("↗", "").trim();
+        miniaturas.replaceChildren();
+
+        // Solo mostramos navegación si el proyecto tiene varias piezas.
+        anterior.hidden = siguiente.hidden = miniaturas.hidden = piezas.length < 2;
+        if (piezas.length > 1) {
+            piezas.forEach((pieza, i) => {
+                const boton = document.createElement("button");
+                const imagen = pieza.querySelector("img").cloneNode();
+                boton.type = "button";
+                boton.setAttribute("aria-label", `Ver pieza ${i + 1}: ${imagen.alt}`);
+                imagen.alt = "";
+                boton.append(imagen);
+
+                if (pieza.dataset.tipo === "video") {
+                    const icono = document.createElement("span");
+                    icono.textContent = "▶";
+                    icono.setAttribute("aria-hidden", "true");
+                    boton.append(icono);
+                }
+
+                boton.addEventListener("click", () => mostrarPieza(i));
+                miniaturas.append(boton);
+            });
+        }
+
+        overflowBody = document.body.style.overflow;
+        overflowHtml = document.documentElement.style.overflow;
+        document.body.style.overflow = document.documentElement.style.overflow = "hidden";
+
+        popup.showModal();
+        mostrarPieza(Math.max(0, piezas.indexOf(control)));
+    });
+
+    anterior.addEventListener("click", () => mostrarPieza(indice - 1));
+    siguiente.addEventListener("click", () => mostrarPieza(indice + 1));
+    popup.querySelector("[data-cerrar]").addEventListener("click", () => popup.close());
+
+    popup.addEventListener("click", evento => {
+        if (evento.target !== popup) return;
+        const rect = popup.getBoundingClientRect();
+        if (evento.clientX < rect.left || evento.clientX > rect.right ||
+            evento.clientY < rect.top || evento.clientY > rect.bottom) popup.close();
+    });
+
+    popup.addEventListener("keydown", evento => {
+        if (piezas.length < 2 || evento.target.closest("video")) return;
+        if (evento.key === "ArrowLeft" || evento.key === "ArrowRight") {
+            evento.preventDefault();
+            mostrarPieza(indice + (evento.key === "ArrowLeft" ? -1 : 1));
+        }
+    });
+
+    popup.addEventListener("close", () => {
+        medio.querySelector("video")?.pause();
+        medio.replaceChildren();
+        miniaturas.replaceChildren();
+        document.body.style.overflow = overflowBody;
+        document.documentElement.style.overflow = overflowHtml;
+        origen?.focus({ preventScroll: true });
+    });
+})();
