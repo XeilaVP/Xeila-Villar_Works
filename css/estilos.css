@@ -656,6 +656,23 @@ header {
     }
 }
 
+/* Foco en el proyecto activo */
+#web-producto-portfolio {
+    article[data-entrada] {
+        transition: opacity .3s ease;
+
+        &:hover, &:focus-within {
+            p {font-weight: 500;}
+        }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        &:has(article[data-entrada]:hover) {
+            article[data-entrada]:not(:hover, :has(:focus-visible)) {opacity: .45;}
+        }
+    }
+}
+
 /* Títulos de las galerías */
 .web-proyecto-cabecera, .producto-proyecto-cabecera, .galeria-editorial .galeria-texto {
     h2, h3, p, .galeria-cta {
