@@ -15,33 +15,47 @@ require __DIR__ . "/includes/head.php";
                 <p>Identidad visual, diseño editorial y comunicación gráfica aplicados a diferentes marcas y soportes.</p>
             </div>
 
-            <!-- Cada artículo agrupa las piezas que se abren en el mismo popup. -->
+            <!-- PROYECTO: IMÁGENES Y TEXTO LATERAL -->
             <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
-                <article class="galeria-grupo m-100 p-50" data-galeria>
+                <article class="galeria-grupo flex m-columna p-fila m-jcsb m-aifs m-100" data-galeria>
 
-                    <div class="galeria-piezas flex m-wrap m-jcsb m-aifs">
-                        <a class="galeria-imagen m-45" href="imagenes/muestras/horizontal.webp" data-galeria-item data-texto="Texto opcional de esta pieza.">
-                            <img src="imagenes/muestras/horizontal.webp" alt="Muestra de packaging de Verdadero Café" loading="lazy">
-                        </a>
-
-                        <div class="flex m-columna m-25">
-                            <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                                <img src="imagenes/muestras/horizontal.webp" alt="Detalle de packaging" loading="lazy">
+                    <div class="flex m-columna m-100 p-70">
+                        <div class="galeria-piezas flex m-wrap m-jcsb m-aifs m-100">
+                            <a class="galeria-imagen m-100 t-50" href="imagenes/muestras/vertical.webp" data-galeria-item data-texto="Texto opcional de esta pieza.">
+                                <img src="imagenes/muestras/vertical.webp" alt="Muestra de packaging de Verdadero Café" loading="lazy">
                             </a>
-                        </div>
 
-                        <a class="galeria-imagen m-25" href="imagenes/muestras/vertical.webp" data-galeria-item>
-                            <img src="imagenes/muestras/vertical.webp" alt="Otra pieza de Verdadero Café" loading="lazy">
-                        </a>
+                            <div class="flex m-columna m-100 t-45">
+                                <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                                    <img src="imagenes/muestras/horizontal.webp" alt="Detalle de packaging" loading="lazy">
+                                </a>
+                                <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                                    <img src="imagenes/muestras/horizontal.webp" alt="Otra pieza de Verdadero Café" loading="lazy">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="galeria-texto mt-15">
+                            <h2><button type="button" data-galeria-abrir>Verdadero Café <span aria-hidden="true">↗</span></button></h2>
+                            <p>Packaging. Identidad visual</p>
+                        </div>
                     </div>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Verdadero Café <span aria-hidden="true">↗</span></button></h2>
-                        <p>Packaging. Identidad visual</p>
+
+                    <div class="galeria-lateral m-100 p-25">
+                        <div class="galeria-texto">
+                            <p>Texto breve sobre el proyecto, su planteamiento gráfico y las aplicaciones desarrolladas.</p>
+                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
+                        </div>
                     </div>
+
                 </article>
 
-                <article class="galeria-grupo m-45 p-20" data-galeria>
+            </section>
+
+            <!-- PROYECTOS INDEPENDIENTES EN LA MISMA LÍNEA -->
+            <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
+
+                <article class="galeria-grupo flex m-columna m-100 t-45 p-30" data-galeria>
                     <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                         <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Velsan Design" loading="lazy">
                     </a>
@@ -51,9 +65,9 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-                <article class="galeria-grupo m-45 p-25" data-galeria>
-                    <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                        <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Con Calore" loading="lazy">
+                <article class="galeria-grupo flex m-columna m-100 t-45 p-30" data-galeria>
+                    <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
+                        <img src="imagenes/muestras/cuadrada.webp" alt="Muestra de Con Calore" loading="lazy">
                     </a>
                     <div class="galeria-texto">
                         <h2><button type="button" data-galeria-abrir>Con Calore <span aria-hidden="true">↗</span></button></h2>
@@ -61,18 +75,13 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-            </section>
-
-            <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
-
-                <article class="galeria-grupo m-100 p-30" data-galeria>
-
-                    <div class="galeria-piezas flex m-jcsb m-aifs">
-                        <a class="galeria-imagen m-60" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                <article class="galeria-grupo flex m-columna m-100 t-45 p-30" data-galeria>
+                    <div class="galeria-piezas flex m-columna">
+                        <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                             <img src="imagenes/muestras/horizontal.webp" alt="Muestra editorial de Ourives Compostela" loading="lazy">
                         </a>
-                        <a class="galeria-imagen m-33" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
-                            <img src="imagenes/muestras/cuadrada.webp" alt="Detalle editorial de Ourives Compostela" loading="lazy">
+                        <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                            <img src="imagenes/muestras/horizontal.webp" alt="Detalle editorial de Ourives Compostela" loading="lazy">
                         </a>
                     </div>
                     <div class="galeria-texto">
@@ -81,47 +90,60 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-                <article class="galeria-grupo m-100 p-60" data-galeria>
-                    <div class="galeria-piezas flex m-wrap m-jcsb m-aifs">
-                        <a class="galeria-imagen m-45" href="imagenes/muestras/horizontal.webp" data-galeria-item data-texto="Texto opcional sobre el diseño editorial.">
-                            <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Amboage" loading="lazy">
-                        </a>
-                        <div class="flex m-columna m-45 p-20">
-                            <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                                <img src="imagenes/muestras/horizontal.webp" alt="Detalle de Amboage" loading="lazy">
-                            </a>
+            </section>
+
+            <!-- PROYECTO: IMAGEN PRINCIPAL Y DETALLES -->
+            <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
+
+                <article class="galeria-grupo flex m-columna p-fila m-jcsb m-aifs m-100" data-galeria>
+
+                    <div class="galeria-lateral m-100 p-25">
+                        <div class="galeria-texto">
+                            <p>Texto breve opcional sobre el diseño editorial.</p>
+                            <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
                         </div>
-                        <div class="m-45 p-30">
-                            <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                                <img src="imagenes/muestras/horizontal.webp" alt="Otra pieza de Amboage" loading="lazy">
+                    </div>
+
+                    <div class="flex m-columna m-100 p-70">
+                        <div class="galeria-piezas flex m-wrap m-jcsb m-aifs m-100">
+                            <a class="galeria-imagen m-100 t-60" href="imagenes/muestras/horizontal.webp" data-galeria-item data-texto="Texto opcional sobre el diseño editorial.">
+                                <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Amboage" loading="lazy">
                             </a>
-                            <div class="galeria-texto">
-                                <p>Texto breve opcional debajo de la imagen.</p>
-                                <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
+                            <div class="flex m-columna m-100 t-30">
+                                <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                                    <img src="imagenes/muestras/horizontal.webp" alt="Detalle de Amboage" loading="lazy">
+                                </a>
+                                <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
+                                    <img src="imagenes/muestras/cuadrada.webp" alt="Otra pieza de Amboage" loading="lazy">
+                                </a>
                             </div>
                         </div>
+                        <div class="galeria-texto mt-15">
+                            <h2><button type="button" data-galeria-abrir>Amboage <span aria-hidden="true">↗</span></button></h2>
+                            <p>Editorial. Motion graphics</p>
+                        </div>
                     </div>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Amboage <span aria-hidden="true">↗</span></button></h2>
-                        <p>Editorial. Motion graphics</p>
-                    </div>
+
                 </article>
 
             </section>
 
+            <!-- CUATRO COLUMNAS DE IMÁGENES COMO MÁXIMO -->
             <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
-                <article class="galeria-grupo m-100 p-45" data-galeria>
-                    <div class="galeria-piezas flex m-jcsb m-aifs">
-                        <a class="galeria-imagen m-45" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                            <img src="imagenes/muestras/horizontal.webp" alt="Muestra de 4Blocks" loading="lazy">
+                <article class="galeria-grupo flex m-columna m-100 p-50" data-galeria>
+                    <div class="galeria-piezas flex m-wrap m-jcsb m-aifs">
+                        <a class="galeria-imagen m-100 t-50" href="imagenes/muestras/vertical.webp" data-galeria-item>
+                            <img src="imagenes/muestras/vertical.webp" alt="Muestra de 4Blocks" loading="lazy">
                         </a>
-                        <a class="galeria-imagen m-25" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                            <img src="imagenes/muestras/horizontal.webp" alt="Detalle de 4Blocks" loading="lazy">
-                        </a>
-                        <a class="galeria-imagen m-25" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
-                            <img src="imagenes/muestras/cuadrada.webp" alt="Otra pieza de 4Blocks" loading="lazy">
-                        </a>
+                        <div class="flex m-columna m-100 t-45">
+                            <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                                <img src="imagenes/muestras/horizontal.webp" alt="Detalle de 4Blocks" loading="lazy">
+                            </a>
+                            <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
+                                <img src="imagenes/muestras/cuadrada.webp" alt="Otra pieza de 4Blocks" loading="lazy">
+                            </a>
+                        </div>
                     </div>
                     <div class="galeria-texto">
                         <h2><button type="button" data-galeria-abrir>4Blocks <span aria-hidden="true">↗</span></button></h2>
@@ -129,10 +151,9 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-                <article class="galeria-grupo m-45 p-22" data-galeria>
-
-                    <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                        <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Rivadulla" loading="lazy">
+                <article class="galeria-grupo flex m-columna m-100 t-45 p-22" data-galeria>
+                    <a class="galeria-imagen" href="imagenes/muestras/vertical.webp" data-galeria-item>
+                        <img src="imagenes/muestras/vertical.webp" alt="Muestra de Rivadulla" loading="lazy">
                     </a>
                     <div class="galeria-texto">
                         <h2><button type="button" data-galeria-abrir>Rivadulla <span aria-hidden="true">↗</span></button></h2>
@@ -140,9 +161,9 @@ require __DIR__ . "/includes/head.php";
                     </div>
                 </article>
 
-                <article class="galeria-grupo m-45 p-30" data-galeria>
-                    <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                        <img src="imagenes/muestras/horizontal.webp" alt="Muestra de De Meu Escola" loading="lazy">
+                <article class="galeria-grupo flex m-columna m-100 t-45 p-22" data-galeria>
+                    <a class="galeria-imagen" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
+                        <img src="imagenes/muestras/cuadrada.webp" alt="Muestra de De Meu Escola" loading="lazy">
                     </a>
                     <div class="galeria-texto">
                         <h2><button type="button" data-galeria-abrir>De Meu Escola <span aria-hidden="true">↗</span></button></h2>

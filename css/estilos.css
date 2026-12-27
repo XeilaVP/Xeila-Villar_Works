@@ -2246,11 +2246,17 @@ footer {
     color: var(--color-fondo);
 }
 
+/* Evita que el overflow de body cree un contenedor de scroll para sticky. */
+body:is(#grafico, #marketing) {
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
 .galeria-editorial {
     --linea-editorial: color-mix(in srgb, var(--color-separador) 25%, transparent);
 
     > .contenido {
-        width: 75%;
+        width: 85%;
         max-width: 1200px;
         padding: 105px 0 70px;
         background-image: linear-gradient(var(--linea-editorial), var(--linea-editorial)),
@@ -2300,6 +2306,12 @@ footer {
             border: 0;
             padding: 0;
         }
+
+        .galeria-fila + .galeria-fila {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid var(--linea-editorial);
+        }
     }
 
     .galeria-fila {
@@ -2311,15 +2323,13 @@ footer {
 
     .galeria-grupo {
         min-width: 0;
-        display: flex;
-        flex-direction: column;
-        gap: 9px;
+        gap: 12px 2%;
     }
 
     .galeria-piezas {
-        gap: 12px 2%;
+        gap: 18px 2%;
 
-        > .flex.m-columna {gap: 9px;}
+        > .flex.m-columna {gap: 18px;}
     }
 
     .galeria-imagen {
@@ -2388,19 +2398,42 @@ footer {
 
     .galeria-imagen + .galeria-texto {margin-top: 7px;}
 
+    /* Columna editorial: se extiende a la altura de las imágenes. */
+    .galeria-lateral {
+        align-self: stretch;
+        padding-left: 20px;
+        border-left: 1px solid var(--linea-editorial);
+
+        &:first-child {
+            padding: 0 20px 0 0;
+            border: 0;
+            border-right: 1px solid var(--linea-editorial);
+        }
+
+        .galeria-texto {
+            h2, h3 {font-size: clamp(16px, 1.4vw, 20px);}
+            p {font-size: 15px; line-height: 1.55;}
+            p + p {margin-top: 15px;}
+        }
+
+        .galeria-sticky {
+            position: sticky;
+            top: 105px;
+        }
+    }
+
     .galeria-newsletters {
         padding-bottom: 0;
 
-        .galeria-fila {
-            align-items: flex-end;
-            border-bottom: 1px solid var(--color-separador);
+        /* Solo las filas que llevan esta clase se recortan. */
+        .galeria-recorte {
+            .galeria-piezas {
+                height: clamp(340px, 38vw, 540px);
+                overflow: hidden;
+                border-bottom: 1px solid var(--color-separador);
+            }
+            .galeria-desplazada {margin-top: 25px;}
         }
-        .galeria-texto {min-height: 42px;}
-        .galeria-piezas {
-            height: clamp(280px, 33vw, 420px);
-            overflow: hidden;
-        }
-        .galeria-desplazada {margin-top: 25px;}
     }
 }
 
@@ -2408,8 +2441,12 @@ footer {
     .galeria-editorial {
         > .contenido {width: 90%;}
         .galeria-cabecera {gap: 20px;}
-        .galeria-newsletters .galeria-fila {border-bottom: 0;}
-        .galeria-newsletters .galeria-piezas {border-bottom: 1px solid var(--color-separador);}
+        .galeria-lateral {
+            padding: 0;
+            border: 0;
+            &:first-child {padding: 0; border: 0;}
+            .galeria-sticky {position: static;}
+        }
     }
 
 
@@ -2779,7 +2816,7 @@ footer {
         }
         .galeria-fila {gap: 26px 2%; padding: 24px 0;}
         .galeria-seccion {padding: 20px 0 32px;}
-        .galeria-newsletters .galeria-piezas {height: 280px;}
+        .galeria-newsletters .galeria-recorte .galeria-piezas {height: 380px;}
     }
 
     /* ---------- NAVEGACIÓN COMPARTIDA ---------- */
