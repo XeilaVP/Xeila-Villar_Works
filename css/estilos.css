@@ -527,18 +527,17 @@ header {
 }
 .web-presentacion, .producto-presentacion {
     width: 100%;
-    gap: 40px;
+    gap: 5%;
     align-items: flex-end;
     margin-bottom: 28px;
     h1 {
-        flex: 1;
+        flex-shrink: 0;
         font-size: clamp(56px, 6.8vw, 115px);
         line-height: .95;
         letter-spacing: -.04em;
         font-weight: 700;
     }
     p {
-        max-width: 38ch;
         flex-shrink: 0;
         font-size: clamp(16px, 1.2vw, 20px);
         line-height: 1.55;
@@ -560,6 +559,8 @@ header {
 .web-categorias-lista, .producto-categorias-lista {
     gap: 13px;
     flex-wrap: wrap;
+    font: inherit;
+    margin: 0;
 }
 .web-bajar, .producto-bajar {
     display: inline-flex;
@@ -574,6 +575,9 @@ header {
 }
 
 /* ---------- GALERÍA DE PROYECTOS ---------- */
+.proyectos-inicio {scroll-margin-top: 130px;}
+
+
 #web-producto-portfolio, .galeria-editorial {
     > .contenido {
         --linea-editorial: color-mix(in srgb, var(--color-separador) 15%, transparent);
@@ -595,7 +599,6 @@ header {
         gap: clamp(180px, 14vw, 250px) 5%;
         padding: 90px 0 0;
         margin: 0 auto 220px;
-        scroll-margin-top: 130px;
     }
 
     .web-seccion {
@@ -2286,20 +2289,9 @@ body:is(#grafico, #marketing) {
 
 .galeria-editorial {
     .galeria-seccion {
-        border-top: 1px solid var(--color-separador);
-        padding: 22px 0 42px;
+        padding: 0 0 42px;
 
-        > h2 {
-            font-size: clamp(20px, 1.7vw, 28px);
-            font-weight: 600;
-            letter-spacing: -.035em;
-            margin-bottom: 30px;
-        }
-
-        .galeria-fila {
-            border: 0;
-            padding: 0;
-        }
+        > .web-categorias {margin-bottom: 30px;}
 
         .galeria-fila + .galeria-fila {
             margin-top: 40px;
@@ -2311,8 +2303,6 @@ body:is(#grafico, #marketing) {
     .galeria-fila {
         width: 100%;
         gap: 36px 2%;
-        border-top: 1px solid var(--linea-editorial);
-        padding: 28px 0 38px;
     }
 
     .galeria-grupo {
@@ -2476,10 +2466,6 @@ body:is(#grafico, #marketing) {
 
         h1 {
             font-size: clamp(48px, 7vw, 75px);
-        }
-
-        > p {
-            width: 38%;
         }
     }
 
@@ -2793,8 +2779,8 @@ body:is(#grafico, #marketing) {
 ========================================================= */
 @media (max-width: 700px) {
     .galeria-editorial {
-        .galeria-fila {gap: 26px 2%; padding: 24px 0;}
-        .galeria-seccion {padding: 20px 0 32px;}
+        .galeria-fila {gap: 26px 2%;}
+        .galeria-seccion {padding-bottom: 32px;}
         .galeria-newsletters .galeria-recorte .galeria-piezas {height: 380px;}
     }
 
@@ -2940,7 +2926,9 @@ body:is(#grafico, #marketing) {
     #web-producto-portfolio, .galeria-editorial {
         > .contenido {width: 90%;}
     }
-    #web-producto-portfolio .web-cabecera, #web-producto-portfolio .producto-cabecera { margin-bottom: 35px; }
+    #web-producto-portfolio, .galeria-editorial {
+        .web-cabecera, .producto-cabecera {margin-bottom: 35px;}
+    }
     .web-superior, .producto-superior {
         margin-bottom: 24px;
         font-size: 10px;
@@ -2972,6 +2960,7 @@ body:is(#grafico, #marketing) {
     }
     .web-categorias-lista, .producto-categorias-lista { gap: 6px; }
     .web-bajar, .producto-bajar { font-size: 10px; }
+    .proyectos-inicio {scroll-margin-top: 100px;}
     /* ---------- PROYECTOS ---------- */
     #web-producto-portfolio, .galeria-editorial {
         > .contenido {
@@ -2989,7 +2978,6 @@ body:is(#grafico, #marketing) {
             row-gap: 85px;
             padding-top: 35px;
             margin-bottom: 95px;
-            scroll-margin-top: 100px;
         }
 
         .web-seccion {scroll-margin-top: 100px;}

@@ -3,6 +3,14 @@ $esInicio = false;
 $idPagina = "web-producto";
 $titulo = "Diseño web, UX/UI y producto digital | Xeila Villar";
 
+$cabeceraGaleria = [
+    "superior" => "01 / PRODUCTO & WEB UX/UI",
+    "titulo" => ["Del diseño", "al código."],
+    "descripcion" => "Diseño y desarrollo productos digitales a partir de necesidades reales. Desde el análisis de procesos y la definición de la experiencia de usuario hasta la creación de interfaces y herramientas funcionales.",
+    "categorias" => ["ESTRATEGIA", "DISEÑO DE PRODUCTO", "DESARROLLO"],
+    "proyectos" => "#proyectos-producto"
+];
+
 require __DIR__ . "/includes/head.php";
 ?>
 
@@ -11,47 +19,10 @@ require __DIR__ . "/includes/head.php";
 
         <div class="contenido m-columna flex m-aic m-jcc">
 
-            <!-- HERO -->
-            <section class="producto-cabecera">
-
-                <div class="producto-superior flex m-jcsb">
-                    <span>01 / PRODUCTO &amp; WEB UX/UI</span>
-                </div>
-
-                <div class="producto-presentacion flex m-jcsb">
-
-                    <h1>
-                        Del diseño<br>
-                        al código.
-                    </h1>
-
-                    <p>
-                        Diseño y desarrollo productos digitales a partir de necesidades reales. Desde el análisis de procesos y la definición 
-                        de la experiencia de usuario hasta la creación de interfaces y herramientas funcionales.
-                    </p>
-
-                </div>
-
-                <div class="producto-categorias flex m-jcsb m-aic">
-
-                    <div class="producto-categorias-lista flex m-aic">
-                        <span>ESTRATEGIA</span>
-                        <span>—</span>
-                        <span>DISEÑO DE PRODUCTO</span>
-                        <span>—</span>
-                        <span>DESARROLLO</span>
-                    </div>
-
-                    <a href="#proyectos-producto" class="producto-bajar">
-                        <i class="fa-solid fa-arrow-down"></i>
-                        PROYECTOS
-                    </a>
-                </div>
-            </section>
-
+            <?php require __DIR__ . "/includes/cabecera-galeria.php"; ?>
 
             <!-- PROYECTO DE PRODUCTO DESTACADO -->
-            <section id="proyectos-producto" class="producto-proyectos flex m-wrap m-jcc m-aifs m-100">
+            <section id="proyectos-producto" class="producto-proyectos proyectos-inicio flex m-wrap m-jcc m-aifs m-100">
 
                 <!-- PROYECTO FREELANCE CONNECT -->
                 <article class="producto-proyecto m-80 t-65 p-50" data-entrada="centro">
@@ -107,15 +78,10 @@ require __DIR__ . "/includes/head.php";
 
                 <div class="web-intro">
 
-                    <div class="web-categorias flex m-aic">
-                        <div class="web-categorias-lista flex m-aic">
-                            <span>UX/UI</span>
-                            <span>—</span>
-                            <span>DISEÑO WEB</span>
-                            <span>—</span>
-                            <span>DESARROLLO WEB</span>
-                        </div>
-                    </div>
+                    <?php
+                    $categoriasSeccion = ["UX/UI", "DISEÑO WEB", "DESARROLLO WEB"];
+                    require __DIR__ . "/includes/categoria-galeria.php";
+                    ?>
                 </div>
 
                 <div class="web-proyectos flex m-wrap m-jcsb m-aifs m-100">

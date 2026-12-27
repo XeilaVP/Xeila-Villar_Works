@@ -3,6 +3,14 @@ $esInicio = false;
 $idPagina = "marketing";
 $titulo = "Marketing digital | Xeila Villar";
 
+$cabeceraGaleria = [
+    "superior" => "03 / MARKETING DIGITAL",
+    "titulo" => ["Marketing", "digital."],
+    "descripcion" => "Concepto creativo y dirección de arte, creatividades para redes sociales y diseño de newsletters.",
+    "categorias" => ["CONCEPTO CREATIVO", "RRSS", "NEWSLETTERS"],
+    "proyectos" => "#proyectos-marketing"
+];
+
 require __DIR__ . "/includes/head.php";
 ?>
 
@@ -10,14 +18,14 @@ require __DIR__ . "/includes/head.php";
     <main class="galeria-editorial contenedor">
         <div class="contenido m-columna flex m-aic m-jcc">
 
-            <div class="producto-presentacion flex m-jcsb">
-                <h1>Marketing digital.</h1>
-                <p>Concepto creativo y dirección de arte, creatividades para redes sociales y diseño de newsletters.</p>
-            </div>
+            <?php require __DIR__ . "/includes/cabecera-galeria.php"; ?>
 
             <!-- CONCEPTO CREATIVO -->
-            <section class="galeria-seccion m-100">
-                <h2>Concepto creativo</h2>
+            <section id="proyectos-marketing" class="galeria-seccion proyectos-inicio m-100">
+                <?php
+                $categoriasSeccion = ["CONCEPTO CREATIVO"];
+                require __DIR__ . "/includes/categoria-galeria.php";
+                ?>
 
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
@@ -74,7 +82,10 @@ require __DIR__ . "/includes/head.php";
 
             <!-- RRSS (ORGÁNICO Y PAID MEDIA) -->
             <section class="galeria-seccion m-100">
-                <h2>RRSS</h2>
+                <?php
+                $categoriasSeccion = ["RRSS"];
+                require __DIR__ . "/includes/categoria-galeria.php";
+                ?>
 
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
@@ -147,7 +158,10 @@ require __DIR__ . "/includes/head.php";
 
             <!-- NEWSLETTERS: completar data-figma con la URL de cada diseño. -->
             <section class="galeria-seccion galeria-newsletters m-100">
-                <h2>Newsletters</h2>
+                <?php
+                $categoriasSeccion = ["NEWSLETTERS"];
+                require __DIR__ . "/includes/categoria-galeria.php";
+                ?>
 
                 <!-- Ejemplo de imágenes largas con texto lateral sticky. -->
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
