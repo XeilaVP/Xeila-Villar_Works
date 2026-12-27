@@ -660,18 +660,26 @@ header {
 }
 
 /* Foco en el proyecto activo */
-#web-producto-portfolio {
-    article[data-entrada] {
-        transition: opacity .3s ease;
+@media (hover: hover) and (pointer: fine) {
+    #web-producto-portfolio {
+        isolation: isolate;
 
-        &:hover, &:focus-within {
-            p {font-weight: 500;}
+        &::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background: var(--color-titulo);
+            opacity: 0;
+            transition: opacity .35s ease;
         }
-    }
+        &:has(article[data-entrada]:hover)::before {opacity: .55;}
 
-    @media (hover: hover) and (pointer: fine) {
-        &:has(article[data-entrada]:hover) {
-            article[data-entrada]:not(:hover, :has(:focus-visible)) {opacity: .45;}
+        article[data-entrada]:hover {
+            position: relative;
+            z-index: 2;
+            background: var(--color-fondo);
         }
     }
 }
