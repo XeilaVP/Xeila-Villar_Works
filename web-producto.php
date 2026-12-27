@@ -153,7 +153,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Diseño y maquetación de una landing para una marca de cosmética.</p>
                                 <div>
                                     <h2>Avon</h2>
-                                    <span></span>
+                                    <span>2025</span>
                                 </div>
                             </a>
                         </div>
@@ -171,7 +171,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Diseño y maquetación de una web para una campaña de Bizum.</p>
                                 <div>
                                     <h2>Bizumería</h2>
-                                    <span></span>
+                                    <span>2026</span>
                                 </div>
                             </a>
                         </div>
@@ -189,7 +189,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Maquetación de una landing sobre mensajería para empresas.</p>
                                 <div>
                                     <h2>Blip</h2>
-                                    <span></span>
+                                    <span>2025</span>
                                 </div>
                             </a>
                         </div>
@@ -207,7 +207,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Maquetación de la web de una escuela universitaria.</p>
                                 <div>
                                     <h2>ESUE</h2>
-                                    <span></span>
+                                    <span>2025</span>
                                 </div>
                             </a>
                         </div>
@@ -225,7 +225,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Diseño y desarrollo de la web de una pizzería.</p>
                                 <div>
                                     <h2>Gorlomi</h2>
-                                    <span></span>
+                                    <span>2024</span>
                                 </div>
                             </a>
                         </div>
@@ -247,7 +247,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Desarrollo de un portfolio de fotografía.</p>
                                 <div>
                                     <h2>Fotografía</h2>
-                                    <span></span>
+                                    <span>2023</span>
                                 </div>
                             </a>
                         </div>
@@ -265,7 +265,7 @@ require __DIR__ . "/includes/head.php";
                                 <p class="web-proyecto-descripcion">Desarrollo de la web de un restaurante.</p>
                                 <div>
                                     <h2>Restaurante</h2>
-                                    <span></span>
+                                    <span>2023</span>
                                 </div>
                             </a>
                         </div>
