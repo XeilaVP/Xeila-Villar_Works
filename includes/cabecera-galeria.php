@@ -7,9 +7,9 @@
 
     <div class="producto-presentacion flex m-jcsb">
 
-        <h1 class="m-100 t-45"><?= implode("<br>", array_map("htmlspecialchars", $cabeceraGaleria["titulo"])) ?></h1>
+        <h1 class="m-100 t-55"><?= implode("<br>", array_map("htmlspecialchars", $cabeceraGaleria["titulo"])) ?></h1>
 
-        <p class="m-100 t-50">
+        <p class="m-100 t-40">
             <?= htmlspecialchars($cabeceraGaleria["descripcion"], ENT_QUOTES, "UTF-8") ?>
         </p>
 
