@@ -35,11 +35,13 @@ require __DIR__ . "/includes/head.php";
                                 </a>
                             </div>
                             <div class="galeria-texto m-100 p-25">
-                                <h3><button type="button" data-galeria-abrir>Proyecto / cliente <span aria-hidden="true">↗</span></button></h3>
-                                <p>Dirección de arte</p>
                                 <p>Texto breve sobre el concepto y desarrollo visual de la campaña.</p>
                                 <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
                             </div>
+                        </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Proyecto / cliente <span aria-hidden="true">↗</span></button></h3>
+                            <p>Dirección de arte</p>
                         </div>
                     </article>
 
@@ -68,10 +70,7 @@ require __DIR__ . "/includes/head.php";
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
                     <article class="galeria-grupo m-100 p-45" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>Correos Express <span aria-hidden="true">↗</span></button></h3>
-                            <p>Campaña. Redes sociales</p>
-                        </div>
+
 
                         <div class="galeria-piezas flex m-wrap m-jcsb m-aifs">
                             <a class="galeria-imagen m-45" href="imagenes/muestras/video.mp4" data-galeria-item data-tipo="video" data-texto="Texto opcional del vídeo.">
@@ -86,13 +85,14 @@ require __DIR__ . "/includes/head.php";
                                 <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
                             </div>
                         </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Correos Express <span aria-hidden="true">↗</span></button></h3>
+                            <p>Campaña. Redes sociales</p>
+                        </div>
                     </article>
 
                     <article class="galeria-grupo m-100 t-45 p-25" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>Revlon Professional <span aria-hidden="true">↗</span></button></h3>
-                            <p>Paid media. Meta</p>
-                        </div>
+
                         <div class="galeria-piezas flex m-jcsb m-aifs">
                             <a class="galeria-imagen m-50" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
                                 <img src="imagenes/muestras/cuadrada.webp" alt="Muestra de creatividad de Revlon Professional" loading="lazy">
@@ -101,13 +101,14 @@ require __DIR__ . "/includes/head.php";
                                 <img src="imagenes/muestras/vertical.webp" alt="Otra creatividad de Revlon Professional" loading="lazy">
                             </a>
                         </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Revlon Professional <span aria-hidden="true">↗</span></button></h3>
+                            <p>Paid media. Meta</p>
+                        </div>
                     </article>
 
                     <article class="galeria-grupo m-100 t-45 p-22" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>IML <span aria-hidden="true">↗</span></button></h3>
-                            <p>Redes sociales</p>
-                        </div>
+
                         <div class="galeria-piezas flex m-jcsb m-aifs">
                             <div class="m-45">
                                 <a class="galeria-imagen" href="imagenes/muestras/vertical.webp" data-galeria-item>
@@ -121,6 +122,10 @@ require __DIR__ . "/includes/head.php";
                                 <img src="imagenes/muestras/vertical.webp" alt="Otra creatividad de IML" loading="lazy">
                             </a>
                         </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>IML <span aria-hidden="true">↗</span></button></h3>
+                            <p>Redes sociales</p>
+                        </div>
                     </article>
 
                 </div>
@@ -133,10 +138,7 @@ require __DIR__ . "/includes/head.php";
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
                     <article class="galeria-grupo m-100 p-45" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>Blip <span aria-hidden="true">↗</span></button></h3>
-                            <p>CRM. Newsletters</p>
-                        </div>
+
                         <div class="galeria-piezas flex m-jcsb m-aifs">
                             <a class="galeria-imagen m-45" href="imagenes/muestras/newsletter.webp" data-galeria-item data-tipo="newsletter" data-figma="">
                                 <img src="imagenes/muestras/newsletter.webp" alt="Muestra de newsletter de Blip" loading="lazy">
@@ -145,29 +147,35 @@ require __DIR__ . "/includes/head.php";
                                 <img src="imagenes/muestras/newsletter.webp" alt="Otra newsletter de Blip" loading="lazy">
                             </a>
                         </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Blip <span aria-hidden="true">↗</span></button></h3>
+                            <p>CRM. Newsletters</p>
+                        </div>
                     </article>
 
                     <article class="galeria-grupo m-45 p-20" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>Yelmo Cines <span aria-hidden="true">↗</span></button></h3>
-                            <p>CRM. Fidelización</p>
-                        </div>
+
                         <div class="galeria-piezas">
                             <a class="galeria-imagen" href="imagenes/muestras/newsletter.webp" data-galeria-item data-tipo="newsletter" data-figma="">
                                 <img src="imagenes/muestras/newsletter.webp" alt="Muestra de newsletter de Yelmo Cines" loading="lazy">
                             </a>
                         </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Yelmo Cines <span aria-hidden="true">↗</span></button></h3>
+                            <p>CRM. Fidelización</p>
+                        </div>
                     </article>
 
                     <article class="galeria-grupo m-45 p-20" data-galeria>
-                        <div class="galeria-texto">
-                            <h3><button type="button" data-galeria-abrir>Boehringer Ingelheim <span aria-hidden="true">↗</span></button></h3>
-                            <p>CRM. Newsletter</p>
-                        </div>
+
                         <div class="galeria-piezas">
                             <a class="galeria-imagen galeria-desplazada" href="imagenes/muestras/newsletter.webp" data-galeria-item data-tipo="newsletter" data-figma="">
                                 <img src="imagenes/muestras/newsletter.webp" alt="Muestra de newsletter de Boehringer Ingelheim" loading="lazy">
                             </a>
+                        </div>
+                        <div class="galeria-texto">
+                            <h3><button type="button" data-galeria-abrir>Boehringer Ingelheim <span aria-hidden="true">↗</span></button></h3>
+                            <p>CRM. Newsletter</p>
                         </div>
                     </article>
 
