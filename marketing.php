@@ -16,7 +16,7 @@ require __DIR__ . "/includes/head.php";
             </div>
 
             <!-- CONCEPTO CREATIVO -->
-            <section class="galeria-seccion">
+            <section class="galeria-seccion m-100">
                 <h2>Concepto creativo</h2>
 
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
@@ -73,7 +73,7 @@ require __DIR__ . "/includes/head.php";
             </section>
 
             <!-- RRSS (ORGÁNICO Y PAID MEDIA) -->
-            <section class="galeria-seccion">
+            <section class="galeria-seccion m-100">
                 <h2>RRSS</h2>
 
                 <div class="galeria-fila flex m-wrap m-jcsb m-aifs">
@@ -146,7 +146,7 @@ require __DIR__ . "/includes/head.php";
             </section>
 
             <!-- NEWSLETTERS: completar data-figma con la URL de cada diseño. -->
-            <section class="galeria-seccion galeria-newsletters">
+            <section class="galeria-seccion galeria-newsletters m-100">
                 <h2>Newsletters</h2>
 
                 <!-- Ejemplo de imágenes largas con texto lateral sticky. -->
