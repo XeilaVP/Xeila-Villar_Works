@@ -166,8 +166,8 @@ document.addEventListener("DOMContentLoaded", () => {
                         scrollTrigger: {
                             trigger: proyecto,
                             start: "top bottom",
-                            end: "center 60%",
-                            scrub: .4
+                            end: "top 75%",
+                            scrub: true
                         }
                     });
                     revelado.fromTo(contenedor, {
