@@ -167,7 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             trigger: proyecto,
                             start: "top bottom",
                             end: "top 65%",
-                            scrub: true
+                            scrub: .15
                         }
                     });
                     revelado.fromTo(contenedor, {
