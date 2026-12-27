@@ -29,17 +29,16 @@ require __DIR__ . "/includes/head.php";
                             <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                                 <img src="imagenes/muestras/horizontal.webp" alt="Detalle de packaging" loading="lazy">
                             </a>
-                            <div class="galeria-texto">
-                                <h2><button type="button" data-galeria-abrir>Verdadero Café <span aria-hidden="true">↗</span></button></h2>
-                                <p>Packaging. Identidad visual</p>
-                            </div>
                         </div>
 
                         <a class="galeria-imagen m-25" href="imagenes/muestras/vertical.webp" data-galeria-item>
                             <img src="imagenes/muestras/vertical.webp" alt="Otra pieza de Verdadero Café" loading="lazy">
                         </a>
                     </div>
-
+                    <div class="galeria-texto">
+                        <h2><button type="button" data-galeria-abrir>Verdadero Café <span aria-hidden="true">↗</span></button></h2>
+                        <p>Packaging. Identidad visual</p>
+                    </div>
                 </article>
 
                 <article class="galeria-grupo m-45 p-20" data-galeria>
@@ -67,10 +66,7 @@ require __DIR__ . "/includes/head.php";
             <section class="galeria-fila flex m-wrap m-jcsb m-aifs">
 
                 <article class="galeria-grupo m-100 p-30" data-galeria>
-                    <div class="galeria-texto">
-                        <h2><button type="button" data-galeria-abrir>Ourives Compostela <span aria-hidden="true">↗</span></button></h2>
-                        <p>Diseño editorial</p>
-                    </div>
+
                     <div class="galeria-piezas flex m-jcsb m-aifs">
                         <a class="galeria-imagen m-60" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                             <img src="imagenes/muestras/horizontal.webp" alt="Muestra editorial de Ourives Compostela" loading="lazy">
@@ -78,6 +74,10 @@ require __DIR__ . "/includes/head.php";
                         <a class="galeria-imagen m-33" href="imagenes/muestras/cuadrada.webp" data-galeria-item>
                             <img src="imagenes/muestras/cuadrada.webp" alt="Detalle editorial de Ourives Compostela" loading="lazy">
                         </a>
+                    </div>
+                    <div class="galeria-texto">
+                        <h2><button type="button" data-galeria-abrir>Ourives Compostela <span aria-hidden="true">↗</span></button></h2>
+                        <p>Diseño editorial</p>
                     </div>
                 </article>
 
@@ -90,10 +90,6 @@ require __DIR__ . "/includes/head.php";
                             <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
                                 <img src="imagenes/muestras/horizontal.webp" alt="Detalle de Amboage" loading="lazy">
                             </a>
-                            <div class="galeria-texto">
-                                <h2><button type="button" data-galeria-abrir>Amboage <span aria-hidden="true">↗</span></button></h2>
-                                <p>Editorial. Motion graphics</p>
-                            </div>
                         </div>
                         <div class="m-45 p-30">
                             <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
@@ -104,6 +100,10 @@ require __DIR__ . "/includes/head.php";
                                 <button class="galeria-cta" type="button" data-galeria-abrir>Ver más <span aria-hidden="true">↗</span></button>
                             </div>
                         </div>
+                    </div>
+                    <div class="galeria-texto">
+                        <h2><button type="button" data-galeria-abrir>Amboage <span aria-hidden="true">↗</span></button></h2>
+                        <p>Editorial. Motion graphics</p>
                     </div>
                 </article>
 
@@ -130,13 +130,14 @@ require __DIR__ . "/includes/head.php";
                 </article>
 
                 <article class="galeria-grupo m-45 p-22" data-galeria>
+
+                    <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
+                        <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Rivadulla" loading="lazy">
+                    </a>
                     <div class="galeria-texto">
                         <h2><button type="button" data-galeria-abrir>Rivadulla <span aria-hidden="true">↗</span></button></h2>
                         <p>Comunicación visual</p>
                     </div>
-                    <a class="galeria-imagen" href="imagenes/muestras/horizontal.webp" data-galeria-item>
-                        <img src="imagenes/muestras/horizontal.webp" alt="Muestra de Rivadulla" loading="lazy">
-                    </a>
                 </article>
 
                 <article class="galeria-grupo m-45 p-30" data-galeria>
