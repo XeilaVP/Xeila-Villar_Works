@@ -1,3 +1,24 @@
+// La cortina queda disponible para las galerías de Marketing y Gráfico.
+function revelarProyecto(proyecto, contenedor, info, desenfoque, cortina = false) {
+    const revelado = gsap.timeline({
+        defaults: {duration: 1, ease: "power1.inOut"},
+        scrollTrigger: {
+            trigger: proyecto,
+            start: "top bottom",
+            end: "center 55%",
+            scrub: 1
+        }
+    });
+    revelado.fromTo(contenedor, {
+        ...(cortina && {clipPath: "inset(50% 20% 50% 20%)"}),
+        filter: `blur(${desenfoque}px)`
+    }, {
+        ...(cortina && {clipPath: "inset(0% 0% 0% 0%)"}),
+        filter: "blur(0px)"
+    }, 0);
+    if (info) revelado.fromTo(info, {opacity: 0}, {opacity: 1}, 0);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
 
     // =========================================
@@ -157,27 +178,32 @@ document.addEventListener("DOMContentLoaded", () => {
                     const contenedor = proyecto.querySelector(".web-proyecto-imagen, .producto-proyecto-imagen");
                     if (!contenedor) return;
 
-                    // Revelado de cortina desde el centro, de desenfoque a nitidez.
-                    // La máscara es independiente del desplazamiento exterior.
                     const info = proyecto.querySelector(".web-proyecto-info, .producto-proyecto-info");
-                    const desenfoque = escritorio ? 16 : 12;
-                    const revelado = gsap.timeline({
-                        defaults: {duration: 1, ease: "power1.inOut"},
+                    revelarProyecto(proyecto, contenedor, info, escritorio ? 16 : 12);
+
+                    // Solo desplazamos la parte de la imagen que sobresale del marco.
+                    const imagen = contenedor.querySelector("img");
+                    if (!imagen) return;
+
+                    const centrada = contenedor.classList.contains("m-aic");
+                    const recorrido = () => Math.min(
+                        Math.max(0, imagen.clientHeight - contenedor.clientHeight),
+                        contenedor.clientHeight * .6
+                    );
+
+                    gsap.fromTo(imagen, {
+                        y: () => centrada ? recorrido() / 2 : 0
+                    }, {
+                        y: () => centrada ? -recorrido() / 2 : -recorrido(),
+                        ease: "none",
                         scrollTrigger: {
                             trigger: proyecto,
                             start: "top bottom",
-                            end: "center 55%",
-                            scrub: 1
+                            end: "bottom top",
+                            scrub: .8,
+                            invalidateOnRefresh: true
                         }
                     });
-                    revelado.fromTo(contenedor, {
-                        clipPath: "inset(50% 20% 50% 20%)",
-                        filter: `blur(${desenfoque}px)`
-                    }, {
-                        clipPath: "inset(0% 0% 0% 0%)",
-                        filter: "blur(0px)"
-                    }, 0);
-                    if (info) revelado.fromTo(info, {opacity: 0}, {opacity: 1}, 0);
 
                 });
             });
