@@ -892,6 +892,7 @@ footer {
     }
 
     .subfooter-dual {
+        position: relative;
         height: 80vh;
         padding: 0;
         background-image: url("../imagenes/img-footer.png");
@@ -906,9 +907,28 @@ footer {
             transition: flex-basis .6s ease-in-out;
         }
 
+        /* El desenfoque queda detrás del texto, incluso si las columnas se solapan. */
+        &::before, &::after {
+            content: "";
+            position: absolute;
+            inset: 0 50% 0 0;
+            background: color-mix(in srgb, var(--color-titulo) 35%, transparent);
+            -webkit-backdrop-filter: blur(18px);
+            backdrop-filter: blur(18px);
+            pointer-events: none;
+            opacity: 0;
+
+            @media (prefers-reduced-motion: no-preference) {
+                transition: opacity .6s ease-in-out;
+            }
+        }
+
+        &::after { inset: 0 0 0 50%; }
+        &:has(.right:hover)::before,
+        &:not(:has(.right:hover))::after { opacity: 1; }
+
         /* La izquierda queda activa inicialmente. */
         &:not(:has(.right:hover)) > .left {
-            &::before { transform: translateX(0); }
             p { opacity: 1; transform: translateY(0); }
             .footer-arrow { opacity: 1; transform: translateX(-10px); }
         }
@@ -921,18 +941,7 @@ footer {
         position: relative;
         width: 50%;
 
-        &::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background-color: color-mix(in srgb, var(--color-titulo) 85%, transparent);
-            z-index: 1;
-            pointer-events: none;
-            transition: transform .7s ease-in-out;
-        }
-
         &:hover {
-            &::before { transform: translateX(0); }
             p { opacity: 1; transform: translateY(0); }
         }
 
@@ -954,7 +963,6 @@ footer {
     }
 
     .left {
-        &::before { transform: translateX(-100%); }
 
         h2 {
             font-weight: 400;
@@ -969,7 +977,6 @@ footer {
     .right {
         text-align: right;
         align-items: flex-end;
-        &::before { transform: translateX(100%); }
 
         &:hover .footer-arrow {
             opacity: 1;
@@ -3019,7 +3026,6 @@ body:has(.proyecto-detalle-numerado) {
             height: 80vh;
             height: 80svh;
             min-height: max(360px, 65vw);
-            position: relative;
 
             > .left, > .right {
                 position: absolute;
